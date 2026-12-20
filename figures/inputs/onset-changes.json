@@ -1,0 +1,406 @@
+{
+  "fixed": {
+    "literal": {
+      "all": {
+        "bounds": {
+          "lost": [
+            23,
+            46
+          ],
+          "more_C384": [
+            -10,
+            21
+          ],
+          "more_added": [
+            1,
+            32
+          ]
+        },
+        "clear": {
+          "added": 16,
+          "counts": {
+            "C384": 14,
+            "M96": 2,
+            "both": 0,
+            "ineligible": 0,
+            "winner_failed": 2
+          },
+          "forward": 29,
+          "lost": 18,
+          "more_C384": 10,
+          "more_added": 14,
+          "n": 748,
+          "retained": 11
+        },
+        "observed": {
+          "added": 29,
+          "counts": {
+            "C384": 25,
+            "M96": 3,
+            "both": 1,
+            "ineligible": 3,
+            "winner_failed": 6
+          },
+          "forward": 55,
+          "lost": 38,
+          "more_C384": 12,
+          "more_added": 20,
+          "n": 1488,
+          "retained": 17
+        },
+        "pairs": 27
+      },
+      "original": {
+        "bounds": {
+          "lost": [
+            20,
+            30
+          ],
+          "more_C384": [
+            -1,
+            15
+          ],
+          "more_added": [
+            7,
+            24
+          ]
+        },
+        "clear": {
+          "added": 15,
+          "counts": {
+            "C384": 13,
+            "M96": 2,
+            "both": 0,
+            "ineligible": 0,
+            "winner_failed": 1
+          },
+          "forward": 25,
+          "lost": 16,
+          "more_C384": 10,
+          "more_added": 14,
+          "n": 34,
+          "retained": 9
+        },
+        "observed": {
+          "added": 23,
+          "counts": {
+            "C384": 19,
+            "M96": 3,
+            "both": 1,
+            "ineligible": 2,
+            "winner_failed": 3
+          },
+          "forward": 42,
+          "lost": 28,
+          "more_C384": 10,
+          "more_added": 18,
+          "n": 55,
+          "retained": 14
+        },
+        "pairs": 23
+      }
+    },
+    "score": {
+      "all": {
+        "bounds": {
+          "lost": [
+            22,
+            42
+          ],
+          "more_C384": [
+            -7,
+            19
+          ],
+          "more_added": [
+            0,
+            27
+          ]
+        },
+        "clear": {
+          "added": 15,
+          "counts": {
+            "C384": 14,
+            "M96": 1,
+            "both": 0,
+            "ineligible": 2,
+            "winner_failed": 1
+          },
+          "forward": 33,
+          "lost": 18,
+          "more_C384": 10,
+          "more_added": 12,
+          "n": 748,
+          "retained": 15
+        },
+        "observed": {
+          "added": 26,
+          "counts": {
+            "C384": 23,
+            "M96": 2,
+            "both": 1,
+            "ineligible": 4,
+            "winner_failed": 4
+          },
+          "forward": 55,
+          "lost": 34,
+          "more_C384": 12,
+          "more_added": 18,
+          "n": 1488,
+          "retained": 21
+        },
+        "pairs": 26
+      },
+      "original": {
+        "bounds": {
+          "lost": [
+            22,
+            34
+          ],
+          "more_C384": [
+            -2,
+            16
+          ],
+          "more_added": [
+            4,
+            23
+          ]
+        },
+        "clear": {
+          "added": 15,
+          "counts": {
+            "C384": 14,
+            "M96": 1,
+            "both": 0,
+            "ineligible": 2,
+            "winner_failed": 1
+          },
+          "forward": 32,
+          "lost": 18,
+          "more_C384": 10,
+          "more_added": 12,
+          "n": 34,
+          "retained": 14
+        },
+        "observed": {
+          "added": 24,
+          "counts": {
+            "C384": 21,
+            "M96": 2,
+            "both": 1,
+            "ineligible": 4,
+            "winner_failed": 3
+          },
+          "forward": 51,
+          "lost": 31,
+          "more_C384": 11,
+          "more_added": 17,
+          "n": 55,
+          "retained": 20
+        },
+        "pairs": 25
+      }
+    }
+  },
+  "native": {
+    "literal": {
+      "all": {
+        "bounds": {
+          "lost": [
+            18,
+            34
+          ],
+          "more_C384": [
+            -1,
+            19
+          ],
+          "more_added": [
+            8,
+            24
+          ]
+        },
+        "clear": {
+          "added": 14,
+          "counts": {
+            "C384": 13,
+            "M96": 1,
+            "both": 0,
+            "ineligible": 0,
+            "winner_failed": 2
+          },
+          "forward": 25,
+          "lost": 16,
+          "more_C384": 10,
+          "more_added": 12,
+          "n": 822,
+          "retained": 9
+        },
+        "observed": {
+          "added": 20,
+          "counts": {
+            "C384": 18,
+            "M96": 1,
+            "both": 1,
+            "ineligible": 0,
+            "winner_failed": 3
+          },
+          "forward": 38,
+          "lost": 23,
+          "more_C384": 13,
+          "more_added": 17,
+          "n": 1488,
+          "retained": 15
+        },
+        "pairs": 17
+      },
+      "original": {
+        "bounds": {
+          "lost": [
+            14,
+            17
+          ],
+          "more_C384": [
+            10,
+            13
+          ],
+          "more_added": [
+            12,
+            15
+          ]
+        },
+        "clear": {
+          "added": 13,
+          "counts": {
+            "C384": 12,
+            "M96": 1,
+            "both": 0,
+            "ineligible": 0,
+            "winner_failed": 1
+          },
+          "forward": 22,
+          "lost": 14,
+          "more_C384": 10,
+          "more_added": 12,
+          "n": 28,
+          "retained": 8
+        },
+        "observed": {
+          "added": 14,
+          "counts": {
+            "C384": 13,
+            "M96": 1,
+            "both": 0,
+            "ineligible": 0,
+            "winner_failed": 1
+          },
+          "forward": 27,
+          "lost": 15,
+          "more_C384": 11,
+          "more_added": 13,
+          "n": 37,
+          "retained": 12
+        },
+        "pairs": 12
+      }
+    },
+    "score": {
+      "all": {
+        "bounds": {
+          "lost": [
+            15,
+            29
+          ],
+          "more_C384": [
+            4,
+            18
+          ],
+          "more_added": [
+            8,
+            22
+          ]
+        },
+        "clear": {
+          "added": 14,
+          "counts": {
+            "C384": 13,
+            "M96": 1,
+            "both": 0,
+            "ineligible": 0,
+            "winner_failed": 1
+          },
+          "forward": 27,
+          "lost": 15,
+          "more_C384": 11,
+          "more_added": 13,
+          "n": 822,
+          "retained": 12
+        },
+        "observed": {
+          "added": 19,
+          "counts": {
+            "C384": 17,
+            "M96": 1,
+            "both": 1,
+            "ineligible": 0,
+            "winner_failed": 2
+          },
+          "forward": 39,
+          "lost": 21,
+          "more_C384": 13,
+          "more_added": 17,
+          "n": 1488,
+          "retained": 18
+        },
+        "pairs": 18
+      },
+      "original": {
+        "bounds": {
+          "lost": [
+            14,
+            18
+          ],
+          "more_C384": [
+            10,
+            14
+          ],
+          "more_added": [
+            12,
+            16
+          ]
+        },
+        "clear": {
+          "added": 13,
+          "counts": {
+            "C384": 12,
+            "M96": 1,
+            "both": 0,
+            "ineligible": 0,
+            "winner_failed": 1
+          },
+          "forward": 26,
+          "lost": 14,
+          "more_C384": 10,
+          "more_added": 12,
+          "n": 28,
+          "retained": 12
+        },
+        "observed": {
+          "added": 16,
+          "counts": {
+            "C384": 15,
+            "M96": 1,
+            "both": 0,
+            "ineligible": 0,
+            "winner_failed": 1
+          },
+          "forward": 34,
+          "lost": 17,
+          "more_C384": 13,
+          "more_added": 15,
+          "n": 37,
+          "retained": 17
+        },
+        "pairs": 14
+      }
+    }
+  }
+}

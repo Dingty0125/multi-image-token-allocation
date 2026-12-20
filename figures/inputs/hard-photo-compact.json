@@ -1,0 +1,58 @@
+{
+  "U": {
+    "different_gains": 0,
+    "different_scores": 0,
+    "different_slot": 0,
+    "requests": 696,
+    "rows_cap": 0,
+    "rows_first": 0,
+    "rows_length": 0,
+    "rows_score": 0,
+    "rows_tie": 0,
+    "rows_votes": 0,
+    "selected_grades": 0,
+    "selected_marks": 0
+  },
+  "familiar": {
+    "different_gains": 0,
+    "different_scores": 0,
+    "different_slot": 0,
+    "requests": 1088,
+    "rows_cap": 0,
+    "rows_first": 0,
+    "rows_length": 0,
+    "rows_score": 0,
+    "rows_tie": 0,
+    "rows_votes": 0,
+    "selected_grades": 0,
+    "selected_marks": 0
+  },
+  "single": {
+    "different_gains": 0,
+    "different_scores": 0,
+    "different_slot": 0,
+    "requests": 628,
+    "rows_cap": 0,
+    "rows_first": 0,
+    "rows_length": 0,
+    "rows_score": 0,
+    "rows_tie": 0,
+    "rows_votes": 0,
+    "selected_grades": 0,
+    "selected_marks": 0
+  },
+  "two": {
+    "different_gains": 0,
+    "different_scores": 0,
+    "different_slot": 0,
+    "requests": 1808,
+    "rows_cap": 0,
+    "rows_first": 0,
+    "rows_length": 0,
+    "rows_score": 0,
+    "rows_tie": 0,
+    "rows_votes": 0,
+    "selected_grades": 0,
+    "selected_marks": 0
+  }
+}

@@ -1,0 +1,952 @@
+{
+  "bootstrap": {
+    "calibrated": 16,
+    "contrasts": 16,
+    "critical": 2.903362074715496,
+    "draws": 100000,
+    "order": 95000,
+    "pairs": [
+      136,
+      157
+    ],
+    "seed": 261423
+  },
+  "cells": [
+    "neither",
+    "C",
+    "M",
+    "both"
+  ],
+  "common": {
+    "other": false,
+    "visual": false
+  },
+  "panels": {
+    "qrnew7": {
+      "decision": {
+        "other": {
+          "fixed": {
+            "exchange": {
+              "D": false,
+              "P": true,
+              "Q": true,
+              "Q-D": false,
+              "V": false,
+              "V-P": true
+            },
+            "primary": {
+              "D": false,
+              "P": true,
+              "Q": true,
+              "Q-D": false,
+              "V": false,
+              "V-P": true
+            }
+          },
+          "passed": false,
+          "sampling": {
+            "D": false,
+            "P": true,
+            "Q": true,
+            "Q-D": false,
+            "V": false,
+            "V-P": false
+          }
+        },
+        "visual": {
+          "fixed": {
+            "exchange": {
+              "D": true,
+              "D-P": true,
+              "P": true,
+              "Q": true,
+              "Q-V": true,
+              "V": true
+            },
+            "primary": {
+              "D": true,
+              "D-P": true,
+              "P": true,
+              "Q": true,
+              "Q-V": true,
+              "V": true
+            }
+          },
+          "passed": false,
+          "sampling": {
+            "D": false,
+            "D-P": true,
+            "P": true,
+            "Q": true,
+            "Q-V": true,
+            "V": false
+          }
+        }
+      },
+      "exchange": {
+        "changes": {
+          "other": 1,
+          "rest": 42,
+          "visual": 18
+        },
+        "flagged": {
+          "calls": 126,
+          "ranges": {
+            "D": [
+              2,
+              13
+            ],
+            "D-P": [
+              43,
+              66
+            ],
+            "P": [
+              -54,
+              -39
+            ],
+            "Q": [
+              17,
+              31
+            ],
+            "Q-D": [
+              9,
+              25
+            ],
+            "Q-V": [
+              28,
+              48
+            ],
+            "V": [
+              -20,
+              -9
+            ],
+            "V-P": [
+              20,
+              45
+            ],
+            "gain": [
+              87,
+              99
+            ]
+          },
+          "requests": 91
+        },
+        "joint": {
+          "0000": 2,
+          "0002": 2,
+          "0010": 1,
+          "0011": 3,
+          "0022": 3,
+          "0100": 1,
+          "0322": 1,
+          "1000": 7,
+          "1012": 1,
+          "1022": 2,
+          "1032": 1,
+          "1100": 3,
+          "1102": 1,
+          "1103": 1,
+          "1110": 2,
+          "1111": 8,
+          "1113": 1,
+          "1120": 1,
+          "1122": 1,
+          "1132": 1,
+          "1133": 5,
+          "1222": 6,
+          "1312": 1,
+          "1322": 2,
+          "1333": 4,
+          "2222": 4,
+          "3111": 1,
+          "3122": 1,
+          "3222": 2,
+          "3232": 1,
+          "3300": 1,
+          "3312": 1,
+          "3322": 2,
+          "3323": 1,
+          "3332": 3,
+          "3333": 10
+        },
+        "pairs": 157,
+        "positive_pairs": 66,
+        "records": 628,
+        "recovered": {
+          "B": 0,
+          "CD": 44,
+          "CP": 71,
+          "CQ": 34,
+          "CV": 53,
+          "MD": 51,
+          "MP": 27,
+          "MQ": 58,
+          "MV": 39,
+          "O": 88
+        },
+        "stable": {
+          "D": 2,
+          "V": 1,
+          "either": 3,
+          "total": 27
+        },
+        "success": {
+          "B": 374,
+          "CD": 353,
+          "CP": 412,
+          "CQ": 326,
+          "CV": 381,
+          "MD": 417,
+          "MP": 392,
+          "MQ": 436,
+          "MV": 410,
+          "O": 426
+        },
+        "totals": {
+          "D": 7,
+          "D-P": 51,
+          "P": -44,
+          "Q": 24,
+          "Q-D": 17,
+          "Q-V": 38,
+          "V": -14,
+          "V-P": 30,
+          "gain": 88
+        }
+      },
+      "history": {
+        "checked": 8792,
+        "different": {
+          "capped": 0,
+          "first": 25,
+          "first_logits": 2128,
+          "gaps": 1650,
+          "generated": 6,
+          "margin": 1009,
+          "pred": 16,
+          "score": 12,
+          "tie": 25,
+          "tokens": 16
+        },
+        "gains": {
+          "added": 1,
+          "kept": 87,
+          "lost": 0,
+          "neither": 540
+        }
+      },
+      "interval": {
+        "D": {
+          "above_two": false,
+          "above_zero": false,
+          "below_zero": false,
+          "high": 4.27246017498803,
+          "low": -2.0431608119307048,
+          "se": 1.0876392307248846,
+          "value": 1.1146496815286624
+        },
+        "D-P": {
+          "above_two": true,
+          "above_zero": true,
+          "below_zero": false,
+          "high": 12.579617834394904,
+          "low": 3.662420382165605,
+          "se": 1.5356674818284777,
+          "value": 8.121019108280255
+        },
+        "P": {
+          "above_two": false,
+          "above_zero": false,
+          "below_zero": true,
+          "high": -3.4900860125312922,
+          "low": -10.522652840971892,
+          "se": 1.2111074415563086,
+          "value": -7.006369426751593
+        },
+        "Q": {
+          "above_two": false,
+          "above_zero": true,
+          "below_zero": false,
+          "high": 7.043123026524328,
+          "low": 0.6001890753865005,
+          "se": 1.1095643232456942,
+          "value": 3.821656050955414
+        },
+        "Q-D": {
+          "above_two": false,
+          "above_zero": true,
+          "below_zero": false,
+          "high": 5.122134344155193,
+          "low": 0.29187839469830973,
+          "se": 0.8318383696477482,
+          "value": 2.7070063694267517
+        },
+        "Q-V": {
+          "above_two": true,
+          "above_zero": true,
+          "below_zero": false,
+          "high": 9.494754587615956,
+          "low": 2.607156240409521,
+          "se": 1.1861418193735551,
+          "value": 6.050955414012739
+        },
+        "V": {
+          "above_two": false,
+          "above_zero": false,
+          "below_zero": false,
+          "high": 0.8647055937049094,
+          "low": -5.323304319819559,
+          "se": 1.0656627995891348,
+          "value": -2.229299363057325
+        },
+        "V-P": {
+          "above_two": false,
+          "above_zero": true,
+          "below_zero": false,
+          "high": 7.779892549642668,
+          "low": 1.7742475777458673,
+          "se": 1.0342569781768092,
+          "value": 4.777070063694268
+        }
+      },
+      "panel": "single",
+      "preview": {
+        "changed_cues": 0,
+        "changed_logits": 0,
+        "changed_margin_cues": 0,
+        "choice_changes": 0,
+        "cues": 314,
+        "fresh_wrong": 42,
+        "logits": 1256,
+        "max_logit_change": 0.0,
+        "requests": 628,
+        "score_changes": 0,
+        "wrong": 42
+      },
+      "primary": {
+        "changes": {
+          "other": 1,
+          "rest": 42,
+          "visual": 18
+        },
+        "flagged": {
+          "calls": 126,
+          "ranges": {
+            "D": [
+              2,
+              13
+            ],
+            "D-P": [
+              43,
+              66
+            ],
+            "P": [
+              -54,
+              -39
+            ],
+            "Q": [
+              17,
+              31
+            ],
+            "Q-D": [
+              9,
+              25
+            ],
+            "Q-V": [
+              28,
+              48
+            ],
+            "V": [
+              -20,
+              -9
+            ],
+            "V-P": [
+              20,
+              45
+            ],
+            "gain": [
+              87,
+              99
+            ]
+          },
+          "requests": 91
+        },
+        "joint": {
+          "0000": 2,
+          "0002": 2,
+          "0010": 1,
+          "0011": 3,
+          "0022": 3,
+          "0100": 1,
+          "0322": 1,
+          "1000": 7,
+          "1012": 1,
+          "1022": 2,
+          "1032": 1,
+          "1100": 3,
+          "1102": 1,
+          "1103": 1,
+          "1110": 2,
+          "1111": 8,
+          "1113": 1,
+          "1120": 1,
+          "1122": 1,
+          "1132": 1,
+          "1133": 5,
+          "1222": 6,
+          "1312": 1,
+          "1322": 2,
+          "1333": 4,
+          "2222": 4,
+          "3111": 1,
+          "3122": 1,
+          "3222": 2,
+          "3232": 1,
+          "3300": 1,
+          "3312": 1,
+          "3322": 2,
+          "3323": 1,
+          "3332": 3,
+          "3333": 10
+        },
+        "pairs": 157,
+        "positive_pairs": 66,
+        "records": 628,
+        "recovered": {
+          "B": 0,
+          "CD": 44,
+          "CP": 71,
+          "CQ": 34,
+          "CV": 53,
+          "MD": 51,
+          "MP": 27,
+          "MQ": 58,
+          "MV": 39,
+          "O": 88
+        },
+        "stable": {
+          "D": 2,
+          "V": 1,
+          "either": 3,
+          "total": 27
+        },
+        "success": {
+          "B": 374,
+          "CD": 353,
+          "CP": 412,
+          "CQ": 326,
+          "CV": 381,
+          "MD": 417,
+          "MP": 392,
+          "MQ": 436,
+          "MV": 410,
+          "O": 426
+        },
+        "totals": {
+          "D": 7,
+          "D-P": 51,
+          "P": -44,
+          "Q": 24,
+          "Q-D": 17,
+          "Q-V": 38,
+          "V": -14,
+          "V-P": 30,
+          "gain": 88
+        }
+      },
+      "repeat": {
+        "checked": 13816,
+        "different": {
+          "capped": 0,
+          "first": 0,
+          "first_logits": 0,
+          "gaps": 0,
+          "generated": 0,
+          "margin": 0,
+          "pred": 0,
+          "score": 0,
+          "tie": 0,
+          "tokens": 0
+        },
+        "gains": {
+          "added": 0,
+          "kept": 88,
+          "lost": 0,
+          "neither": 540
+        }
+      },
+      "same_grades": true
+    },
+    "qrseen7": {
+      "decision": {
+        "other": {
+          "fixed": {
+            "exchange": {
+              "D": false,
+              "P": true,
+              "Q": true,
+              "Q-D": false,
+              "V": false,
+              "V-P": true
+            },
+            "primary": {
+              "D": false,
+              "P": true,
+              "Q": true,
+              "Q-D": false,
+              "V": false,
+              "V-P": true
+            }
+          },
+          "passed": false,
+          "sampling": {
+            "D": false,
+            "P": true,
+            "Q": true,
+            "Q-D": false,
+            "V": false,
+            "V-P": true
+          }
+        },
+        "visual": {
+          "fixed": {
+            "exchange": {
+              "D": true,
+              "D-P": true,
+              "P": true,
+              "Q": true,
+              "Q-V": true,
+              "V": true
+            },
+            "primary": {
+              "D": true,
+              "D-P": true,
+              "P": true,
+              "Q": true,
+              "Q-V": true,
+              "V": true
+            }
+          },
+          "passed": false,
+          "sampling": {
+            "D": false,
+            "D-P": true,
+            "P": true,
+            "Q": true,
+            "Q-V": true,
+            "V": false
+          }
+        }
+      },
+      "exchange": {
+        "changes": {
+          "other": 4,
+          "rest": 62,
+          "visual": 25
+        },
+        "flagged": {
+          "calls": 187,
+          "ranges": {
+            "D": [
+              11,
+              26
+            ],
+            "D-P": [
+              58,
+              94
+            ],
+            "P": [
+              -71,
+              -44
+            ],
+            "Q": [
+              30,
+              56
+            ],
+            "Q-D": [
+              13,
+              37
+            ],
+            "Q-V": [
+              39,
+              63
+            ],
+            "V": [
+              -14,
+              -2
+            ],
+            "V-P": [
+              33,
+              66
+            ],
+            "gain": [
+              124,
+              146
+            ]
+          },
+          "requests": 147
+        },
+        "joint": {
+          "0000": 4,
+          "0001": 1,
+          "0002": 2,
+          "0010": 1,
+          "0022": 1,
+          "0212": 1,
+          "0222": 5,
+          "1000": 1,
+          "1002": 2,
+          "1010": 2,
+          "1022": 2,
+          "1100": 1,
+          "1102": 1,
+          "1110": 1,
+          "1111": 16,
+          "1113": 5,
+          "1122": 3,
+          "1123": 1,
+          "1133": 5,
+          "1222": 6,
+          "1232": 1,
+          "1233": 1,
+          "1311": 1,
+          "1322": 4,
+          "1332": 4,
+          "1333": 13,
+          "2111": 1,
+          "2200": 1,
+          "2202": 1,
+          "2222": 6,
+          "2323": 1,
+          "3111": 1,
+          "3222": 4,
+          "3232": 1,
+          "3302": 1,
+          "3311": 1,
+          "3322": 13,
+          "3332": 4,
+          "3333": 11
+        },
+        "pairs": 136,
+        "positive_pairs": 76,
+        "records": 1088,
+        "recovered": {
+          "B": 0,
+          "CD": 70,
+          "CP": 106,
+          "CQ": 58,
+          "CV": 88,
+          "MD": 86,
+          "MP": 46,
+          "MQ": 99,
+          "MV": 80,
+          "O": 131
+        },
+        "stable": {
+          "D": 2,
+          "V": 1,
+          "either": 3,
+          "total": 40
+        },
+        "success": {
+          "B": 676,
+          "CD": 662,
+          "CP": 737,
+          "CQ": 593,
+          "CV": 693,
+          "MD": 771,
+          "MP": 709,
+          "MQ": 804,
+          "MV": 764,
+          "O": 751
+        },
+        "totals": {
+          "D": 16,
+          "D-P": 76,
+          "P": -60,
+          "Q": 41,
+          "Q-D": 25,
+          "Q-V": 49,
+          "V": -8,
+          "V-P": 52,
+          "gain": 131
+        }
+      },
+      "history": {
+        "checked": 15232,
+        "different": {
+          "capped": 0,
+          "first": 60,
+          "first_logits": 4592,
+          "gaps": 3418,
+          "generated": 12,
+          "margin": 1977,
+          "pred": 27,
+          "score": 23,
+          "tie": 69,
+          "tokens": 27
+        },
+        "gains": {
+          "added": 0,
+          "kept": 131,
+          "lost": 0,
+          "neither": 957
+        }
+      },
+      "interval": {
+        "D": {
+          "above_two": false,
+          "above_zero": false,
+          "below_zero": false,
+          "high": 4.306261828299505,
+          "low": -1.3650853577112692,
+          "se": 0.9766861727996009,
+          "value": 1.4705882352941178
+        },
+        "D-P": {
+          "above_two": true,
+          "above_zero": true,
+          "below_zero": false,
+          "high": 10.088567794477811,
+          "low": 3.882020440816306,
+          "se": 1.068855208882222,
+          "value": 6.985294117647059
+        },
+        "P": {
+          "above_two": false,
+          "above_zero": false,
+          "below_zero": true,
+          "high": -2.5291825879918335,
+          "low": -8.500229176714049,
+          "se": 1.0282986474064426,
+          "value": -5.514705882352941
+        },
+        "Q": {
+          "above_two": false,
+          "above_zero": true,
+          "below_zero": false,
+          "high": 6.6046184019504475,
+          "low": 0.9321463039319053,
+          "se": 0.9768798985525073,
+          "value": 3.7683823529411766
+        },
+        "Q-D": {
+          "above_two": false,
+          "above_zero": true,
+          "below_zero": false,
+          "high": 3.76810468091686,
+          "low": 0.8274835543772576,
+          "se": 0.5064165355310974,
+          "value": 2.297794117647059
+        },
+        "Q-V": {
+          "above_two": true,
+          "above_zero": true,
+          "below_zero": false,
+          "high": 6.699168709826474,
+          "low": 2.3081842313499963,
+          "se": 0.756189611470825,
+          "value": 4.5036764705882355
+        },
+        "V": {
+          "above_two": false,
+          "above_zero": false,
+          "below_zero": false,
+          "high": 1.9599037265734158,
+          "low": -3.4304919618675336,
+          "se": 0.9283023525354068,
+          "value": -0.7352941176470589
+        },
+        "V-P": {
+          "above_two": true,
+          "above_zero": true,
+          "below_zero": false,
+          "high": 7.279549873626151,
+          "low": 2.279273655785613,
+          "se": 0.8611182637857047,
+          "value": 4.779411764705882
+        }
+      },
+      "panel": "familiar",
+      "preview": {
+        "changed_cues": 0,
+        "changed_logits": 0,
+        "changed_margin_cues": 0,
+        "choice_changes": 0,
+        "cues": 544,
+        "fresh_wrong": 58,
+        "logits": 2176,
+        "max_logit_change": 0.0,
+        "requests": 1088,
+        "score_changes": 0,
+        "wrong": 58
+      },
+      "primary": {
+        "changes": {
+          "other": 4,
+          "rest": 62,
+          "visual": 25
+        },
+        "flagged": {
+          "calls": 187,
+          "ranges": {
+            "D": [
+              11,
+              26
+            ],
+            "D-P": [
+              58,
+              94
+            ],
+            "P": [
+              -71,
+              -44
+            ],
+            "Q": [
+              30,
+              56
+            ],
+            "Q-D": [
+              13,
+              37
+            ],
+            "Q-V": [
+              39,
+              63
+            ],
+            "V": [
+              -14,
+              -2
+            ],
+            "V-P": [
+              33,
+              66
+            ],
+            "gain": [
+              124,
+              146
+            ]
+          },
+          "requests": 147
+        },
+        "joint": {
+          "0000": 4,
+          "0001": 1,
+          "0002": 2,
+          "0010": 1,
+          "0022": 1,
+          "0212": 1,
+          "0222": 5,
+          "1000": 1,
+          "1002": 2,
+          "1010": 2,
+          "1022": 2,
+          "1100": 1,
+          "1102": 1,
+          "1110": 1,
+          "1111": 16,
+          "1113": 5,
+          "1122": 3,
+          "1123": 1,
+          "1133": 5,
+          "1222": 6,
+          "1232": 1,
+          "1233": 1,
+          "1311": 1,
+          "1322": 4,
+          "1332": 4,
+          "1333": 13,
+          "2111": 1,
+          "2200": 1,
+          "2202": 1,
+          "2222": 6,
+          "2323": 1,
+          "3111": 1,
+          "3222": 4,
+          "3232": 1,
+          "3302": 1,
+          "3311": 1,
+          "3322": 13,
+          "3332": 4,
+          "3333": 11
+        },
+        "pairs": 136,
+        "positive_pairs": 76,
+        "records": 1088,
+        "recovered": {
+          "B": 0,
+          "CD": 70,
+          "CP": 106,
+          "CQ": 58,
+          "CV": 88,
+          "MD": 86,
+          "MP": 46,
+          "MQ": 99,
+          "MV": 80,
+          "O": 131
+        },
+        "stable": {
+          "D": 2,
+          "V": 1,
+          "either": 3,
+          "total": 40
+        },
+        "success": {
+          "B": 676,
+          "CD": 662,
+          "CP": 737,
+          "CQ": 593,
+          "CV": 693,
+          "MD": 771,
+          "MP": 709,
+          "MQ": 804,
+          "MV": 764,
+          "O": 751
+        },
+        "totals": {
+          "D": 16,
+          "D-P": 76,
+          "P": -60,
+          "Q": 41,
+          "Q-D": 25,
+          "Q-V": 49,
+          "V": -8,
+          "V-P": 52,
+          "gain": 131
+        }
+      },
+      "repeat": {
+        "checked": 23936,
+        "different": {
+          "capped": 0,
+          "first": 0,
+          "first_logits": 0,
+          "gaps": 0,
+          "generated": 0,
+          "margin": 0,
+          "pred": 0,
+          "score": 0,
+          "tie": 0,
+          "tokens": 0
+        },
+        "gains": {
+          "added": 0,
+          "kept": 131,
+          "lost": 0,
+          "neither": 957
+        }
+      },
+      "same_grades": true
+    }
+  },
+  "terms": [
+    "P",
+    "V",
+    "D",
+    "Q",
+    "Q-V",
+    "D-P",
+    "Q-D",
+    "V-P"
+  ]
+}

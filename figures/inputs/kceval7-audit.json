@@ -1,0 +1,17 @@
+{
+  "key": "kceval7",
+  "files": 38,
+  "blocks": 36,
+  "requests": 288,
+  "source": "pceval7",
+  "seconds": 536.7900929832831,
+  "kv_total": 12782665728,
+  "banks": 288,
+  "generations": 14112,
+  "capped": 0,
+  "historical": 2016,
+  "string_drift": 100,
+  "grade_drift": 10,
+  "margin_drift": 1051,
+  "displays": 72
+}

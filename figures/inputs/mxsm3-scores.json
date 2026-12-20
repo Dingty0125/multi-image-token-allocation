@@ -1,0 +1,310 @@
+{
+  "name": "mxsm3",
+  "sanity": true,
+  "official": 8,
+  "triple": {
+    "comparisons": 192,
+    "min_cosine": 0.9999566674232483,
+    "first": 0,
+    "text": 6,
+    "value": 5,
+    "grade": 1,
+    "exact": 0,
+    "length": 3
+  },
+  "combined": {
+    "comparisons": 192,
+    "min_cosine": 0.9999558925628662,
+    "first": 0,
+    "text": 11,
+    "value": 8,
+    "grade": 2,
+    "exact": 0,
+    "length": 6
+  },
+  "exceptions": [
+    {
+      "check": "triple",
+      "row": [
+        0,
+        1,
+        96,
+        "SG",
+        1
+      ],
+      "changed": [
+        "text",
+        "value"
+      ]
+    },
+    {
+      "check": "combined",
+      "row": [
+        0,
+        1,
+        96,
+        "SG",
+        1
+      ],
+      "changed": [
+        "text",
+        "value"
+      ]
+    },
+    {
+      "check": "combined",
+      "row": [
+        0,
+        1,
+        96,
+        "GS",
+        0
+      ],
+      "changed": [
+        "text",
+        "value",
+        "grade",
+        "length"
+      ]
+    },
+    {
+      "check": "triple",
+      "row": [
+        0,
+        1,
+        96,
+        "GG",
+        2
+      ],
+      "changed": [
+        "text"
+      ]
+    },
+    {
+      "check": "combined",
+      "row": [
+        0,
+        1,
+        96,
+        "GG",
+        1
+      ],
+      "changed": [
+        "text",
+        "value",
+        "length"
+      ]
+    },
+    {
+      "check": "combined",
+      "row": [
+        0,
+        1,
+        96,
+        "GG",
+        2
+      ],
+      "changed": [
+        "text"
+      ]
+    },
+    {
+      "check": "combined",
+      "row": [
+        0,
+        2,
+        96,
+        "SG",
+        1
+      ],
+      "changed": [
+        "text",
+        "value",
+        "length"
+      ]
+    },
+    {
+      "check": "triple",
+      "row": [
+        0,
+        2,
+        96,
+        "GS",
+        1
+      ],
+      "changed": [
+        "text",
+        "value",
+        "length"
+      ]
+    },
+    {
+      "check": "combined",
+      "row": [
+        0,
+        2,
+        96,
+        "GS",
+        1
+      ],
+      "changed": [
+        "text",
+        "value",
+        "length"
+      ]
+    },
+    {
+      "check": "triple",
+      "row": [
+        0,
+        3,
+        96,
+        "SG",
+        1
+      ],
+      "changed": [
+        "text",
+        "value",
+        "length"
+      ]
+    },
+    {
+      "check": "combined",
+      "row": [
+        0,
+        3,
+        96,
+        "SG",
+        1
+      ],
+      "changed": [
+        "text",
+        "value",
+        "length"
+      ]
+    },
+    {
+      "check": "combined",
+      "row": [
+        1,
+        0,
+        96,
+        "SS",
+        1
+      ],
+      "changed": [
+        "text"
+      ]
+    },
+    {
+      "check": "combined",
+      "row": [
+        1,
+        0,
+        384,
+        "SS",
+        0
+      ],
+      "changed": [
+        "text"
+      ]
+    },
+    {
+      "check": "triple",
+      "row": [
+        1,
+        1,
+        96,
+        "GG",
+        2
+      ],
+      "changed": [
+        "text",
+        "value"
+      ]
+    },
+    {
+      "check": "combined",
+      "row": [
+        1,
+        1,
+        96,
+        "GG",
+        2
+      ],
+      "changed": [
+        "text",
+        "value"
+      ]
+    },
+    {
+      "check": "triple",
+      "row": [
+        1,
+        2,
+        96,
+        "SS",
+        0
+      ],
+      "changed": [
+        "text",
+        "value",
+        "grade",
+        "length"
+      ]
+    },
+    {
+      "check": "combined",
+      "row": [
+        1,
+        2,
+        96,
+        "SS",
+        0
+      ],
+      "changed": [
+        "text",
+        "value",
+        "grade",
+        "length"
+      ]
+    }
+  ],
+  "one_drift": {
+    "rows": 16,
+    "text": 0,
+    "value": 0,
+    "score": 0,
+    "exact": 0,
+    "length": 0,
+    "first_token": 0,
+    "sequence": 0,
+    "cap": 0,
+    "trace": 16
+  },
+  "direct_drift": {
+    "rows": 192,
+    "text": 11,
+    "value": 8,
+    "score": 2,
+    "exact": 0,
+    "length": 6,
+    "first_token": 0,
+    "sequence": 11,
+    "cap": 0,
+    "trace": 190
+  },
+  "replay_drift": {
+    "rows": 336,
+    "text": 0,
+    "value": 0,
+    "score": 0,
+    "exact": 0,
+    "length": 0,
+    "first_token": 0,
+    "sequence": 0,
+    "cap": 0,
+    "trace": 0
+  },
+  "misses": 0
+}

@@ -1,0 +1,10 @@
+{
+  "id": "yubo2333/MMLongBench-Doc",
+  "revision": "2ff6aa9237fc777b6627dc57a486e9225ac5fb86",
+  "bytes": 82073,
+  "sha256": "bcdac3c96669634c34184814cede4fe57cf7ac0f98dde0e85936394f6a56a02d",
+  "file": "data/train-00000-of-00001.parquet",
+  "document_names_sha256": "cf72fc35e9e1758c62178bbf5e9aef10c8e6dcdaf4d033f30bf0cf7c4ed0b413",
+  "documents": 135,
+  "rows": 1091
+}

@@ -1,0 +1,53 @@
+{
+  "block-time": {
+    "evidence": [
+      "kheval3-audit",
+      "kheval7-audit",
+      "kceval3-audit",
+      "kceval7-audit",
+      "kdeval3-audit",
+      "kdeval7-audit",
+      "rktrain3-audit",
+      "rktrain7-audit",
+      "skytrain3-audit",
+      "skytrain7-audit"
+    ],
+    "rows": [
+      [
+        "Photos",
+        136,
+        "53,312",
+        "738.1",
+        "1,146.9"
+      ],
+      [
+        "Test receipts",
+        36,
+        "14,112",
+        "457.6",
+        "536.8"
+      ],
+      [
+        "Documents",
+        173,
+        "40,866",
+        "1,528.2",
+        "2,078.2"
+      ],
+      [
+        "Train receipts",
+        186,
+        "72,912",
+        "2,267.7",
+        "2,800.8"
+      ],
+      [
+        "Repeat",
+        186,
+        "111,600",
+        "1,944.6",
+        "2,958.4"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "matched_math": {
+    "controls": 144,
+    "top_changed": 0,
+    "strings": 10,
+    "length": 4,
+    "cap_changed": 0,
+    "primary_changed": 1,
+    "exact_changed": 1,
+    "minimum_cosine": 0.9947115182876587
+  },
+  "default": {
+    "controls": 144,
+    "top_changed": 1,
+    "strings": 8,
+    "length": 3,
+    "cap_changed": 0,
+    "primary_changed": 0,
+    "exact_changed": 1,
+    "minimum_cosine": 0.989187479019165,
+    "below_gate": 1
+  }
+}

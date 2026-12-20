@@ -1,0 +1,40 @@
+{
+  "panel": "kheval3",
+  "setting": "n1",
+  "decision": "raw",
+  "partitions": [
+    "queried",
+    "skipped"
+  ],
+  "columns": [
+    "N",
+    "M",
+    "C"
+  ],
+  "counts": {
+    "score": [
+      [
+        409,
+        198,
+        209
+      ],
+      [
+        679,
+        454,
+        407
+      ]
+    ],
+    "exact": [
+      [
+        409,
+        198,
+        209
+      ],
+      [
+        679,
+        454,
+        407
+      ]
+    ]
+  }
+}

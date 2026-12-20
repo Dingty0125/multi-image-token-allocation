@@ -1,0 +1,46 @@
+{
+  "fixed-query": {
+    "evidence": [
+      "prefix-roles/panels/*/primary/success",
+      "prefix-roles/panels/*/primary/recovered",
+      "prefix-roles/panels/*/primary/records",
+      "prefix-roles/panels/*/primary/totals",
+      "role-totals/panels/*/primary/terms"
+    ],
+    "rows": [
+      [
+        "Familiar, all",
+        "1,088",
+        "$-28$",
+        "$+71$",
+        "$+109$",
+        "$+211$"
+      ],
+      [
+        "Familiar, gains",
+        "131",
+        "$-60$",
+        "$-8$",
+        "$+16$",
+        "$+41$"
+      ],
+      "\\midrule",
+      [
+        "Single, all",
+        "628",
+        "$-20$",
+        "$+29$",
+        "$+64$",
+        "$+110$"
+      ],
+      [
+        "Single, gains",
+        "88",
+        "$-44$",
+        "$-14$",
+        "$+7$",
+        "$+24$"
+      ]
+    ]
+  }
+}

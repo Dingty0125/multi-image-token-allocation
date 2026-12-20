@@ -1,0 +1,76 @@
+{
+  "files": {
+    "added_tokens.json": {
+      "git_blob": "71dc811700b6aa9274d3697ee7d4fb2d5375e766",
+      "sha256": null,
+      "size": 4739
+    },
+    "chat_template.json": {
+      "git_blob": "98b2b9d2f85a5c6c6b6c70ecf74e41d4b7d5d849",
+      "sha256": null,
+      "size": 517
+    },
+    "config.json": {
+      "git_blob": "6a01472ec2a0595b85ac601a4e99efdcaa1ff108",
+      "sha256": null,
+      "size": 3642
+    },
+    "generation_config.json": {
+      "git_blob": "eace9aa6d392fd94dbe0c90825074c53fd7ecd4a",
+      "sha256": null,
+      "size": 136
+    },
+    "merges.txt": {
+      "git_blob": "69503b13f727ba3812b6803e97442a6de05ef5eb",
+      "sha256": null,
+      "size": 466391
+    },
+    "model-00001-of-00002.safetensors": {
+      "git_blob": "27a1b8c2f57a6a3ff466e6ba56797390a663add6",
+      "sha256": "7c88a90e78f567460b2369a0369cc4dafbfda5607c9cb090b30fa4437b0282f2",
+      "size": 4959390584
+    },
+    "model-00002-of-00002.safetensors": {
+      "git_blob": "f6bb3458057bd255bdd62f02d9e17a1c5446970f",
+      "sha256": "cf3d0958a8240f71054a6812038f2a6bfbe2e5124573a3b363f6b120c9a52657",
+      "size": 4027833472
+    },
+    "model.safetensors.index.json": {
+      "git_blob": "9401d792de4308a3844189f61673670dc8c09349",
+      "sha256": null,
+      "size": 63881
+    },
+    "preprocessor_config.json": {
+      "git_blob": "9b5b2a5a98428bac8ba0257a59bc74da5d826e5c",
+      "sha256": null,
+      "size": 599
+    },
+    "processor_config.json": {
+      "git_blob": "093f7dbbd52805fca7e747f569d2c7906227499a",
+      "sha256": null,
+      "size": 67
+    },
+    "special_tokens_map.json": {
+      "git_blob": "2b5aee28d56c0e9d89ff6bc70818fba986a90ca9",
+      "sha256": null,
+      "size": 868
+    },
+    "tokenizer.json": {
+      "git_blob": "a4005d1cf3170a31600a5c96f95768166cbc2b28",
+      "sha256": null,
+      "size": 3548256
+    },
+    "tokenizer_config.json": {
+      "git_blob": "2661b13c7723be9ecaa2fb8ae13009d52b23efa7",
+      "sha256": null,
+      "size": 28714
+    },
+    "vocab.json": {
+      "git_blob": "0ad5ecc2035b7031b88afb544ee95e2d49baa484",
+      "sha256": null,
+      "size": 800662
+    }
+  },
+  "repo": "HuggingFaceTB/SmolVLM2-2.2B-Instruct",
+  "revision": "be92141c8d0ceb98596a923c308ac2bbb4a7c466"
+}

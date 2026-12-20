@@ -1,0 +1,711 @@
+{
+  "name": "mxsm7",
+  "sanity": false,
+  "official": 8,
+  "triple": {
+    "comparisons": 192,
+    "min_cosine": 0.9845395088195801,
+    "first": 2,
+    "text": 9,
+    "value": 5,
+    "grade": 1,
+    "exact": 1,
+    "length": 6
+  },
+  "combined": {
+    "comparisons": 192,
+    "min_cosine": 0.9798816442489624,
+    "first": 1,
+    "text": 7,
+    "value": 5,
+    "grade": 0,
+    "exact": 0,
+    "length": 3
+  },
+  "exceptions": [
+    {
+      "check": "combined_math",
+      "row": [
+        0,
+        0,
+        96,
+        "GG",
+        1
+      ],
+      "changed": [
+        "text",
+        "value"
+      ]
+    },
+    {
+      "check": "three_math",
+      "row": [
+        0,
+        0,
+        384,
+        "SG",
+        2
+      ],
+      "changed": [
+        "text",
+        "value"
+      ]
+    },
+    {
+      "check": "triple",
+      "row": [
+        0,
+        1,
+        384,
+        "SS",
+        1
+      ],
+      "changed": [
+        "text",
+        "value",
+        "length"
+      ]
+    },
+    {
+      "check": "three_math",
+      "row": [
+        0,
+        1,
+        384,
+        "SS",
+        1
+      ],
+      "changed": [
+        "text",
+        "value",
+        "length"
+      ]
+    },
+    {
+      "check": "combined",
+      "row": [
+        0,
+        3,
+        96,
+        "GS",
+        1
+      ],
+      "changed": [
+        "text",
+        "value"
+      ]
+    },
+    {
+      "check": "combined_math",
+      "row": [
+        0,
+        3,
+        96,
+        "GS",
+        1
+      ],
+      "changed": [
+        "text",
+        "value"
+      ]
+    },
+    {
+      "check": "combined",
+      "row": [
+        0,
+        3,
+        384,
+        "SG",
+        2
+      ],
+      "changed": [
+        "text",
+        "value"
+      ]
+    },
+    {
+      "check": "combined",
+      "row": [
+        1,
+        0,
+        96,
+        "GS",
+        0
+      ],
+      "changed": [
+        "first",
+        "text",
+        "value"
+      ]
+    },
+    {
+      "check": "combined_math",
+      "row": [
+        1,
+        0,
+        96,
+        "GS",
+        0
+      ],
+      "changed": [
+        "first",
+        "text",
+        "value"
+      ]
+    },
+    {
+      "check": "triple",
+      "row": [
+        1,
+        0,
+        384,
+        "SS",
+        1
+      ],
+      "changed": [
+        "text",
+        "value",
+        "length"
+      ]
+    },
+    {
+      "check": "three_math",
+      "row": [
+        1,
+        0,
+        384,
+        "SS",
+        1
+      ],
+      "changed": [
+        "text",
+        "value",
+        "length"
+      ]
+    },
+    {
+      "check": "combined",
+      "row": [
+        1,
+        0,
+        384,
+        "SS",
+        1
+      ],
+      "changed": [
+        "text",
+        "value",
+        "length"
+      ]
+    },
+    {
+      "check": "combined_math",
+      "row": [
+        1,
+        0,
+        384,
+        "SS",
+        1
+      ],
+      "changed": [
+        "text",
+        "value",
+        "length"
+      ]
+    },
+    {
+      "check": "triple",
+      "row": [
+        1,
+        0,
+        384,
+        "GG",
+        1
+      ],
+      "changed": [
+        "text"
+      ]
+    },
+    {
+      "check": "three_math",
+      "row": [
+        1,
+        0,
+        384,
+        "GG",
+        1
+      ],
+      "changed": [
+        "text"
+      ]
+    },
+    {
+      "check": "combined",
+      "row": [
+        1,
+        0,
+        384,
+        "GG",
+        1
+      ],
+      "changed": [
+        "text"
+      ]
+    },
+    {
+      "check": "combined_math",
+      "row": [
+        1,
+        0,
+        384,
+        "GG",
+        1
+      ],
+      "changed": [
+        "text"
+      ]
+    },
+    {
+      "check": "triple",
+      "row": [
+        1,
+        1,
+        96,
+        "SS",
+        0
+      ],
+      "changed": [
+        "text",
+        "length"
+      ]
+    },
+    {
+      "check": "three_math",
+      "row": [
+        1,
+        1,
+        96,
+        "SG",
+        0
+      ],
+      "changed": [
+        "text",
+        "length"
+      ]
+    },
+    {
+      "check": "triple",
+      "row": [
+        1,
+        1,
+        96,
+        "GG",
+        2
+      ],
+      "changed": [
+        "text",
+        "value"
+      ]
+    },
+    {
+      "check": "combined_math",
+      "row": [
+        1,
+        1,
+        96,
+        "GG",
+        2
+      ],
+      "changed": [
+        "text",
+        "value"
+      ]
+    },
+    {
+      "check": "combined_math",
+      "row": [
+        1,
+        1,
+        384,
+        "SS",
+        2
+      ],
+      "changed": [
+        "text",
+        "value",
+        "length"
+      ]
+    },
+    {
+      "check": "triple",
+      "row": [
+        1,
+        1,
+        384,
+        "GG",
+        1
+      ],
+      "changed": [
+        "first",
+        "text",
+        "value",
+        "grade"
+      ]
+    },
+    {
+      "check": "triple",
+      "row": [
+        1,
+        2,
+        96,
+        "SS",
+        1
+      ],
+      "changed": [
+        "text",
+        "length"
+      ]
+    },
+    {
+      "check": "three_math",
+      "row": [
+        1,
+        2,
+        96,
+        "SS",
+        1
+      ],
+      "changed": [
+        "text",
+        "length"
+      ]
+    },
+    {
+      "check": "combined",
+      "row": [
+        1,
+        2,
+        96,
+        "SS",
+        1
+      ],
+      "changed": [
+        "text",
+        "length"
+      ]
+    },
+    {
+      "check": "combined_math",
+      "row": [
+        1,
+        2,
+        96,
+        "SS",
+        0
+      ],
+      "changed": [
+        "first",
+        "text",
+        "value",
+        "grade",
+        "exact"
+      ]
+    },
+    {
+      "check": "combined_math",
+      "row": [
+        1,
+        2,
+        96,
+        "SS",
+        1
+      ],
+      "changed": [
+        "text",
+        "length"
+      ]
+    },
+    {
+      "check": "triple",
+      "row": [
+        1,
+        3,
+        96,
+        "SG",
+        0
+      ],
+      "changed": [
+        "first",
+        "text",
+        "value",
+        "length"
+      ]
+    },
+    {
+      "check": "combined_math",
+      "row": [
+        1,
+        3,
+        96,
+        "SG",
+        0
+      ],
+      "changed": [
+        "first",
+        "text",
+        "value",
+        "length"
+      ]
+    },
+    {
+      "check": "triple",
+      "row": [
+        1,
+        3,
+        384,
+        "SS",
+        2
+      ],
+      "changed": [
+        "text",
+        "exact",
+        "length"
+      ]
+    },
+    {
+      "check": "three_math",
+      "row": [
+        1,
+        3,
+        384,
+        "SS",
+        1
+      ],
+      "changed": [
+        "text",
+        "value"
+      ]
+    },
+    {
+      "check": "combined_math",
+      "row": [
+        1,
+        3,
+        384,
+        "SS",
+        1
+      ],
+      "changed": [
+        "text",
+        "value"
+      ]
+    },
+    {
+      "check": "combined",
+      "row": [
+        1,
+        3,
+        384,
+        "GS",
+        1
+      ],
+      "changed": [
+        "text",
+        "value",
+        "length"
+      ]
+    }
+  ],
+  "three_math": {
+    "comparisons": 192,
+    "min_cosine": 0.9933218955993652,
+    "first": 0,
+    "text": 7,
+    "value": 4,
+    "grade": 0,
+    "exact": 0,
+    "length": 4
+  },
+  "combined_math": {
+    "comparisons": 192,
+    "min_cosine": 0.9976540803909302,
+    "first": 3,
+    "text": 11,
+    "value": 9,
+    "grade": 1,
+    "exact": 1,
+    "length": 4
+  },
+  "low": [
+    {
+      "path": "triple",
+      "row": [
+        0,
+        0,
+        96,
+        "SG",
+        2
+      ],
+      "cos": 0.9845395088195801
+    },
+    {
+      "path": "combined",
+      "row": [
+        0,
+        3,
+        384,
+        "GG",
+        0
+      ],
+      "cos": 0.9798816442489624
+    }
+  ],
+  "matched": 64,
+  "effects": {
+    "triple": {
+      "pairs": 192,
+      "first": 2,
+      "sequence": 9,
+      "trace": 192,
+      "text": 9,
+      "length": 6,
+      "value": 5,
+      "grade": 1,
+      "exact": 1,
+      "tie_a": 23,
+      "tie_b": 20,
+      "cap_a": 0,
+      "cap_b": 0
+    },
+    "three_math": {
+      "pairs": 192,
+      "first": 0,
+      "sequence": 7,
+      "trace": 187,
+      "text": 7,
+      "length": 4,
+      "value": 4,
+      "grade": 0,
+      "exact": 0,
+      "tie_a": 23,
+      "tie_b": 18,
+      "cap_a": 0,
+      "cap_b": 0
+    },
+    "combined": {
+      "pairs": 192,
+      "first": 1,
+      "sequence": 7,
+      "trace": 190,
+      "text": 7,
+      "length": 3,
+      "value": 5,
+      "grade": 0,
+      "exact": 0,
+      "tie_a": 23,
+      "tie_b": 19,
+      "cap_a": 0,
+      "cap_b": 0
+    },
+    "combined_math": {
+      "pairs": 192,
+      "first": 3,
+      "sequence": 11,
+      "trace": 188,
+      "text": 11,
+      "length": 4,
+      "value": 9,
+      "grade": 1,
+      "exact": 1,
+      "tie_a": 23,
+      "tie_b": 18,
+      "cap_a": 0,
+      "cap_b": 0
+    },
+    "three_defaults_math": {
+      "pairs": 192,
+      "first": 2,
+      "sequence": 8,
+      "trace": 191,
+      "text": 8,
+      "length": 4,
+      "value": 5,
+      "grade": 1,
+      "exact": 1,
+      "tie_a": 20,
+      "tie_b": 18,
+      "cap_a": 0,
+      "cap_b": 0
+    },
+    "combined_defaults_math": {
+      "pairs": 240,
+      "first": 2,
+      "sequence": 12,
+      "trace": 237,
+      "text": 12,
+      "length": 6,
+      "value": 10,
+      "grade": 1,
+      "exact": 1,
+      "tie_a": 22,
+      "tie_b": 24,
+      "cap_a": 0,
+      "cap_b": 0
+    },
+    "sole_defaults_math": {
+      "pairs": 48,
+      "first": 0,
+      "sequence": 3,
+      "trace": 48,
+      "text": 3,
+      "length": 3,
+      "value": 1,
+      "grade": 0,
+      "exact": 0,
+      "tie_a": 3,
+      "tie_b": 6,
+      "cap_a": 0,
+      "cap_b": 0
+    }
+  },
+  "one_drift": {
+    "rows": 16,
+    "text": 0,
+    "value": 0,
+    "score": 0,
+    "exact": 0,
+    "length": 0,
+    "first_token": 0,
+    "sequence": 0,
+    "cap": 0,
+    "trace": 16
+  },
+  "direct_drift": {
+    "rows": 192,
+    "text": 7,
+    "value": 5,
+    "score": 0,
+    "exact": 0,
+    "length": 3,
+    "first_token": 1,
+    "sequence": 7,
+    "cap": 0,
+    "trace": 190
+  },
+  "replay_drift": {
+    "rows": 168,
+    "text": 0,
+    "value": 0,
+    "score": 0,
+    "exact": 0,
+    "length": 0,
+    "first_token": 0,
+    "sequence": 0,
+    "cap": 0,
+    "trace": 0
+  },
+  "misses": 0,
+  "registered_default_pass": false,
+  "matched_control_pass": true,
+  "control": "mixed_7b_matched_math"
+}

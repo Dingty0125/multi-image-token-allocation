@@ -1,0 +1,1062 @@
+{
+  "3": {
+    "score.fixed": {
+      "endpoints": {
+        "double": {
+          "n": 12,
+          "pairs": 12,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 5,
+          "pairs": 5,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 7,
+          "pairs": 7,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      },
+      "paired": {
+        "double": {
+          "n": 12,
+          "pairs": 12,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 5,
+          "pairs": 5,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 7,
+          "pairs": 7,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      },
+      "correct": {
+        "double": {
+          "n": 12,
+          "pairs": 12,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 5,
+          "pairs": 5,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 7,
+          "pairs": 7,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      },
+      "two": {
+        "double": {
+          "n": 7,
+          "pairs": 7,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 4,
+          "pairs": 4,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 3,
+          "pairs": 3,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      },
+      "replay": {
+        "double": {
+          "n": 7,
+          "pairs": 7,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 4,
+          "pairs": 4,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 3,
+          "pairs": 3,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      }
+    },
+    "score.native": {
+      "endpoints": {
+        "double": {
+          "n": 11,
+          "pairs": 11,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 1,
+          "pairs": 1,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 10,
+          "pairs": 10,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      },
+      "paired": {
+        "double": {
+          "n": 10,
+          "pairs": 10,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 1,
+          "pairs": 1,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 9,
+          "pairs": 9,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      },
+      "correct": {
+        "double": {
+          "n": 10,
+          "pairs": 10,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 1,
+          "pairs": 1,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 9,
+          "pairs": 9,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      },
+      "two": {
+        "double": {
+          "n": 5,
+          "pairs": 5,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 5,
+          "pairs": 5,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      },
+      "replay": {
+        "double": {
+          "n": 5,
+          "pairs": 5,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 5,
+          "pairs": 5,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      }
+    },
+    "exact.fixed": {
+      "endpoints": {
+        "double": {
+          "n": 9,
+          "pairs": 9,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 3,
+          "pairs": 3,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 6,
+          "pairs": 6,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      },
+      "paired": {
+        "double": {
+          "n": 9,
+          "pairs": 9,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 3,
+          "pairs": 3,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 6,
+          "pairs": 6,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      },
+      "correct": {
+        "double": {
+          "n": 9,
+          "pairs": 9,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 3,
+          "pairs": 3,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 6,
+          "pairs": 6,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      },
+      "two": {
+        "double": {
+          "n": 5,
+          "pairs": 5,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 3,
+          "pairs": 3,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 2,
+          "pairs": 2,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      },
+      "replay": {
+        "double": {
+          "n": 5,
+          "pairs": 5,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 3,
+          "pairs": 3,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 2,
+          "pairs": 2,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      }
+    },
+    "exact.native": {
+      "endpoints": {
+        "double": {
+          "n": 9,
+          "pairs": 9,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 9,
+          "pairs": 9,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      },
+      "paired": {
+        "double": {
+          "n": 8,
+          "pairs": 8,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 8,
+          "pairs": 8,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      },
+      "correct": {
+        "double": {
+          "n": 8,
+          "pairs": 8,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 8,
+          "pairs": 8,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      },
+      "two": {
+        "double": {
+          "n": 5,
+          "pairs": 5,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 5,
+          "pairs": 5,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      },
+      "replay": {
+        "double": {
+          "n": 5,
+          "pairs": 5,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 5,
+          "pairs": 5,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      }
+    }
+  },
+  "7": {
+    "score.fixed": {
+      "endpoints": {
+        "double": {
+          "n": 2,
+          "pairs": 2,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 2,
+          "pairs": 2,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      },
+      "paired": {
+        "double": {
+          "n": 2,
+          "pairs": 2,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 2,
+          "pairs": 2,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      },
+      "correct": {
+        "double": {
+          "n": 2,
+          "pairs": 2,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 2,
+          "pairs": 2,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      },
+      "two": {
+        "double": {
+          "n": 2,
+          "pairs": 2,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 2,
+          "pairs": 2,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      },
+      "replay": {
+        "double": {
+          "n": 2,
+          "pairs": 2,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 2,
+          "pairs": 2,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      }
+    },
+    "score.native": {
+      "endpoints": {
+        "double": {
+          "n": 3,
+          "pairs": 3,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 3,
+          "pairs": 3,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      },
+      "paired": {
+        "double": {
+          "n": 2,
+          "pairs": 2,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 2,
+          "pairs": 2,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      },
+      "correct": {
+        "double": {
+          "n": 2,
+          "pairs": 2,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 2,
+          "pairs": 2,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      },
+      "two": {
+        "double": {
+          "n": 2,
+          "pairs": 2,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 2,
+          "pairs": 2,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      },
+      "replay": {
+        "double": {
+          "n": 2,
+          "pairs": 2,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 2,
+          "pairs": 2,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      }
+    },
+    "exact.fixed": {
+      "endpoints": {
+        "double": {
+          "n": 9,
+          "pairs": 8,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 9,
+          "pairs": 8,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      },
+      "paired": {
+        "double": {
+          "n": 8,
+          "pairs": 8,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 8,
+          "pairs": 8,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      },
+      "correct": {
+        "double": {
+          "n": 8,
+          "pairs": 8,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 8,
+          "pairs": 8,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      },
+      "two": {
+        "double": {
+          "n": 7,
+          "pairs": 7,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 7,
+          "pairs": 7,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      },
+      "replay": {
+        "double": {
+          "n": 7,
+          "pairs": 7,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 7,
+          "pairs": 7,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      }
+    },
+    "exact.native": {
+      "endpoints": {
+        "double": {
+          "n": 5,
+          "pairs": 5,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 5,
+          "pairs": 5,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      },
+      "paired": {
+        "double": {
+          "n": 3,
+          "pairs": 3,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 3,
+          "pairs": 3,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      },
+      "correct": {
+        "double": {
+          "n": 3,
+          "pairs": 3,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 3,
+          "pairs": 3,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      },
+      "two": {
+        "double": {
+          "n": 2,
+          "pairs": 2,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 2,
+          "pairs": 2,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      },
+      "replay": {
+        "double": {
+          "n": 2,
+          "pairs": 2,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "forward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0,
+          "same_amount": 0,
+          "wrong_route": 0
+        },
+        "other": {
+          "n": 2,
+          "pairs": 2,
+          "same_amount": 0,
+          "wrong_route": 0
+        }
+      }
+    }
+  }
+}

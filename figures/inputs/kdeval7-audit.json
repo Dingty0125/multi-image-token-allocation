@@ -1,0 +1,17 @@
+{
+  "key": "kdeval7",
+  "files": 175,
+  "blocks": 173,
+  "requests": 834,
+  "source": "mppeval7",
+  "seconds": 2078.180639922619,
+  "kv_total": 63054544896,
+  "banks": 736,
+  "generations": 40866,
+  "capped": 56,
+  "historical": 5838,
+  "string_drift": 224,
+  "grade_drift": 73,
+  "margin_drift": 2770,
+  "displays": 184
+}

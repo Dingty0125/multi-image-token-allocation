@@ -1,0 +1,3333 @@
+{
+  "bootstrap": {
+    "below": 94866,
+    "contrasts": 24,
+    "critical": 2.9499907949252964,
+    "draws": 100000,
+    "equal": 135,
+    "order": 95000,
+    "seed": 261399
+  },
+  "panels": {
+    "mceval3": {
+      "default": {
+        "cuts": {
+          "also": {
+            "bounds": {
+              "C_to_M": [
+                0,
+                0
+              ],
+              "M_to_C": [
+                0,
+                0
+              ],
+              "P": [
+                -1,
+                0
+              ],
+              "Q": [
+                -1,
+                0
+              ],
+              "change": [
+                -1,
+                1
+              ],
+              "gain": [
+                0,
+                1
+              ]
+            },
+            "clear": {
+              "C_to_M": 0,
+              "M_to_C": 0,
+              "P": 0,
+              "Q": 0,
+              "change": 0,
+              "gain": 0
+            },
+            "misses": 0,
+            "observed": {
+              "C_to_M": 0,
+              "M_to_C": 0,
+              "P": 0,
+              "Q": 0,
+              "change": 0,
+              "gain": 0
+            },
+            "pairs": 0
+          },
+          "any": {
+            "bounds": {
+              "C_to_M": [
+                1,
+                2
+              ],
+              "M_to_C": [
+                0,
+                0
+              ],
+              "P": [
+                -25,
+                -20
+              ],
+              "Q": [
+                -6,
+                0
+              ],
+              "change": [
+                15,
+                24
+              ],
+              "gain": [
+                95,
+                104
+              ]
+            },
+            "clear": {
+              "C_to_M": 1,
+              "M_to_C": 0,
+              "P": -20,
+              "Q": -2,
+              "change": 18,
+              "gain": 90
+            },
+            "misses": 0,
+            "observed": {
+              "C_to_M": 2,
+              "M_to_C": 0,
+              "P": -24,
+              "Q": -3,
+              "change": 21,
+              "gain": 102
+            },
+            "pairs": 32
+          },
+          "cross": {
+            "bounds": {
+              "C_to_M": [
+                0,
+                1
+              ],
+              "M_to_C": [
+                0,
+                0
+              ],
+              "P": [
+                -8,
+                -2
+              ],
+              "Q": [
+                -3,
+                4
+              ],
+              "change": [
+                2,
+                9
+              ],
+              "gain": [
+                28,
+                40
+              ]
+            },
+            "clear": {
+              "C_to_M": 0,
+              "M_to_C": 0,
+              "P": -3,
+              "Q": 1,
+              "change": 4,
+              "gain": 27
+            },
+            "misses": 0,
+            "observed": {
+              "C_to_M": 1,
+              "M_to_C": 0,
+              "P": -7,
+              "Q": 1,
+              "change": 8,
+              "gain": 38
+            },
+            "pairs": 18
+          },
+          "other": {
+            "bounds": {
+              "C_to_M": [
+                1,
+                2
+              ],
+              "M_to_C": [
+                0,
+                0
+              ],
+              "P": [
+                -25,
+                -20
+              ],
+              "Q": [
+                -6,
+                0
+              ],
+              "change": [
+                15,
+                24
+              ],
+              "gain": [
+                95,
+                104
+              ]
+            },
+            "clear": {
+              "C_to_M": 1,
+              "M_to_C": 0,
+              "P": -20,
+              "Q": -2,
+              "change": 18,
+              "gain": 90
+            },
+            "misses": 0,
+            "observed": {
+              "C_to_M": 2,
+              "M_to_C": 0,
+              "P": -24,
+              "Q": -3,
+              "change": 21,
+              "gain": 102
+            },
+            "pairs": 32
+          },
+          "single": {
+            "bounds": {
+              "C_to_M": [
+                1,
+                2
+              ],
+              "M_to_C": [
+                0,
+                0
+              ],
+              "P": [
+                -24,
+                -20
+              ],
+              "Q": [
+                -7,
+                -3
+              ],
+              "change": [
+                13,
+                21
+              ],
+              "gain": [
+                78,
+                89
+              ]
+            },
+            "clear": {
+              "C_to_M": 1,
+              "M_to_C": 0,
+              "P": -19,
+              "Q": -4,
+              "change": 15,
+              "gain": 74
+            },
+            "misses": 0,
+            "observed": {
+              "C_to_M": 2,
+              "M_to_C": 0,
+              "P": -24,
+              "Q": -6,
+              "change": 18,
+              "gain": 88
+            },
+            "pairs": 29
+          }
+        },
+        "errors": [
+          [
+            46,
+            4
+          ],
+          [
+            102,
+            0
+          ]
+        ],
+        "interval": {
+          "P": {
+            "high": 2.210436985350302,
+            "low": -18.877103652016967,
+            "numerator": -24,
+            "observed": "negative",
+            "point": -8.333333333333332,
+            "se": 3.57417058277656,
+            "sign": "open"
+          },
+          "Q": {
+            "high": 8.702367831528871,
+            "low": -10.785701164862205,
+            "numerator": -3,
+            "observed": "negative",
+            "point": -1.0416666666666665,
+            "se": 3.3030728485518175,
+            "sign": "open"
+          },
+          "change": {
+            "high": 12.774599599685008,
+            "low": 1.8087337336483253,
+            "numerator": 21,
+            "observed": "positive",
+            "point": 7.291666666666666,
+            "se": 1.8586271328203205,
+            "sign": "positive"
+          }
+        }
+      },
+      "literal": {
+        "cuts": {
+          "also": {
+            "bounds": {
+              "C_to_M": [
+                0,
+                0
+              ],
+              "M_to_C": [
+                0,
+                0
+              ],
+              "P": [
+                -1,
+                0
+              ],
+              "Q": [
+                -1,
+                0
+              ],
+              "change": [
+                -1,
+                1
+              ],
+              "gain": [
+                0,
+                1
+              ]
+            },
+            "clear": {
+              "C_to_M": 0,
+              "M_to_C": 0,
+              "P": 0,
+              "Q": 0,
+              "change": 0,
+              "gain": 0
+            },
+            "misses": 0,
+            "observed": {
+              "C_to_M": 0,
+              "M_to_C": 0,
+              "P": 0,
+              "Q": 0,
+              "change": 0,
+              "gain": 0
+            },
+            "pairs": 0
+          },
+          "any": {
+            "bounds": {
+              "C_to_M": [
+                2,
+                3
+              ],
+              "M_to_C": [
+                0,
+                0
+              ],
+              "P": [
+                -31,
+                -26
+              ],
+              "Q": [
+                -5,
+                1
+              ],
+              "change": [
+                22,
+                31
+              ],
+              "gain": [
+                98,
+                106
+              ]
+            },
+            "clear": {
+              "C_to_M": 2,
+              "M_to_C": 0,
+              "P": -26,
+              "Q": -1,
+              "change": 25,
+              "gain": 93
+            },
+            "misses": 0,
+            "observed": {
+              "C_to_M": 3,
+              "M_to_C": 0,
+              "P": -31,
+              "Q": -3,
+              "change": 28,
+              "gain": 103
+            },
+            "pairs": 31
+          },
+          "cross": {
+            "bounds": {
+              "C_to_M": [
+                0,
+                1
+              ],
+              "M_to_C": [
+                0,
+                0
+              ],
+              "P": [
+                -12,
+                -6
+              ],
+              "Q": [
+                -5,
+                3
+              ],
+              "change": [
+                4,
+                12
+              ],
+              "gain": [
+                35,
+                47
+              ]
+            },
+            "clear": {
+              "C_to_M": 0,
+              "M_to_C": 0,
+              "P": -7,
+              "Q": 0,
+              "change": 7,
+              "gain": 33
+            },
+            "misses": 0,
+            "observed": {
+              "C_to_M": 1,
+              "M_to_C": 0,
+              "P": -11,
+              "Q": 0,
+              "change": 11,
+              "gain": 45
+            },
+            "pairs": 21
+          },
+          "other": {
+            "bounds": {
+              "C_to_M": [
+                2,
+                3
+              ],
+              "M_to_C": [
+                0,
+                0
+              ],
+              "P": [
+                -31,
+                -26
+              ],
+              "Q": [
+                -5,
+                1
+              ],
+              "change": [
+                22,
+                31
+              ],
+              "gain": [
+                98,
+                106
+              ]
+            },
+            "clear": {
+              "C_to_M": 2,
+              "M_to_C": 0,
+              "P": -26,
+              "Q": -1,
+              "change": 25,
+              "gain": 93
+            },
+            "misses": 0,
+            "observed": {
+              "C_to_M": 3,
+              "M_to_C": 0,
+              "P": -31,
+              "Q": -3,
+              "change": 28,
+              "gain": 103
+            },
+            "pairs": 31
+          },
+          "single": {
+            "bounds": {
+              "C_to_M": [
+                2,
+                3
+              ],
+              "M_to_C": [
+                0,
+                0
+              ],
+              "P": [
+                -30,
+                -26
+              ],
+              "Q": [
+                -7,
+                -2
+              ],
+              "change": [
+                19,
+                28
+              ],
+              "gain": [
+                85,
+                95
+              ]
+            },
+            "clear": {
+              "C_to_M": 2,
+              "M_to_C": 0,
+              "P": -25,
+              "Q": -3,
+              "change": 22,
+              "gain": 80
+            },
+            "misses": 0,
+            "observed": {
+              "C_to_M": 3,
+              "M_to_C": 0,
+              "P": -30,
+              "Q": -5,
+              "change": 25,
+              "gain": 93
+            },
+            "pairs": 29
+          }
+        },
+        "errors": [
+          [
+            71,
+            2
+          ],
+          [
+            103,
+            0
+          ]
+        ],
+        "interval": {
+          "P": {
+            "high": -0.12961235112953404,
+            "low": -21.398165426648244,
+            "numerator": -31,
+            "observed": "negative",
+            "point": -10.76388888888889,
+            "se": 3.604850752772824,
+            "sign": "negative"
+          },
+          "Q": {
+            "high": 8.99090021659571,
+            "low": -11.074233549929044,
+            "numerator": -3,
+            "observed": "negative",
+            "point": -1.0416666666666665,
+            "se": 3.400880741906327,
+            "sign": "open"
+          },
+          "change": {
+            "high": 16.990750726064253,
+            "low": 2.4536937183801912,
+            "numerator": 28,
+            "observed": "positive",
+            "point": 9.722222222222221,
+            "se": 2.463915655718544,
+            "sign": "positive"
+          }
+        }
+      },
+      "n": 288
+    },
+    "mceval7": {
+      "default": {
+        "cuts": {
+          "also": {
+            "bounds": {
+              "C_to_M": [
+                0,
+                0
+              ],
+              "M_to_C": [
+                0,
+                0
+              ],
+              "P": [
+                -1,
+                1
+              ],
+              "Q": [
+                0,
+                1
+              ],
+              "change": [
+                0,
+                1
+              ],
+              "gain": [
+                1,
+                3
+              ]
+            },
+            "clear": {
+              "C_to_M": 0,
+              "M_to_C": 0,
+              "P": 0,
+              "Q": 0,
+              "change": 0,
+              "gain": 1
+            },
+            "misses": 0,
+            "observed": {
+              "C_to_M": 0,
+              "M_to_C": 0,
+              "P": 0,
+              "Q": 0,
+              "change": 0,
+              "gain": 1
+            },
+            "pairs": 1
+          },
+          "any": {
+            "bounds": {
+              "C_to_M": [
+                2,
+                3
+              ],
+              "M_to_C": [
+                0,
+                0
+              ],
+              "P": [
+                -18,
+                -10
+              ],
+              "Q": [
+                -4,
+                0
+              ],
+              "change": [
+                7,
+                17
+              ],
+              "gain": [
+                45,
+                52
+              ]
+            },
+            "clear": {
+              "C_to_M": 2,
+              "M_to_C": 0,
+              "P": -12,
+              "Q": -1,
+              "change": 11,
+              "gain": 39
+            },
+            "misses": 0,
+            "observed": {
+              "C_to_M": 2,
+              "M_to_C": 0,
+              "P": -13,
+              "Q": -1,
+              "change": 12,
+              "gain": 47
+            },
+            "pairs": 25
+          },
+          "cross": {
+            "bounds": {
+              "C_to_M": [
+                0,
+                1
+              ],
+              "M_to_C": [
+                0,
+                0
+              ],
+              "P": [
+                -6,
+                -3
+              ],
+              "Q": [
+                -3,
+                -1
+              ],
+              "change": [
+                1,
+                4
+              ],
+              "gain": [
+                12,
+                15
+              ]
+            },
+            "clear": {
+              "C_to_M": 0,
+              "M_to_C": 0,
+              "P": -3,
+              "Q": -2,
+              "change": 1,
+              "gain": 10
+            },
+            "misses": 0,
+            "observed": {
+              "C_to_M": 0,
+              "M_to_C": 0,
+              "P": -4,
+              "Q": -2,
+              "change": 2,
+              "gain": 13
+            },
+            "pairs": 10
+          },
+          "other": {
+            "bounds": {
+              "C_to_M": [
+                2,
+                3
+              ],
+              "M_to_C": [
+                0,
+                0
+              ],
+              "P": [
+                -19,
+                -10
+              ],
+              "Q": [
+                -5,
+                0
+              ],
+              "change": [
+                7,
+                17
+              ],
+              "gain": [
+                43,
+                51
+              ]
+            },
+            "clear": {
+              "C_to_M": 2,
+              "M_to_C": 0,
+              "P": -13,
+              "Q": -2,
+              "change": 11,
+              "gain": 37
+            },
+            "misses": 0,
+            "observed": {
+              "C_to_M": 2,
+              "M_to_C": 0,
+              "P": -13,
+              "Q": -1,
+              "change": 12,
+              "gain": 46
+            },
+            "pairs": 25
+          },
+          "single": {
+            "bounds": {
+              "C_to_M": [
+                0,
+                1
+              ],
+              "M_to_C": [
+                0,
+                0
+              ],
+              "P": [
+                -15,
+                -8
+              ],
+              "Q": [
+                -4,
+                1
+              ],
+              "change": [
+                6,
+                14
+              ],
+              "gain": [
+                35,
+                41
+              ]
+            },
+            "clear": {
+              "C_to_M": 0,
+              "M_to_C": 0,
+              "P": -10,
+              "Q": -2,
+              "change": 8,
+              "gain": 30
+            },
+            "misses": 0,
+            "observed": {
+              "C_to_M": 0,
+              "M_to_C": 0,
+              "P": -10,
+              "Q": 0,
+              "change": 10,
+              "gain": 38
+            },
+            "pairs": 21
+          }
+        },
+        "errors": [
+          [
+            71,
+            0
+          ],
+          [
+            46,
+            1
+          ]
+        ],
+        "interval": {
+          "P": {
+            "high": 1.8233806007597078,
+            "low": -10.851158378537486,
+            "numerator": -13,
+            "observed": "negative",
+            "point": -4.513888888888888,
+            "se": 2.1482336489151916,
+            "sign": "open"
+          },
+          "Q": {
+            "high": 6.046068690905309,
+            "low": -6.740513135349754,
+            "numerator": -1,
+            "observed": "negative",
+            "point": -0.3472222222222222,
+            "se": 2.1672240212157785,
+            "sign": "open"
+          },
+          "change": {
+            "high": 8.95092703042112,
+            "low": -0.6175936970877859,
+            "numerator": 12,
+            "observed": "positive",
+            "point": 4.166666666666666,
+            "se": 1.6217882347241717,
+            "sign": "open"
+          }
+        }
+      },
+      "literal": {
+        "cuts": {
+          "also": {
+            "bounds": {
+              "C_to_M": [
+                0,
+                0
+              ],
+              "M_to_C": [
+                0,
+                0
+              ],
+              "P": [
+                0,
+                2
+              ],
+              "Q": [
+                0,
+                1
+              ],
+              "change": [
+                -1,
+                0
+              ],
+              "gain": [
+                2,
+                4
+              ]
+            },
+            "clear": {
+              "C_to_M": 0,
+              "M_to_C": 0,
+              "P": 0,
+              "Q": 0,
+              "change": 0,
+              "gain": 2
+            },
+            "misses": 0,
+            "observed": {
+              "C_to_M": 0,
+              "M_to_C": 0,
+              "P": 0,
+              "Q": 0,
+              "change": 0,
+              "gain": 2
+            },
+            "pairs": 2
+          },
+          "any": {
+            "bounds": {
+              "C_to_M": [
+                3,
+                4
+              ],
+              "M_to_C": [
+                1,
+                1
+              ],
+              "P": [
+                -13,
+                -11
+              ],
+              "Q": [
+                -5,
+                -4
+              ],
+              "change": [
+                6,
+                9
+              ],
+              "gain": [
+                44,
+                50
+              ]
+            },
+            "clear": {
+              "C_to_M": 3,
+              "M_to_C": 1,
+              "P": -10,
+              "Q": -5,
+              "change": 5,
+              "gain": 42
+            },
+            "misses": 0,
+            "observed": {
+              "C_to_M": 3,
+              "M_to_C": 1,
+              "P": -11,
+              "Q": -5,
+              "change": 6,
+              "gain": 45
+            },
+            "pairs": 25
+          },
+          "cross": {
+            "bounds": {
+              "C_to_M": [
+                2,
+                2
+              ],
+              "M_to_C": [
+                1,
+                1
+              ],
+              "P": [
+                -4,
+                -1
+              ],
+              "Q": [
+                -2,
+                0
+              ],
+              "change": [
+                0,
+                3
+              ],
+              "gain": [
+                23,
+                32
+              ]
+            },
+            "clear": {
+              "C_to_M": 2,
+              "M_to_C": 1,
+              "P": -3,
+              "Q": -1,
+              "change": 2,
+              "gain": 23
+            },
+            "misses": 0,
+            "observed": {
+              "C_to_M": 2,
+              "M_to_C": 1,
+              "P": -1,
+              "Q": -1,
+              "change": 0,
+              "gain": 27
+            },
+            "pairs": 18
+          },
+          "other": {
+            "bounds": {
+              "C_to_M": [
+                3,
+                4
+              ],
+              "M_to_C": [
+                1,
+                1
+              ],
+              "P": [
+                -15,
+                -11
+              ],
+              "Q": [
+                -6,
+                -4
+              ],
+              "change": [
+                6,
+                10
+              ],
+              "gain": [
+                40,
+                48
+              ]
+            },
+            "clear": {
+              "C_to_M": 3,
+              "M_to_C": 1,
+              "P": -12,
+              "Q": -6,
+              "change": 6,
+              "gain": 38
+            },
+            "misses": 0,
+            "observed": {
+              "C_to_M": 3,
+              "M_to_C": 1,
+              "P": -11,
+              "Q": -5,
+              "change": 6,
+              "gain": 43
+            },
+            "pairs": 24
+          },
+          "single": {
+            "bounds": {
+              "C_to_M": [
+                2,
+                3
+              ],
+              "M_to_C": [
+                1,
+                1
+              ],
+              "P": [
+                -8,
+                -4
+              ],
+              "Q": [
+                -4,
+                -2
+              ],
+              "change": [
+                1,
+                5
+              ],
+              "gain": [
+                31,
+                39
+              ]
+            },
+            "clear": {
+              "C_to_M": 2,
+              "M_to_C": 1,
+              "P": -5,
+              "Q": -4,
+              "change": 1,
+              "gain": 29
+            },
+            "misses": 0,
+            "observed": {
+              "C_to_M": 2,
+              "M_to_C": 1,
+              "P": -4,
+              "Q": -3,
+              "change": 1,
+              "gain": 34
+            },
+            "pairs": 21
+          }
+        },
+        "errors": [
+          [
+            147,
+            1
+          ],
+          [
+            43,
+            2
+          ]
+        ],
+        "interval": {
+          "P": {
+            "high": 1.3841273834554788,
+            "low": -9.023016272344368,
+            "numerator": -11,
+            "observed": "negative",
+            "point": -3.819444444444444,
+            "se": 1.7639281576238595,
+            "sign": "open"
+          },
+          "Q": {
+            "high": 3.519082442567847,
+            "low": -6.991304664790069,
+            "numerator": -5,
+            "observed": "negative",
+            "point": -1.7361111111111112,
+            "se": 1.7814271023215302,
+            "sign": "open"
+          },
+          "change": {
+            "high": 7.986111111111111,
+            "low": -3.819444444444444,
+            "numerator": 6,
+            "observed": "positive",
+            "point": 2.083333333333333,
+            "se": 2.000947863271979,
+            "sign": "open"
+          }
+        }
+      },
+      "n": 288
+    },
+    "mheval3": {
+      "default": {
+        "cuts": {
+          "also": {
+            "bounds": {
+              "C_to_M": [
+                1,
+                2
+              ],
+              "M_to_C": [
+                0,
+                1
+              ],
+              "P": [
+                -8,
+                0
+              ],
+              "Q": [
+                -5,
+                1
+              ],
+              "change": [
+                -3,
+                7
+              ],
+              "gain": [
+                5,
+                16
+              ]
+            },
+            "clear": {
+              "C_to_M": 1,
+              "M_to_C": 0,
+              "P": -2,
+              "Q": 0,
+              "change": 2,
+              "gain": 4
+            },
+            "misses": 0,
+            "observed": {
+              "C_to_M": 2,
+              "M_to_C": 0,
+              "P": -5,
+              "Q": -1,
+              "change": 4,
+              "gain": 8
+            },
+            "pairs": 5
+          },
+          "any": {
+            "bounds": {
+              "C_to_M": [
+                15,
+                21
+              ],
+              "M_to_C": [
+                0,
+                2
+              ],
+              "P": [
+                -43,
+                -12
+              ],
+              "Q": [
+                63,
+                88
+              ],
+              "change": [
+                81,
+                126
+              ],
+              "gain": [
+                250,
+                280
+              ]
+            },
+            "clear": {
+              "C_to_M": 15,
+              "M_to_C": 0,
+              "P": -25,
+              "Q": 67,
+              "change": 92,
+              "gain": 222
+            },
+            "misses": 0,
+            "observed": {
+              "C_to_M": 18,
+              "M_to_C": 1,
+              "P": -28,
+              "Q": 76,
+              "change": 104,
+              "gain": 259
+            },
+            "pairs": 95
+          },
+          "cross": {
+            "bounds": {
+              "C_to_M": [
+                4,
+                5
+              ],
+              "M_to_C": [
+                0,
+                0
+              ],
+              "P": [
+                -4,
+                13
+              ],
+              "Q": [
+                23,
+                40
+              ],
+              "change": [
+                18,
+                38
+              ],
+              "gain": [
+                50,
+                72
+              ]
+            },
+            "clear": {
+              "C_to_M": 4,
+              "M_to_C": 0,
+              "P": 3,
+              "Q": 26,
+              "change": 23,
+              "gain": 44
+            },
+            "misses": 0,
+            "observed": {
+              "C_to_M": 5,
+              "M_to_C": 0,
+              "P": 7,
+              "Q": 35,
+              "change": 28,
+              "gain": 62
+            },
+            "pairs": 33
+          },
+          "other": {
+            "bounds": {
+              "C_to_M": [
+                13,
+                20
+              ],
+              "M_to_C": [
+                0,
+                1
+              ],
+              "P": [
+                -37,
+                -9
+              ],
+              "Q": [
+                67,
+                89
+              ],
+              "change": [
+                81,
+                122
+              ],
+              "gain": [
+                243,
+                267
+              ]
+            },
+            "clear": {
+              "C_to_M": 13,
+              "M_to_C": 0,
+              "P": -21,
+              "Q": 66,
+              "change": 87,
+              "gain": 216
+            },
+            "misses": 0,
+            "observed": {
+              "C_to_M": 16,
+              "M_to_C": 1,
+              "P": -23,
+              "Q": 77,
+              "change": 100,
+              "gain": 251
+            },
+            "pairs": 92
+          },
+          "single": {
+            "bounds": {
+              "C_to_M": [
+                11,
+                17
+              ],
+              "M_to_C": [
+                0,
+                1
+              ],
+              "P": [
+                -38,
+                -11
+              ],
+              "Q": [
+                43,
+                63
+              ],
+              "change": [
+                60,
+                95
+              ],
+              "gain": [
+                177,
+                205
+              ]
+            },
+            "clear": {
+              "C_to_M": 11,
+              "M_to_C": 0,
+              "P": -23,
+              "Q": 44,
+              "change": 67,
+              "gain": 157
+            },
+            "misses": 0,
+            "observed": {
+              "C_to_M": 13,
+              "M_to_C": 1,
+              "P": -24,
+              "Q": 52,
+              "change": 76,
+              "gain": 190
+            },
+            "pairs": 76
+          }
+        },
+        "errors": [
+          [
+            272,
+            35
+          ],
+          [
+            251,
+            8
+          ]
+        ],
+        "interval": {
+          "P": {
+            "high": 2.3243980648306195,
+            "low": -6.552339241301209,
+            "numerator": -23,
+            "observed": "negative",
+            "point": -2.1139705882352944,
+            "se": 1.504536441503814,
+            "sign": "open"
+          },
+          "Q": {
+            "high": 12.10952228081662,
+            "low": 2.044889483889264,
+            "numerator": 77,
+            "observed": "positive",
+            "point": 7.077205882352942,
+            "se": 1.705875288533269,
+            "sign": "positive"
+          },
+          "change": {
+            "high": 13.236156966898841,
+            "low": 5.146195974277631,
+            "numerator": 100,
+            "observed": "positive",
+            "point": 9.191176470588236,
+            "se": 1.37118410785178,
+            "sign": "positive"
+          }
+        }
+      },
+      "literal": {
+        "cuts": {
+          "also": {
+            "bounds": {
+              "C_to_M": [
+                1,
+                2
+              ],
+              "M_to_C": [
+                0,
+                1
+              ],
+              "P": [
+                -8,
+                0
+              ],
+              "Q": [
+                -5,
+                1
+              ],
+              "change": [
+                -3,
+                7
+              ],
+              "gain": [
+                5,
+                16
+              ]
+            },
+            "clear": {
+              "C_to_M": 1,
+              "M_to_C": 0,
+              "P": -2,
+              "Q": 0,
+              "change": 2,
+              "gain": 4
+            },
+            "misses": 0,
+            "observed": {
+              "C_to_M": 2,
+              "M_to_C": 0,
+              "P": -5,
+              "Q": -1,
+              "change": 4,
+              "gain": 8
+            },
+            "pairs": 5
+          },
+          "any": {
+            "bounds": {
+              "C_to_M": [
+                15,
+                21
+              ],
+              "M_to_C": [
+                0,
+                2
+              ],
+              "P": [
+                -43,
+                -12
+              ],
+              "Q": [
+                63,
+                88
+              ],
+              "change": [
+                81,
+                126
+              ],
+              "gain": [
+                250,
+                280
+              ]
+            },
+            "clear": {
+              "C_to_M": 15,
+              "M_to_C": 0,
+              "P": -25,
+              "Q": 67,
+              "change": 92,
+              "gain": 222
+            },
+            "misses": 0,
+            "observed": {
+              "C_to_M": 18,
+              "M_to_C": 1,
+              "P": -28,
+              "Q": 76,
+              "change": 104,
+              "gain": 259
+            },
+            "pairs": 95
+          },
+          "cross": {
+            "bounds": {
+              "C_to_M": [
+                4,
+                5
+              ],
+              "M_to_C": [
+                0,
+                0
+              ],
+              "P": [
+                -4,
+                13
+              ],
+              "Q": [
+                23,
+                40
+              ],
+              "change": [
+                18,
+                38
+              ],
+              "gain": [
+                50,
+                72
+              ]
+            },
+            "clear": {
+              "C_to_M": 4,
+              "M_to_C": 0,
+              "P": 3,
+              "Q": 26,
+              "change": 23,
+              "gain": 44
+            },
+            "misses": 0,
+            "observed": {
+              "C_to_M": 5,
+              "M_to_C": 0,
+              "P": 7,
+              "Q": 35,
+              "change": 28,
+              "gain": 62
+            },
+            "pairs": 33
+          },
+          "other": {
+            "bounds": {
+              "C_to_M": [
+                13,
+                20
+              ],
+              "M_to_C": [
+                0,
+                1
+              ],
+              "P": [
+                -37,
+                -9
+              ],
+              "Q": [
+                67,
+                89
+              ],
+              "change": [
+                81,
+                122
+              ],
+              "gain": [
+                243,
+                267
+              ]
+            },
+            "clear": {
+              "C_to_M": 13,
+              "M_to_C": 0,
+              "P": -21,
+              "Q": 66,
+              "change": 87,
+              "gain": 216
+            },
+            "misses": 0,
+            "observed": {
+              "C_to_M": 16,
+              "M_to_C": 1,
+              "P": -23,
+              "Q": 77,
+              "change": 100,
+              "gain": 251
+            },
+            "pairs": 92
+          },
+          "single": {
+            "bounds": {
+              "C_to_M": [
+                11,
+                17
+              ],
+              "M_to_C": [
+                0,
+                1
+              ],
+              "P": [
+                -38,
+                -11
+              ],
+              "Q": [
+                43,
+                63
+              ],
+              "change": [
+                60,
+                95
+              ],
+              "gain": [
+                177,
+                205
+              ]
+            },
+            "clear": {
+              "C_to_M": 11,
+              "M_to_C": 0,
+              "P": -23,
+              "Q": 44,
+              "change": 67,
+              "gain": 157
+            },
+            "misses": 0,
+            "observed": {
+              "C_to_M": 13,
+              "M_to_C": 1,
+              "P": -24,
+              "Q": 52,
+              "change": 76,
+              "gain": 190
+            },
+            "pairs": 76
+          }
+        },
+        "errors": [
+          [
+            272,
+            35
+          ],
+          [
+            251,
+            8
+          ]
+        ],
+        "interval": {
+          "P": {
+            "high": 2.3243980648306195,
+            "low": -6.552339241301209,
+            "numerator": -23,
+            "observed": "negative",
+            "point": -2.1139705882352944,
+            "se": 1.504536441503814,
+            "sign": "open"
+          },
+          "Q": {
+            "high": 12.10952228081662,
+            "low": 2.044889483889264,
+            "numerator": 77,
+            "observed": "positive",
+            "point": 7.077205882352942,
+            "se": 1.705875288533269,
+            "sign": "positive"
+          },
+          "change": {
+            "high": 13.236156966898841,
+            "low": 5.146195974277631,
+            "numerator": 100,
+            "observed": "positive",
+            "point": 9.191176470588236,
+            "se": 1.37118410785178,
+            "sign": "positive"
+          }
+        }
+      },
+      "n": 1088,
+      "votes": {
+        "any": {
+          "cutoffs": [
+            {
+              "P": -19,
+              "Q": 63,
+              "change": 82,
+              "gain": 194
+            },
+            {
+              "P": -27,
+              "Q": 76,
+              "change": 103,
+              "gain": 245
+            },
+            {
+              "P": -31,
+              "Q": 74,
+              "change": 105,
+              "gain": 249
+            },
+            {
+              "P": -30,
+              "Q": 74,
+              "change": 104,
+              "gain": 251
+            },
+            {
+              "P": -28,
+              "Q": 75,
+              "change": 103,
+              "gain": 258
+            },
+            {
+              "P": -27,
+              "Q": 77,
+              "change": 104,
+              "gain": 256
+            },
+            {
+              "P": -25,
+              "Q": 73,
+              "change": 98,
+              "gain": 233
+            },
+            {
+              "P": -26,
+              "Q": 65,
+              "change": 91,
+              "gain": 209
+            },
+            {
+              "P": -15,
+              "Q": 65,
+              "change": 80,
+              "gain": 173
+            },
+            {
+              "P": -16,
+              "Q": 43,
+              "change": 59,
+              "gain": 115
+            }
+          ],
+          "fixed": {
+            "common": {
+              "P": [
+                -31,
+                -15
+              ],
+              "Q": [
+                43,
+                77
+              ],
+              "change": [
+                59,
+                105
+              ],
+              "gain": [
+                115,
+                258
+              ]
+            },
+            "request": {
+              "P": [
+                -65,
+                17
+              ],
+              "Q": [
+                6,
+                110
+              ],
+              "change": [
+                50,
+                114
+              ],
+              "gain": [
+                115,
+                275
+              ]
+            }
+          },
+          "free": {
+            "common": {
+              "P": [
+                -43,
+                -3
+              ],
+              "Q": [
+                38,
+                88
+              ],
+              "change": [
+                47,
+                124
+              ],
+              "gain": [
+                112,
+                278
+              ]
+            },
+            "request": {
+              "P": [
+                -77,
+                32
+              ],
+              "Q": [
+                -3,
+                122
+              ],
+              "change": [
+                27,
+                136
+              ],
+              "gain": [
+                112,
+                303
+              ]
+            }
+          }
+        },
+        "cross": {
+          "cutoffs": [
+            {
+              "P": 0,
+              "Q": 21,
+              "change": 21,
+              "gain": 38
+            },
+            {
+              "P": 5,
+              "Q": 32,
+              "change": 27,
+              "gain": 51
+            },
+            {
+              "P": 5,
+              "Q": 33,
+              "change": 28,
+              "gain": 53
+            },
+            {
+              "P": 6,
+              "Q": 34,
+              "change": 28,
+              "gain": 58
+            },
+            {
+              "P": 7,
+              "Q": 34,
+              "change": 27,
+              "gain": 61
+            },
+            {
+              "P": 8,
+              "Q": 36,
+              "change": 28,
+              "gain": 59
+            },
+            {
+              "P": 4,
+              "Q": 30,
+              "change": 26,
+              "gain": 50
+            },
+            {
+              "P": 6,
+              "Q": 29,
+              "change": 23,
+              "gain": 45
+            },
+            {
+              "P": 2,
+              "Q": 24,
+              "change": 22,
+              "gain": 37
+            },
+            {
+              "P": 1,
+              "Q": 11,
+              "change": 10,
+              "gain": 17
+            }
+          ],
+          "fixed": {
+            "common": {
+              "P": [
+                0,
+                8
+              ],
+              "Q": [
+                11,
+                36
+              ],
+              "change": [
+                10,
+                28
+              ],
+              "gain": [
+                17,
+                61
+              ]
+            },
+            "request": {
+              "P": [
+                -8,
+                16
+              ],
+              "Q": [
+                5,
+                40
+              ],
+              "change": [
+                9,
+                28
+              ],
+              "gain": [
+                17,
+                62
+              ]
+            }
+          },
+          "free": {
+            "common": {
+              "P": [
+                -4,
+                14
+              ],
+              "Q": [
+                6,
+                40
+              ],
+              "change": [
+                2,
+                36
+              ],
+              "gain": [
+                12,
+                70
+              ]
+            },
+            "request": {
+              "P": [
+                -14,
+                22
+              ],
+              "Q": [
+                -1,
+                43
+              ],
+              "change": [
+                -1,
+                37
+              ],
+              "gain": [
+                12,
+                76
+              ]
+            }
+          }
+        },
+        "other": {
+          "cutoffs": [
+            {
+              "P": -18,
+              "Q": 62,
+              "change": 80,
+              "gain": 192
+            },
+            {
+              "P": -24,
+              "Q": 75,
+              "change": 99,
+              "gain": 239
+            },
+            {
+              "P": -26,
+              "Q": 75,
+              "change": 101,
+              "gain": 241
+            },
+            {
+              "P": -25,
+              "Q": 75,
+              "change": 100,
+              "gain": 243
+            },
+            {
+              "P": -23,
+              "Q": 76,
+              "change": 99,
+              "gain": 250
+            },
+            {
+              "P": -22,
+              "Q": 78,
+              "change": 100,
+              "gain": 248
+            },
+            {
+              "P": -23,
+              "Q": 74,
+              "change": 97,
+              "gain": 229
+            },
+            {
+              "P": -25,
+              "Q": 65,
+              "change": 90,
+              "gain": 206
+            },
+            {
+              "P": -14,
+              "Q": 65,
+              "change": 79,
+              "gain": 170
+            },
+            {
+              "P": -15,
+              "Q": 42,
+              "change": 57,
+              "gain": 113
+            }
+          ],
+          "fixed": {
+            "common": {
+              "P": [
+                -26,
+                -14
+              ],
+              "Q": [
+                42,
+                78
+              ],
+              "change": [
+                57,
+                101
+              ],
+              "gain": [
+                113,
+                250
+              ]
+            },
+            "request": {
+              "P": [
+                -60,
+                18
+              ],
+              "Q": [
+                8,
+                108
+              ],
+              "change": [
+                49,
+                109
+              ],
+              "gain": [
+                113,
+                267
+              ]
+            }
+          },
+          "free": {
+            "common": {
+              "P": [
+                -37,
+                -2
+              ],
+              "Q": [
+                37,
+                89
+              ],
+              "change": [
+                45,
+                120
+              ],
+              "gain": [
+                110,
+                265
+              ]
+            },
+            "request": {
+              "P": [
+                -70,
+                30
+              ],
+              "Q": [
+                3,
+                119
+              ],
+              "change": [
+                32,
+                131
+              ],
+              "gain": [
+                110,
+                286
+              ]
+            }
+          }
+        },
+        "single": {
+          "cutoffs": [
+            {
+              "P": -21,
+              "Q": 40,
+              "change": 61,
+              "gain": 139
+            },
+            {
+              "P": -25,
+              "Q": 51,
+              "change": 76,
+              "gain": 176
+            },
+            {
+              "P": -27,
+              "Q": 50,
+              "change": 77,
+              "gain": 179
+            },
+            {
+              "P": -26,
+              "Q": 49,
+              "change": 75,
+              "gain": 182
+            },
+            {
+              "P": -24,
+              "Q": 51,
+              "change": 75,
+              "gain": 189
+            },
+            {
+              "P": -23,
+              "Q": 53,
+              "change": 76,
+              "gain": 187
+            },
+            {
+              "P": -24,
+              "Q": 49,
+              "change": 73,
+              "gain": 170
+            },
+            {
+              "P": -25,
+              "Q": 44,
+              "change": 69,
+              "gain": 157
+            },
+            {
+              "P": -18,
+              "Q": 42,
+              "change": 60,
+              "gain": 129
+            },
+            {
+              "P": -17,
+              "Q": 24,
+              "change": 41,
+              "gain": 82
+            }
+          ],
+          "fixed": {
+            "common": {
+              "P": [
+                -27,
+                -17
+              ],
+              "Q": [
+                24,
+                53
+              ],
+              "change": [
+                41,
+                77
+              ],
+              "gain": [
+                82,
+                189
+              ]
+            },
+            "request": {
+              "P": [
+                -56,
+                11
+              ],
+              "Q": [
+                -5,
+                78
+              ],
+              "change": [
+                34,
+                84
+              ],
+              "gain": [
+                82,
+                202
+              ]
+            }
+          },
+          "free": {
+            "common": {
+              "P": [
+                -38,
+                -8
+              ],
+              "Q": [
+                20,
+                63
+              ],
+              "change": [
+                31,
+                93
+              ],
+              "gain": [
+                77,
+                203
+              ]
+            },
+            "request": {
+              "P": [
+                -65,
+                22
+              ],
+              "Q": [
+                -10,
+                87
+              ],
+              "change": [
+                18,
+                102
+              ],
+              "gain": [
+                77,
+                222
+              ]
+            }
+          }
+        }
+      }
+    },
+    "mheval7": {
+      "default": {
+        "cuts": {
+          "also": {
+            "bounds": {
+              "C_to_M": [
+                1,
+                2
+              ],
+              "M_to_C": [
+                0,
+                0
+              ],
+              "P": [
+                -11,
+                -5
+              ],
+              "Q": [
+                -4,
+                0
+              ],
+              "change": [
+                3,
+                10
+              ],
+              "gain": [
+                8,
+                14
+              ]
+            },
+            "clear": {
+              "C_to_M": 1,
+              "M_to_C": 0,
+              "P": -6,
+              "Q": -1,
+              "change": 5,
+              "gain": 6
+            },
+            "misses": 1,
+            "observed": {
+              "C_to_M": 2,
+              "M_to_C": 0,
+              "P": -8,
+              "Q": -1,
+              "change": 7,
+              "gain": 10
+            },
+            "pairs": 10
+          },
+          "any": {
+            "bounds": {
+              "C_to_M": [
+                20,
+                28
+              ],
+              "M_to_C": [
+                0,
+                1
+              ],
+              "P": [
+                -75,
+                -47
+              ],
+              "Q": [
+                31,
+                53
+              ],
+              "change": [
+                81,
+                125
+              ],
+              "gain": [
+                122,
+                147
+              ]
+            },
+            "clear": {
+              "C_to_M": 20,
+              "M_to_C": 0,
+              "P": -51,
+              "Q": 34,
+              "change": 85,
+              "gain": 98
+            },
+            "misses": 3,
+            "observed": {
+              "C_to_M": 24,
+              "M_to_C": 1,
+              "P": -62,
+              "Q": 45,
+              "change": 107,
+              "gain": 134
+            },
+            "pairs": 77
+          },
+          "cross": {
+            "bounds": {
+              "C_to_M": [
+                2,
+                2
+              ],
+              "M_to_C": [
+                0,
+                0
+              ],
+              "P": [
+                -4,
+                -1
+              ],
+              "Q": [
+                4,
+                12
+              ],
+              "change": [
+                6,
+                15
+              ],
+              "gain": [
+                15,
+                23
+              ]
+            },
+            "clear": {
+              "C_to_M": 2,
+              "M_to_C": 0,
+              "P": -2,
+              "Q": 6,
+              "change": 8,
+              "gain": 11
+            },
+            "misses": 0,
+            "observed": {
+              "C_to_M": 2,
+              "M_to_C": 0,
+              "P": -3,
+              "Q": 12,
+              "change": 15,
+              "gain": 22
+            },
+            "pairs": 15
+          },
+          "other": {
+            "bounds": {
+              "C_to_M": [
+                19,
+                26
+              ],
+              "M_to_C": [
+                0,
+                1
+              ],
+              "P": [
+                -64,
+                -41
+              ],
+              "Q": [
+                34,
+                54
+              ],
+              "change": [
+                78,
+                116
+              ],
+              "gain": [
+                113,
+                134
+              ]
+            },
+            "clear": {
+              "C_to_M": 19,
+              "M_to_C": 0,
+              "P": -45,
+              "Q": 35,
+              "change": 80,
+              "gain": 92
+            },
+            "misses": 2,
+            "observed": {
+              "C_to_M": 22,
+              "M_to_C": 1,
+              "P": -54,
+              "Q": 46,
+              "change": 100,
+              "gain": 124
+            },
+            "pairs": 71
+          },
+          "single": {
+            "bounds": {
+              "C_to_M": [
+                9,
+                11
+              ],
+              "M_to_C": [
+                0,
+                0
+              ],
+              "P": [
+                -41,
+                -32
+              ],
+              "Q": [
+                7,
+                20
+              ],
+              "change": [
+                40,
+                60
+              ],
+              "gain": [
+                68,
+                77
+              ]
+            },
+            "clear": {
+              "C_to_M": 9,
+              "M_to_C": 0,
+              "P": -30,
+              "Q": 14,
+              "change": 44,
+              "gain": 55
+            },
+            "misses": 1,
+            "observed": {
+              "C_to_M": 10,
+              "M_to_C": 0,
+              "P": -39,
+              "Q": 15,
+              "change": 54,
+              "gain": 72
+            },
+            "pairs": 43
+          }
+        },
+        "errors": [
+          [
+            241,
+            34
+          ],
+          [
+            124,
+            10
+          ]
+        ],
+        "interval": {
+          "P": {
+            "high": -1.9347570754528238,
+            "low": -7.991713512782471,
+            "numerator": -54,
+            "observed": "negative",
+            "point": -4.963235294117648,
+            "se": 1.0266059893727617,
+            "sign": "negative"
+          },
+          "Q": {
+            "high": 7.105600680100925,
+            "low": 1.3502816728402525,
+            "numerator": 46,
+            "observed": "positive",
+            "point": 4.227941176470589,
+            "se": 0.9754808416963919,
+            "sign": "positive"
+          },
+          "change": {
+            "high": 12.873554511026446,
+            "low": 5.508798430150024,
+            "numerator": 100,
+            "observed": "positive",
+            "point": 9.191176470588236,
+            "se": 1.2482676375712087,
+            "sign": "positive"
+          }
+        }
+      },
+      "literal": {
+        "cuts": {
+          "also": {
+            "bounds": {
+              "C_to_M": [
+                1,
+                2
+              ],
+              "M_to_C": [
+                0,
+                0
+              ],
+              "P": [
+                -11,
+                -5
+              ],
+              "Q": [
+                -4,
+                0
+              ],
+              "change": [
+                3,
+                10
+              ],
+              "gain": [
+                8,
+                14
+              ]
+            },
+            "clear": {
+              "C_to_M": 1,
+              "M_to_C": 0,
+              "P": -6,
+              "Q": -1,
+              "change": 5,
+              "gain": 6
+            },
+            "misses": 1,
+            "observed": {
+              "C_to_M": 2,
+              "M_to_C": 0,
+              "P": -8,
+              "Q": -1,
+              "change": 7,
+              "gain": 10
+            },
+            "pairs": 10
+          },
+          "any": {
+            "bounds": {
+              "C_to_M": [
+                20,
+                28
+              ],
+              "M_to_C": [
+                0,
+                1
+              ],
+              "P": [
+                -75,
+                -47
+              ],
+              "Q": [
+                31,
+                53
+              ],
+              "change": [
+                81,
+                125
+              ],
+              "gain": [
+                122,
+                147
+              ]
+            },
+            "clear": {
+              "C_to_M": 20,
+              "M_to_C": 0,
+              "P": -51,
+              "Q": 34,
+              "change": 85,
+              "gain": 98
+            },
+            "misses": 3,
+            "observed": {
+              "C_to_M": 24,
+              "M_to_C": 1,
+              "P": -62,
+              "Q": 45,
+              "change": 107,
+              "gain": 134
+            },
+            "pairs": 77
+          },
+          "cross": {
+            "bounds": {
+              "C_to_M": [
+                2,
+                2
+              ],
+              "M_to_C": [
+                0,
+                0
+              ],
+              "P": [
+                -4,
+                -1
+              ],
+              "Q": [
+                4,
+                12
+              ],
+              "change": [
+                6,
+                15
+              ],
+              "gain": [
+                15,
+                23
+              ]
+            },
+            "clear": {
+              "C_to_M": 2,
+              "M_to_C": 0,
+              "P": -2,
+              "Q": 6,
+              "change": 8,
+              "gain": 11
+            },
+            "misses": 0,
+            "observed": {
+              "C_to_M": 2,
+              "M_to_C": 0,
+              "P": -3,
+              "Q": 12,
+              "change": 15,
+              "gain": 22
+            },
+            "pairs": 15
+          },
+          "other": {
+            "bounds": {
+              "C_to_M": [
+                19,
+                26
+              ],
+              "M_to_C": [
+                0,
+                1
+              ],
+              "P": [
+                -64,
+                -41
+              ],
+              "Q": [
+                34,
+                54
+              ],
+              "change": [
+                78,
+                116
+              ],
+              "gain": [
+                113,
+                134
+              ]
+            },
+            "clear": {
+              "C_to_M": 19,
+              "M_to_C": 0,
+              "P": -45,
+              "Q": 35,
+              "change": 80,
+              "gain": 92
+            },
+            "misses": 2,
+            "observed": {
+              "C_to_M": 22,
+              "M_to_C": 1,
+              "P": -54,
+              "Q": 46,
+              "change": 100,
+              "gain": 124
+            },
+            "pairs": 71
+          },
+          "single": {
+            "bounds": {
+              "C_to_M": [
+                9,
+                11
+              ],
+              "M_to_C": [
+                0,
+                0
+              ],
+              "P": [
+                -41,
+                -32
+              ],
+              "Q": [
+                7,
+                20
+              ],
+              "change": [
+                40,
+                60
+              ],
+              "gain": [
+                68,
+                77
+              ]
+            },
+            "clear": {
+              "C_to_M": 9,
+              "M_to_C": 0,
+              "P": -30,
+              "Q": 14,
+              "change": 44,
+              "gain": 55
+            },
+            "misses": 1,
+            "observed": {
+              "C_to_M": 10,
+              "M_to_C": 0,
+              "P": -39,
+              "Q": 15,
+              "change": 54,
+              "gain": 72
+            },
+            "pairs": 43
+          }
+        },
+        "errors": [
+          [
+            241,
+            34
+          ],
+          [
+            124,
+            10
+          ]
+        ],
+        "interval": {
+          "P": {
+            "high": -1.9347570754528238,
+            "low": -7.991713512782471,
+            "numerator": -54,
+            "observed": "negative",
+            "point": -4.963235294117648,
+            "se": 1.0266059893727617,
+            "sign": "negative"
+          },
+          "Q": {
+            "high": 7.105600680100925,
+            "low": 1.3502816728402525,
+            "numerator": 46,
+            "observed": "positive",
+            "point": 4.227941176470589,
+            "se": 0.9754808416963919,
+            "sign": "positive"
+          },
+          "change": {
+            "high": 12.873554511026446,
+            "low": 5.508798430150024,
+            "numerator": 100,
+            "observed": "positive",
+            "point": 9.191176470588236,
+            "se": 1.2482676375712087,
+            "sign": "positive"
+          }
+        }
+      },
+      "n": 1088,
+      "votes": {
+        "any": {
+          "cutoffs": [
+            {
+              "P": -50,
+              "Q": 37,
+              "change": 87,
+              "gain": 101
+            },
+            {
+              "P": -57,
+              "Q": 51,
+              "change": 108,
+              "gain": 126
+            },
+            {
+              "P": -58,
+              "Q": 49,
+              "change": 107,
+              "gain": 130
+            },
+            {
+              "P": -61,
+              "Q": 48,
+              "change": 109,
+              "gain": 133
+            },
+            {
+              "P": -62,
+              "Q": 45,
+              "change": 107,
+              "gain": 134
+            },
+            {
+              "P": -59,
+              "Q": 43,
+              "change": 102,
+              "gain": 130
+            },
+            {
+              "P": -56,
+              "Q": 43,
+              "change": 99,
+              "gain": 125
+            },
+            {
+              "P": -49,
+              "Q": 40,
+              "change": 89,
+              "gain": 114
+            },
+            {
+              "P": -45,
+              "Q": 32,
+              "change": 77,
+              "gain": 99
+            },
+            {
+              "P": -33,
+              "Q": 24,
+              "change": 57,
+              "gain": 69
+            }
+          ],
+          "fixed": {
+            "common": {
+              "P": [
+                -62,
+                -33
+              ],
+              "Q": [
+                24,
+                51
+              ],
+              "change": [
+                57,
+                109
+              ],
+              "gain": [
+                69,
+                134
+              ]
+            },
+            "request": {
+              "P": [
+                -73,
+                -26
+              ],
+              "Q": [
+                12,
+                63
+              ],
+              "change": [
+                54,
+                120
+              ],
+              "gain": [
+                69,
+                144
+              ]
+            }
+          },
+          "free": {
+            "common": {
+              "P": [
+                -75,
+                -27
+              ],
+              "Q": [
+                17,
+                56
+              ],
+              "change": [
+                46,
+                126
+              ],
+              "gain": [
+                64,
+                147
+              ]
+            },
+            "request": {
+              "P": [
+                -85,
+                -19
+              ],
+              "Q": [
+                2,
+                67
+              ],
+              "change": [
+                36,
+                138
+              ],
+              "gain": [
+                64,
+                162
+              ]
+            }
+          }
+        },
+        "cross": {
+          "cutoffs": [
+            {
+              "P": -3,
+              "Q": 14,
+              "change": 17,
+              "gain": 19
+            },
+            {
+              "P": -3,
+              "Q": 13,
+              "change": 16,
+              "gain": 20
+            },
+            {
+              "P": -3,
+              "Q": 12,
+              "change": 15,
+              "gain": 21
+            },
+            {
+              "P": -3,
+              "Q": 12,
+              "change": 15,
+              "gain": 22
+            },
+            {
+              "P": -3,
+              "Q": 12,
+              "change": 15,
+              "gain": 22
+            },
+            {
+              "P": -2,
+              "Q": 12,
+              "change": 14,
+              "gain": 21
+            },
+            {
+              "P": -2,
+              "Q": 12,
+              "change": 14,
+              "gain": 21
+            },
+            {
+              "P": -1,
+              "Q": 11,
+              "change": 12,
+              "gain": 18
+            },
+            {
+              "P": -2,
+              "Q": 10,
+              "change": 12,
+              "gain": 15
+            },
+            {
+              "P": -1,
+              "Q": 10,
+              "change": 11,
+              "gain": 11
+            }
+          ],
+          "fixed": {
+            "common": {
+              "P": [
+                -3,
+                -1
+              ],
+              "Q": [
+                10,
+                14
+              ],
+              "change": [
+                11,
+                17
+              ],
+              "gain": [
+                11,
+                22
+              ]
+            },
+            "request": {
+              "P": [
+                -4,
+                1
+              ],
+              "Q": [
+                9,
+                17
+              ],
+              "change": [
+                11,
+                18
+              ],
+              "gain": [
+                11,
+                25
+              ]
+            }
+          },
+          "free": {
+            "common": {
+              "P": [
+                -6,
+                0
+              ],
+              "Q": [
+                4,
+                14
+              ],
+              "change": [
+                5,
+                19
+              ],
+              "gain": [
+                8,
+                25
+              ]
+            },
+            "request": {
+              "P": [
+                -6,
+                1
+              ],
+              "Q": [
+                3,
+                17
+              ],
+              "change": [
+                5,
+                20
+              ],
+              "gain": [
+                8,
+                34
+              ]
+            }
+          }
+        },
+        "other": {
+          "cutoffs": [
+            {
+              "P": -46,
+              "Q": 38,
+              "change": 84,
+              "gain": 94
+            },
+            {
+              "P": -51,
+              "Q": 50,
+              "change": 101,
+              "gain": 118
+            },
+            {
+              "P": -51,
+              "Q": 49,
+              "change": 100,
+              "gain": 121
+            },
+            {
+              "P": -53,
+              "Q": 49,
+              "change": 102,
+              "gain": 123
+            },
+            {
+              "P": -54,
+              "Q": 46,
+              "change": 100,
+              "gain": 124
+            },
+            {
+              "P": -52,
+              "Q": 44,
+              "change": 96,
+              "gain": 121
+            },
+            {
+              "P": -49,
+              "Q": 44,
+              "change": 93,
+              "gain": 116
+            },
+            {
+              "P": -44,
+              "Q": 40,
+              "change": 84,
+              "gain": 107
+            },
+            {
+              "P": -41,
+              "Q": 31,
+              "change": 72,
+              "gain": 93
+            },
+            {
+              "P": -31,
+              "Q": 24,
+              "change": 55,
+              "gain": 65
+            }
+          ],
+          "fixed": {
+            "common": {
+              "P": [
+                -54,
+                -31
+              ],
+              "Q": [
+                24,
+                50
+              ],
+              "change": [
+                55,
+                102
+              ],
+              "gain": [
+                65,
+                124
+              ]
+            },
+            "request": {
+              "P": [
+                -65,
+                -24
+              ],
+              "Q": [
+                14,
+                62
+              ],
+              "change": [
+                52,
+                113
+              ],
+              "gain": [
+                65,
+                134
+              ]
+            }
+          },
+          "free": {
+            "common": {
+              "P": [
+                -64,
+                -26
+              ],
+              "Q": [
+                19,
+                56
+              ],
+              "change": [
+                47,
+                117
+              ],
+              "gain": [
+                61,
+                134
+              ]
+            },
+            "request": {
+              "P": [
+                -74,
+                -18
+              ],
+              "Q": [
+                6,
+                66
+              ],
+              "change": [
+                38,
+                129
+              ],
+              "gain": [
+                61,
+                147
+              ]
+            }
+          }
+        },
+        "single": {
+          "cutoffs": [
+            {
+              "P": -29,
+              "Q": 14,
+              "change": 43,
+              "gain": 55
+            },
+            {
+              "P": -35,
+              "Q": 20,
+              "change": 55,
+              "gain": 67
+            },
+            {
+              "P": -37,
+              "Q": 19,
+              "change": 56,
+              "gain": 70
+            },
+            {
+              "P": -38,
+              "Q": 18,
+              "change": 56,
+              "gain": 71
+            },
+            {
+              "P": -39,
+              "Q": 15,
+              "change": 54,
+              "gain": 72
+            },
+            {
+              "P": -38,
+              "Q": 15,
+              "change": 53,
+              "gain": 71
+            },
+            {
+              "P": -35,
+              "Q": 16,
+              "change": 51,
+              "gain": 67
+            },
+            {
+              "P": -32,
+              "Q": 14,
+              "change": 46,
+              "gain": 61
+            },
+            {
+              "P": -29,
+              "Q": 10,
+              "change": 39,
+              "gain": 52
+            },
+            {
+              "P": -20,
+              "Q": 7,
+              "change": 27,
+              "gain": 35
+            }
+          ],
+          "fixed": {
+            "common": {
+              "P": [
+                -39,
+                -20
+              ],
+              "Q": [
+                7,
+                20
+              ],
+              "change": [
+                27,
+                56
+              ],
+              "gain": [
+                35,
+                72
+              ]
+            },
+            "request": {
+              "P": [
+                -45,
+                -17
+              ],
+              "Q": [
+                -2,
+                27
+              ],
+              "change": [
+                26,
+                61
+              ],
+              "gain": [
+                35,
+                79
+              ]
+            }
+          },
+          "free": {
+            "common": {
+              "P": [
+                -41,
+                -19
+              ],
+              "Q": [
+                3,
+                23
+              ],
+              "change": [
+                23,
+                62
+              ],
+              "gain": [
+                33,
+                77
+              ]
+            },
+            "request": {
+              "P": [
+                -48,
+                -15
+              ],
+              "Q": [
+                -9,
+                29
+              ],
+              "change": [
+                16,
+                69
+              ],
+              "gain": [
+                33,
+                88
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

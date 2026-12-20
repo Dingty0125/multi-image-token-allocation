@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="495pt" height="137pt" viewBox="0 0 495 137" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 137 
+L 495 137 
+L 495 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 97 48 
+L 169 48 
+" clip-path="url(#p54ddda89fc)" style="fill: none; stroke-dasharray: 5.7,3.8; stroke-dashoffset: 0; stroke: #ae4512; stroke-width: 1.9"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 97 85 
+L 169 85 
+" clip-path="url(#p54ddda89fc)" style="fill: none; stroke-dasharray: 5.7,3.8; stroke-dashoffset: 0; stroke: #ae4512; stroke-width: 1.9"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 97 48 
+L 97 85 
+" clip-path="url(#p54ddda89fc)" style="fill: none; stroke: #065d8b; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 169 48 
+L 169 85 
+" clip-path="url(#p54ddda89fc)" style="fill: none; stroke: #065d8b; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_5">
+    <defs>
+     <path id="m5cb14af08b" d="M 0 7 
+C 1.856422 7 3.637059 6.262436 4.949747 4.949747 
+C 6.262436 3.637059 7 1.856422 7 0 
+C 7 -1.856422 6.262436 -3.637059 4.949747 -4.949747 
+C 3.637059 -6.262436 1.856422 -7 0 -7 
+C -1.856422 -7 -3.637059 -6.262436 -4.949747 -4.949747 
+C -6.262436 -3.637059 -7 -1.856422 -7 0 
+C -7 1.856422 -6.262436 3.637059 -4.949747 4.949747 
+C -3.637059 6.262436 -1.856422 7 0 7 
+z
+" style="stroke: #172534; stroke-width: 0.85"/>
+    </defs>
+    <g clip-path="url(#p54ddda89fc)">
+     <use xlink:href="#m5cb14af08b" x="97" y="48" style="fill: #ffffff; stroke: #172534; stroke-width: 0.85"/>
+    </g>
+   </g>
+   <g id="line2d_6">
+    <g clip-path="url(#p54ddda89fc)">
+     <use xlink:href="#m5cb14af08b" x="169" y="48" style="fill: #ffffff; stroke: #172534; stroke-width: 0.85"/>
+    </g>
+   </g>
+   <g id="line2d_7">
+    <g clip-path="url(#p54ddda89fc)">
+     <use xlink:href="#m5cb14af08b" x="97" y="85" style="fill: #ffffff; stroke: #172534; stroke-width: 0.85"/>
+    </g>
+   </g>
+   <g id="line2d_8">
+    <g clip-path="url(#p54ddda89fc)">
+     <use xlink:href="#m5cb14af08b" x="169" y="85" style="fill: #ffffff; stroke: #172534; stroke-width: 0.85"/>
+    </g>
+   </g>
+   <g id="line2d_9">
+    <path d="M 2 109 
+L 27 109 
+" clip-path="url(#p54ddda89fc)" style="fill: none; stroke-dasharray: 5.7,3.8; stroke-dashoffset: 0; stroke: #ae4512; stroke-width: 1.9"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 2 125 
+L 27 125 
+" clip-path="url(#p54ddda89fc)" style="fill: none; stroke: #065d8b; stroke-width: 1.9; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 207 1 
+L 207 135 
+" clip-path="url(#p54ddda89fc)" style="fill: none; stroke: #a7b5c1; stroke-width: 0.65; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 262 98 
+L 447 98 
+" clip-path="url(#p54ddda89fc)" style="fill: none; stroke: #415360; stroke-width: 0.65"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 262 77.4 
+L 447 77.4 
+" clip-path="url(#p54ddda89fc)" style="fill: none; stroke: #cbd4db; stroke-width: 0.5"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 262 56.8 
+L 447 56.8 
+" clip-path="url(#p54ddda89fc)" style="fill: none; stroke: #cbd4db; stroke-width: 0.5"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 262 36.2 
+L 447 36.2 
+" clip-path="url(#p54ddda89fc)" style="fill: none; stroke: #cbd4db; stroke-width: 0.5"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 262 102.12 
+L 447 31.05 
+" clip-path="url(#p54ddda89fc)" style="fill: none; stroke-dasharray: 5.4,3.6; stroke-dashoffset: 0; stroke: #ae4512; stroke-width: 1.8"/>
+   </g>
+   <g id="line2d_17">
+    <defs>
+     <path id="m7561f50465" d="M 0 2.6 
+C 0.689528 2.6 1.350908 2.326048 1.838478 1.838478 
+C 2.326048 1.350908 2.6 0.689528 2.6 0 
+C 2.6 -0.689528 2.326048 -1.350908 1.838478 -1.838478 
+C 1.350908 -2.326048 0.689528 -2.6 0 -2.6 
+C -0.689528 -2.6 -1.350908 -2.326048 -1.838478 -1.838478 
+C -2.326048 -1.350908 -2.6 -0.689528 -2.6 0 
+C -2.6 0.689528 -2.326048 1.350908 -1.838478 1.838478 
+C -1.350908 2.326048 -0.689528 2.6 0 2.6 
+z
+" style="stroke: #ae4512"/>
+    </defs>
+    <g clip-path="url(#p54ddda89fc)">
+     <use xlink:href="#m7561f50465" x="262" y="102.12" style="fill: #ae4512; stroke: #ae4512"/>
+    </g>
+   </g>
+   <g id="line2d_18">
+    <g clip-path="url(#p54ddda89fc)">
+     <use xlink:href="#m7561f50465" x="447" y="31.05" style="fill: #ae4512; stroke: #ae4512"/>
+    </g>
+   </g>
+   <g id="line2d_19">
+    <path d="M 262 85.64 
+L 447 43.41 
+" clip-path="url(#p54ddda89fc)" style="fill: none; stroke: #065d8b; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_20">
+    <defs>
+     <path id="m39fc01ca35" d="M -2.6 2.6 
+L 2.6 2.6 
+L 2.6 -2.6 
+L -2.6 -2.6 
+z
+" style="stroke: #065d8b; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#p54ddda89fc)">
+     <use xlink:href="#m39fc01ca35" x="262" y="85.64" style="fill: #065d8b; stroke: #065d8b; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_21">
+    <g clip-path="url(#p54ddda89fc)">
+     <use xlink:href="#m39fc01ca35" x="447" y="43.41" style="fill: #065d8b; stroke: #065d8b; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_22">
+    <path d="M 367.714286 63.508571 
+L 367.714286 111 
+" clip-path="url(#p54ddda89fc)" style="fill: none; stroke-dasharray: 2.1,1.4; stroke-dashoffset: 0; stroke: #415360; stroke-width: 0.7"/>
+   </g>
+   <g id="line2d_23">
+    <defs>
+     <path id="mf9fdf18ce8" d="M 0 2.2 
+C 0.583447 2.2 1.143076 1.968194 1.555635 1.555635 
+C 1.968194 1.143076 2.2 0.583447 2.2 0 
+C 2.2 -0.583447 1.968194 -1.143076 1.555635 -1.555635 
+C 1.143076 -1.968194 0.583447 -2.2 0 -2.2 
+C -0.583447 -2.2 -1.143076 -1.968194 -1.555635 -1.555635 
+C -1.968194 -1.143076 -2.2 -0.583447 -2.2 0 
+C -2.2 0.583447 -1.968194 1.143076 -1.555635 1.555635 
+C -1.143076 1.968194 -0.583447 2.2 0 2.2 
+z
+" style="stroke: #172534"/>
+    </defs>
+    <g clip-path="url(#p54ddda89fc)">
+     <use xlink:href="#mf9fdf18ce8" x="367.714286" y="61.508571" style="fill: #ffffff; stroke: #172534"/>
+    </g>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10.6px; font-family: 'STIXGeneral'; text-anchor: start; fill: #172534" x="1" y="10.575469" transform="rotate(-0 1 10.575469)">A   Four requests for one photo</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9.4px; font-family: 'STIXGeneral'; text-anchor: start; fill: #415360" x="1" y="30.1855" transform="rotate(-0 1 30.1855)">Target slot</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 9.4px; font-family: 'STIXGeneral'; text-anchor: middle; fill: #172534" x="97" y="30.283906" transform="rotate(-0 97 30.283906)">With cup</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 9.4px; font-family: 'STIXGeneral'; text-anchor: middle; fill: #172534" x="169" y="30.213406" transform="rotate(-0 169 30.213406)">Without kite</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9.6px; font-family: 'STIXGeneral'; text-anchor: start; fill: #172534" x="1" y="50.2365" transform="rotate(-0 1 50.2365)">First</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9.6px; font-family: 'STIXGeneral'; text-anchor: start; fill: #172534" x="1" y="87.2365" transform="rotate(-0 1 87.2365)">Second</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 9.4px; font-family: 'STIXGeneral'; text-anchor: middle; fill: #172534" x="97" y="50.663406" transform="rotate(-0 97 50.663406)">0</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 9.4px; font-family: 'STIXGeneral'; text-anchor: middle; fill: #172534" x="169" y="50.663406" transform="rotate(-0 169 50.663406)">1</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 9.4px; font-family: 'STIXGeneral'; text-anchor: middle; fill: #172534" x="97" y="87.663406" transform="rotate(-0 97 87.663406)">2</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 9.4px; font-family: 'STIXGeneral'; text-anchor: middle; fill: #172534" x="169" y="87.663406" transform="rotate(-0 169 87.663406)">3</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'STIXGeneral'; text-anchor: start; fill: #ae4512" x="34" y="111.30375" transform="rotate(-0 34 111.30375)">W   Change the description</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'STIXGeneral'; text-anchor: start; fill: #065d8b" x="34" y="127.313398" transform="rotate(-0 34 127.313398)">D   Swap the photo order</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 10.6px; font-family: 'STIXGeneral'; text-anchor: start; fill: #172534" x="223" y="10.575469" transform="rotate(-0 223 10.575469)">B   M minus C at the question start</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8.75px; font-family: 'STIXGeneral'; text-anchor: end; fill: #415360" x="255" y="100.288477" transform="rotate(-0 255 100.288477)">0</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8.75px; font-family: 'STIXGeneral'; text-anchor: end; fill: #415360" x="255" y="79.688477" transform="rotate(-0 255 79.688477)">20</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8.75px; font-family: 'STIXGeneral'; text-anchor: end; fill: #415360" x="255" y="59.088477" transform="rotate(-0 255 59.088477)">40</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8.75px; font-family: 'STIXGeneral'; text-anchor: end; fill: #415360" x="255" y="38.488477" transform="rotate(-0 255 38.488477)">60</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 9.6px; font-family: 'STIXGeneral'; text-anchor: start; fill: #ae4512" x="453" y="33.6105" transform="rotate(-0 453 33.6105)">W  +65</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 9.6px; font-family: 'STIXGeneral'; text-anchor: start; fill: #ae4512" x="269" y="109.3805" transform="rotate(-0 269 109.3805)">W  −4</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 9.6px; font-family: 'STIXGeneral'; text-anchor: start; fill: #065d8b" x="453" y="45.9705" transform="rotate(-0 453 45.9705)">D  +53</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 9.6px; font-family: 'STIXGeneral'; text-anchor: start; fill: #065d8b" x="269" y="71.9005" transform="rotate(-0 269 71.9005)">D  +12</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'STIXGeneral'; text-anchor: middle; fill: #172534" x="367.714286" y="119.236953" transform="rotate(-0 367.714286 119.236953)">4/7</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 9.2px; font-family: 'STIXGeneral'; text-anchor: middle; fill: #172534" x="262" y="119.143313" transform="rotate(-0 262 119.143313)">0</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 9.2px; font-family: 'STIXGeneral'; text-anchor: middle; fill: #415360" x="262" y="132.143313" transform="rotate(-0 262 132.143313)">Repeated errors</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 9.2px; font-family: 'STIXGeneral'; text-anchor: middle; fill: #172534" x="447" y="119.143313" transform="rotate(-0 447 119.143313)">1</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 9.2px; font-family: 'STIXGeneral'; text-anchor: middle; fill: #415360" x="447" y="132.143313" transform="rotate(-0 447 132.143313)">Joint task</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 9.2px; font-family: 'STIXGeneral'; text-anchor: middle; fill: #415360" x="367.714286" y="132.139" transform="rotate(-0 367.714286 132.139)">Weight on extras</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p54ddda89fc">
+   <rect x="0" y="0" width="495" height="137"/>
+  </clipPath>
+ </defs>
+</svg>

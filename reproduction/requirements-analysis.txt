@@ -1,0 +1,2 @@
+# Used by the interval calculations and shared files that read the answer tables.
+numpy==2.3.2

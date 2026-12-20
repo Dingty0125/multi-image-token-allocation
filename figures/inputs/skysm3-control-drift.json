@@ -1,0 +1,92 @@
+{
+  "key": "skysm3",
+  "summary": {
+    "controls": 144,
+    "top_changed": 0,
+    "strings": 5,
+    "primary_changed": 0,
+    "exact_changed": 1
+  },
+  "observations": [
+    {
+      "display": 0,
+      "width": 96,
+      "item": 2,
+      "layout": 3,
+      "arm": "O",
+      "same_first": true,
+      "primary": [
+        0,
+        0
+      ],
+      "exact": [
+        0,
+        0
+      ]
+    },
+    {
+      "display": 1,
+      "width": 96,
+      "item": 0,
+      "layout": 2,
+      "arm": "O",
+      "same_first": true,
+      "primary": [
+        0,
+        0
+      ],
+      "exact": [
+        0,
+        0
+      ]
+    },
+    {
+      "display": 1,
+      "width": 96,
+      "item": 2,
+      "layout": 4,
+      "arm": "O",
+      "same_first": true,
+      "primary": [
+        0,
+        0
+      ],
+      "exact": [
+        0,
+        0
+      ]
+    },
+    {
+      "display": 1,
+      "width": 96,
+      "item": 2,
+      "layout": 5,
+      "arm": "O",
+      "same_first": true,
+      "primary": [
+        1,
+        1
+      ],
+      "exact": [
+        0,
+        1
+      ]
+    },
+    {
+      "display": 1,
+      "width": 384,
+      "item": 0,
+      "layout": 2,
+      "arm": "O",
+      "same_first": true,
+      "primary": [
+        0,
+        0
+      ],
+      "exact": [
+        0,
+        0
+      ]
+    }
+  ]
+}

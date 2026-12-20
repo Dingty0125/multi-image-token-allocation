@@ -1,0 +1,3010 @@
+{
+  "score": {
+    "summary": {
+      "Q": {
+        "S": {
+          "+": 0,
+          "-": 0,
+          "zero": 0,
+          "open": 16
+        },
+        "E": {
+          "+": 8,
+          "-": 0,
+          "zero": 0,
+          "open": 8
+        }
+      },
+      "A": {
+        "S": {
+          "+": 0,
+          "-": 0,
+          "zero": 0,
+          "open": 16
+        },
+        "E": {
+          "+": 10,
+          "-": 0,
+          "zero": 0,
+          "open": 6
+        },
+        "strictly_narrower": 16
+      },
+      "U": {
+        "S": {
+          "+": 4,
+          "-": 0,
+          "zero": 0,
+          "open": 12
+        },
+        "E": {
+          "+": 13,
+          "-": 0,
+          "zero": 0,
+          "open": 3
+        },
+        "strictly_narrower": 16
+      },
+      "P": {
+        "S": {
+          "+": 15,
+          "-": 0,
+          "zero": 0,
+          "open": 1
+        },
+        "E": {
+          "+": 16,
+          "-": 0,
+          "zero": 0,
+          "open": 0
+        },
+        "strictly_narrower": 16
+      },
+      "L": {
+        "S": {
+          "+": 16,
+          "-": 0,
+          "zero": 0,
+          "open": 0
+        },
+        "E": {
+          "+": 16,
+          "-": 0,
+          "zero": 0,
+          "open": 0
+        },
+        "strictly_narrower": 16
+      }
+    },
+    "tables": {
+      "kheval3.fixed": {
+        "widths": [
+          96,
+          384
+        ],
+        "groups": 136,
+        "requests": 1088,
+        "binary": true,
+        "weighting": "equal groups, equal requests within each",
+        "mode": "full",
+        "low": {
+          "G": 0.2545955882352941,
+          "H": -0.029411764705882353
+        },
+        "high": {
+          "G": 0.21875,
+          "H": 0.08455882352941177
+        },
+        "delta": 0.11397058823529412,
+        "releases": {
+          "Q": {
+            "information": "panel gain masses and signed totals only, outer bounds",
+            "S": [
+              -0.13419117647058823,
+              0.28400735294117646
+            ],
+            "E": [
+              -0.17003676470588236,
+              0.24816176470588236
+            ],
+            "direction_S": "open",
+            "direction_E": "open"
+          },
+          "A": {
+            "information": "gain masses and signed totals by group, outer bounds",
+            "S": [
+              -0.03768382352941176,
+              0.13694852941176472
+            ],
+            "E": [
+              -0.02297794117647059,
+              0.15165441176470587
+            ],
+            "direction_S": "open",
+            "direction_E": "open"
+          },
+          "U": {
+            "information": "unordered four-grade records by group, sharp limits",
+            "S": [
+              -0.011948529411764705,
+              0.109375
+            ],
+            "E": [
+              0.004595588235294118,
+              0.12591911764705882
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "P": {
+            "information": "U plus links for B and O only, sharp limits",
+            "S": [
+              0.051470588235294115,
+              0.08272058823529412
+            ],
+            "E": [
+              0.03125,
+              0.0625
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          },
+          "L": {
+            "information": "observed links for all grades",
+            "S": [
+              0.06433823529411764,
+              0.06433823529411764
+            ],
+            "E": [
+              0.04963235294117647,
+              0.04963235294117647
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          }
+        },
+        "overlap": 0.08823529411764706,
+        "wrong_side": 86
+      },
+      "kheval3.native": {
+        "widths": [
+          96,
+          384
+        ],
+        "groups": 136,
+        "requests": 1088,
+        "binary": true,
+        "weighting": "equal groups, equal requests within each",
+        "mode": "full",
+        "low": {
+          "G": 0.25919117647058826,
+          "H": -0.012867647058823529
+        },
+        "high": {
+          "G": 0.21875,
+          "H": 0.08455882352941177
+        },
+        "delta": 0.0974264705882353,
+        "releases": {
+          "Q": {
+            "information": "panel gain masses and signed totals only, outer bounds",
+            "S": [
+              -0.13419117647058823,
+              0.27205882352941174
+            ],
+            "E": [
+              -0.17463235294117646,
+              0.23161764705882354
+            ],
+            "direction_S": "open",
+            "direction_E": "open"
+          },
+          "A": {
+            "information": "gain masses and signed totals by group, outer bounds",
+            "S": [
+              -0.046875,
+              0.12591911764705882
+            ],
+            "E": [
+              -0.02849264705882353,
+              0.14430147058823528
+            ],
+            "direction_S": "open",
+            "direction_E": "open"
+          },
+          "U": {
+            "information": "unordered four-grade records by group, sharp limits",
+            "S": [
+              -0.01838235294117647,
+              0.10386029411764706
+            ],
+            "E": [
+              -0.006433823529411764,
+              0.11580882352941177
+            ],
+            "direction_S": "open",
+            "direction_E": "open"
+          },
+          "P": {
+            "information": "U plus links for B and O only, sharp limits",
+            "S": [
+              0.042279411764705885,
+              0.07720588235294118
+            ],
+            "E": [
+              0.02022058823529412,
+              0.05514705882352941
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          },
+          "L": {
+            "information": "observed links for all grades",
+            "S": [
+              0.0625,
+              0.0625
+            ],
+            "E": [
+              0.034926470588235295,
+              0.034926470588235295
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          }
+        },
+        "overlap": 0.09375,
+        "wrong_side": 86
+      },
+      "kheval7.fixed": {
+        "widths": [
+          96,
+          384
+        ],
+        "groups": 136,
+        "requests": 1088,
+        "binary": true,
+        "weighting": "equal groups, equal requests within each",
+        "mode": "full",
+        "low": {
+          "G": 0.20036764705882354,
+          "H": -0.022058823529411766
+        },
+        "high": {
+          "G": 0.10477941176470588,
+          "H": 0.042279411764705885
+        },
+        "delta": 0.06433823529411764,
+        "releases": {
+          "Q": {
+            "information": "panel gain masses and signed totals only, outer bounds",
+            "S": [
+              -0.0625,
+              0.14705882352941177
+            ],
+            "E": [
+              -0.08272058823529412,
+              0.12683823529411764
+            ],
+            "direction_S": "open",
+            "direction_E": "open"
+          },
+          "A": {
+            "information": "gain masses and signed totals by group, outer bounds",
+            "S": [
+              -0.02389705882352941,
+              0.07720588235294118
+            ],
+            "E": [
+              -0.012867647058823529,
+              0.08823529411764706
+            ],
+            "direction_S": "open",
+            "direction_E": "open"
+          },
+          "U": {
+            "information": "unordered four-grade records by group, sharp limits",
+            "S": [
+              -0.011948529411764705,
+              0.0625
+            ],
+            "E": [
+              0.001838235294117647,
+              0.07628676470588236
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "P": {
+            "information": "U plus links for B and O only, sharp limits",
+            "S": [
+              0.011029411764705883,
+              0.04136029411764706
+            ],
+            "E": [
+              0.02297794117647059,
+              0.05330882352941176
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          },
+          "L": {
+            "information": "observed links for all grades",
+            "S": [
+              0.029411764705882353,
+              0.029411764705882353
+            ],
+            "E": [
+              0.034926470588235295,
+              0.034926470588235295
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          }
+        },
+        "overlap": 0.03952205882352941,
+        "wrong_side": 86
+      },
+      "kheval7.native": {
+        "widths": [
+          96,
+          384
+        ],
+        "groups": 136,
+        "requests": 1088,
+        "binary": true,
+        "weighting": "equal groups, equal requests within each",
+        "mode": "full",
+        "low": {
+          "G": 0.18933823529411764,
+          "H": -0.02665441176470588
+        },
+        "high": {
+          "G": 0.10477941176470588,
+          "H": 0.042279411764705885
+        },
+        "delta": 0.06893382352941177,
+        "releases": {
+          "Q": {
+            "information": "panel gain masses and signed totals only, outer bounds",
+            "S": [
+              -0.0625,
+              0.14705882352941177
+            ],
+            "E": [
+              -0.078125,
+              0.13143382352941177
+            ],
+            "direction_S": "open",
+            "direction_E": "open"
+          },
+          "A": {
+            "information": "gain masses and signed totals by group, outer bounds",
+            "S": [
+              -0.02389705882352941,
+              0.06985294117647059
+            ],
+            "E": [
+              -0.0009191176470588235,
+              0.09283088235294118
+            ],
+            "direction_S": "open",
+            "direction_E": "open"
+          },
+          "U": {
+            "information": "unordered four-grade records by group, sharp limits",
+            "S": [
+              -0.008272058823529412,
+              0.05606617647058824
+            ],
+            "E": [
+              0.012867647058823529,
+              0.07720588235294118
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "P": {
+            "information": "U plus links for B and O only, sharp limits",
+            "S": [
+              0.011948529411764705,
+              0.03216911764705882
+            ],
+            "E": [
+              0.03676470588235294,
+              0.05698529411764706
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          },
+          "L": {
+            "information": "observed links for all grades",
+            "S": [
+              0.021139705882352942,
+              0.021139705882352942
+            ],
+            "E": [
+              0.04779411764705882,
+              0.04779411764705882
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          }
+        },
+        "overlap": 0.03308823529411765,
+        "wrong_side": 86
+      },
+      "kceval3.fixed": {
+        "widths": [
+          96,
+          384
+        ],
+        "groups": 36,
+        "requests": 288,
+        "binary": true,
+        "weighting": "equal groups, equal requests within each",
+        "mode": "full",
+        "low": {
+          "G": 0.3229166666666667,
+          "H": -0.13194444444444445
+        },
+        "high": {
+          "G": 0.3090277777777778,
+          "H": 0.0798611111111111
+        },
+        "delta": 0.21180555555555555,
+        "releases": {
+          "Q": {
+            "information": "panel gain masses and signed totals only, outer bounds",
+            "S": [
+              -0.1909722222222222,
+              0.3888888888888889
+            ],
+            "E": [
+              -0.17708333333333334,
+              0.4027777777777778
+            ],
+            "direction_S": "open",
+            "direction_E": "open"
+          },
+          "A": {
+            "information": "gain masses and signed totals by group, outer bounds",
+            "S": [
+              -0.05555555555555555,
+              0.2708333333333333
+            ],
+            "E": [
+              -0.059027777777777776,
+              0.2673611111111111
+            ],
+            "direction_S": "open",
+            "direction_E": "open"
+          },
+          "U": {
+            "information": "unordered four-grade records by group, sharp limits",
+            "S": [
+              0.0,
+              0.22569444444444445
+            ],
+            "E": [
+              -0.013888888888888888,
+              0.21180555555555555
+            ],
+            "direction_S": "open",
+            "direction_E": "open"
+          },
+          "P": {
+            "information": "U plus links for B and O only, sharp limits",
+            "S": [
+              0.08333333333333333,
+              0.16319444444444445
+            ],
+            "E": [
+              0.04861111111111111,
+              0.1284722222222222
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          },
+          "L": {
+            "information": "observed links for all grades",
+            "S": [
+              0.1111111111111111,
+              0.1111111111111111
+            ],
+            "E": [
+              0.10069444444444445,
+              0.10069444444444445
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          }
+        },
+        "overlap": 0.1076388888888889,
+        "wrong_side": 8
+      },
+      "kceval3.native": {
+        "widths": [
+          96,
+          384
+        ],
+        "groups": 36,
+        "requests": 288,
+        "binary": true,
+        "weighting": "equal groups, equal requests within each",
+        "mode": "full",
+        "low": {
+          "G": 0.2777777777777778,
+          "H": -0.11805555555555555
+        },
+        "high": {
+          "G": 0.3090277777777778,
+          "H": 0.0798611111111111
+        },
+        "delta": 0.19791666666666666,
+        "releases": {
+          "Q": {
+            "information": "panel gain masses and signed totals only, outer bounds",
+            "S": [
+              -0.1597222222222222,
+              0.3888888888888889
+            ],
+            "E": [
+              -0.1909722222222222,
+              0.3576388888888889
+            ],
+            "direction_S": "open",
+            "direction_E": "open"
+          },
+          "A": {
+            "information": "gain masses and signed totals by group, outer bounds",
+            "S": [
+              -0.03819444444444445,
+              0.22916666666666666
+            ],
+            "E": [
+              -0.03125,
+              0.2361111111111111
+            ],
+            "direction_S": "open",
+            "direction_E": "open"
+          },
+          "U": {
+            "information": "unordered four-grade records by group, sharp limits",
+            "S": [
+              0.0,
+              0.2048611111111111
+            ],
+            "E": [
+              -0.006944444444444444,
+              0.19791666666666666
+            ],
+            "direction_S": "open",
+            "direction_E": "open"
+          },
+          "P": {
+            "information": "U plus links for B and O only, sharp limits",
+            "S": [
+              0.07291666666666667,
+              0.1423611111111111
+            ],
+            "E": [
+              0.05555555555555555,
+              0.125
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          },
+          "L": {
+            "information": "observed links for all grades",
+            "S": [
+              0.10416666666666667,
+              0.10416666666666667
+            ],
+            "E": [
+              0.09375,
+              0.09375
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          }
+        },
+        "overlap": 0.09375,
+        "wrong_side": 8
+      },
+      "kceval7.fixed": {
+        "widths": [
+          96,
+          384
+        ],
+        "groups": 36,
+        "requests": 288,
+        "binary": true,
+        "weighting": "equal groups, equal requests within each",
+        "mode": "full",
+        "low": {
+          "G": 0.2881944444444444,
+          "H": -0.16666666666666666
+        },
+        "high": {
+          "G": 0.0763888888888889,
+          "H": 0.024305555555555556
+        },
+        "delta": 0.1909722222222222,
+        "releases": {
+          "Q": {
+            "information": "panel gain masses and signed totals only, outer bounds",
+            "S": [
+              -0.052083333333333336,
+              0.10069444444444445
+            ],
+            "E": [
+              0.09027777777777778,
+              0.24305555555555555
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "A": {
+            "information": "gain masses and signed totals by group, outer bounds",
+            "S": [
+              -0.024305555555555556,
+              0.09375
+            ],
+            "E": [
+              0.09722222222222222,
+              0.2152777777777778
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "U": {
+            "information": "unordered four-grade records by group, sharp limits",
+            "S": [
+              0.003472222222222222,
+              0.0798611111111111
+            ],
+            "E": [
+              0.1111111111111111,
+              0.1875
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          },
+          "P": {
+            "information": "U plus links for B and O only, sharp limits",
+            "S": [
+              0.024305555555555556,
+              0.03819444444444445
+            ],
+            "E": [
+              0.1527777777777778,
+              0.16666666666666666
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          },
+          "L": {
+            "information": "observed links for all grades",
+            "S": [
+              0.034722222222222224,
+              0.034722222222222224
+            ],
+            "E": [
+              0.15625,
+              0.15625
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          }
+        },
+        "overlap": 0.027777777777777776,
+        "wrong_side": 8
+      },
+      "kceval7.native": {
+        "widths": [
+          96,
+          384
+        ],
+        "groups": 36,
+        "requests": 288,
+        "binary": true,
+        "weighting": "equal groups, equal requests within each",
+        "mode": "full",
+        "low": {
+          "G": 0.3263888888888889,
+          "H": -0.1909722222222222
+        },
+        "high": {
+          "G": 0.0763888888888889,
+          "H": 0.024305555555555556
+        },
+        "delta": 0.2152777777777778,
+        "releases": {
+          "Q": {
+            "information": "panel gain masses and signed totals only, outer bounds",
+            "S": [
+              -0.052083333333333336,
+              0.10069444444444445
+            ],
+            "E": [
+              0.11458333333333333,
+              0.2673611111111111
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "A": {
+            "information": "gain masses and signed totals by group, outer bounds",
+            "S": [
+              -0.024305555555555556,
+              0.08680555555555555
+            ],
+            "E": [
+              0.1284722222222222,
+              0.23958333333333334
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "U": {
+            "information": "unordered four-grade records by group, sharp limits",
+            "S": [
+              0.017361111111111112,
+              0.0763888888888889
+            ],
+            "E": [
+              0.1388888888888889,
+              0.19791666666666666
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          },
+          "P": {
+            "information": "U plus links for B and O only, sharp limits",
+            "S": [
+              0.024305555555555556,
+              0.03819444444444445
+            ],
+            "E": [
+              0.17708333333333334,
+              0.1909722222222222
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          },
+          "L": {
+            "information": "observed links for all grades",
+            "S": [
+              0.03819444444444445,
+              0.03819444444444445
+            ],
+            "E": [
+              0.17708333333333334,
+              0.17708333333333334
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          }
+        },
+        "overlap": 0.027777777777777776,
+        "wrong_side": 8
+      },
+      "kdeval3.fixed": {
+        "widths": [
+          192,
+          768
+        ],
+        "groups": 173,
+        "requests": 834,
+        "binary": false,
+        "weighting": "equal groups, equal requests within each",
+        "mode": "full",
+        "low": {
+          "G": 0.19603602720509192,
+          "H": -0.13091994616616162
+        },
+        "high": {
+          "G": 0.09650006924630018,
+          "H": -0.04860491078842053
+        },
+        "delta": 0.08231503537774108,
+        "releases": {
+          "Q": {
+            "information": "panel gain masses and signed totals only, outer bounds",
+            "S": [
+              -0.0651160810389303,
+              0.04789515845787965
+            ],
+            "E": [
+              0.03441987691986144,
+              0.1474311164166714
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "A": {
+            "information": "gain masses and signed totals by group, outer bounds",
+            "S": [
+              -0.022802001479681668,
+              0.027718621393077226
+            ],
+            "E": [
+              0.05459641398466386,
+              0.10511703685742275
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "U": {
+            "information": "unordered four-grade records by group, sharp limits",
+            "S": [
+              -0.011855713693252454,
+              0.016080510066788456
+            ],
+            "E": [
+              0.06623452531095263,
+              0.09417074907099354
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "P": {
+            "information": "U plus links for B and O only, sharp limits",
+            "S": [
+              0.0011936696996528663,
+              0.006970231649001849
+            ],
+            "E": [
+              0.07534480372873924,
+              0.08112136567808823
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          },
+          "L": {
+            "information": "observed links for all grades",
+            "S": [
+              0.004223648355835761,
+              0.004223648355835761
+            ],
+            "E": [
+              0.07809138702190532,
+              0.07809138702190532
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          }
+        },
+        "overlap": 0.014090234124459863,
+        "wrong_side": 126
+      },
+      "kdeval3.native": {
+        "widths": [
+          192,
+          768
+        ],
+        "groups": 173,
+        "requests": 834,
+        "binary": false,
+        "weighting": "equal groups, equal requests within each",
+        "mode": "full",
+        "low": {
+          "G": 0.19432893571622503,
+          "H": -0.1302620846120444
+        },
+        "high": {
+          "G": 0.09650006924630018,
+          "H": -0.04860491078842053
+        },
+        "delta": 0.08165717382362386,
+        "releases": {
+          "Q": {
+            "information": "panel gain masses and signed totals only, outer bounds",
+            "S": [
+              -0.06406685110418064,
+              0.04789515845787965
+            ],
+            "E": [
+              0.033762015365744205,
+              0.1457240249278045
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "A": {
+            "information": "gain masses and signed totals by group, outer bounds",
+            "S": [
+              -0.026375802705586517,
+              0.028817644956597416
+            ],
+            "E": [
+              0.05283952886702644,
+              0.10803297652921037
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "U": {
+            "information": "unordered four-grade records by group, sharp limits",
+            "S": [
+              -0.01631871405669241,
+              0.01642781425647877
+            ],
+            "E": [
+              0.06522935956714508,
+              0.09797588788031626
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "P": {
+            "information": "U plus links for B and O only, sharp limits",
+            "S": [
+              -0.0005529664159620544,
+              0.0077464698218171505
+            ],
+            "E": [
+              0.0739107040018067,
+              0.08221014023958591
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "L": {
+            "information": "observed links for all grades",
+            "S": [
+              0.002319366417835134,
+              0.002319366417835134
+            ],
+            "E": [
+              0.07933780740578872,
+              0.07933780740578872
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          }
+        },
+        "overlap": 0.016076828668857873,
+        "wrong_side": 126
+      },
+      "kdeval7.fixed": {
+        "widths": [
+          192,
+          768
+        ],
+        "groups": 173,
+        "requests": 834,
+        "binary": false,
+        "weighting": "equal groups, equal requests within each",
+        "mode": "full",
+        "low": {
+          "G": 0.2057323729942095,
+          "H": -0.15755239930082804
+        },
+        "high": {
+          "G": 0.09066493374079483,
+          "H": -0.06413155343387969
+        },
+        "delta": 0.09342084586694835,
+        "releases": {
+          "Q": {
+            "information": "panel gain masses and signed totals only, outer bounds",
+            "S": [
+              -0.04817997369338143,
+              0.026533380306915138
+            ],
+            "E": [
+              0.06688746556003321,
+              0.14160081956032977
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "A": {
+            "information": "gain masses and signed totals by group, outer bounds",
+            "S": [
+              -0.011272063609934324,
+              0.01976091207009237
+            ],
+            "E": [
+              0.07365993379685598,
+              0.10469290947688267
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "U": {
+            "information": "unordered four-grade records by group, sharp limits",
+            "S": [
+              -0.004153764840983073,
+              0.014828612904612007
+            ],
+            "E": [
+              0.07859223296233635,
+              0.09757461070793143
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "P": {
+            "information": "U plus links for B and O only, sharp limits",
+            "S": [
+              0.003844366111910759,
+              0.0062260830890034586
+            ],
+            "E": [
+              0.08719476277794488,
+              0.08957647975503759
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          },
+          "L": {
+            "information": "observed links for all grades",
+            "S": [
+              0.00582467011533615,
+              0.00582467011533615
+            ],
+            "E": [
+              0.0875961757516122,
+              0.0875961757516122
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          }
+        },
+        "overlap": 0.010411667898524336,
+        "wrong_side": 126
+      },
+      "kdeval7.native": {
+        "widths": [
+          192,
+          768
+        ],
+        "groups": 173,
+        "requests": 834,
+        "binary": false,
+        "weighting": "equal groups, equal requests within each",
+        "mode": "full",
+        "low": {
+          "G": 0.19585116719316276,
+          "H": -0.14525037220511677
+        },
+        "high": {
+          "G": 0.09066493374079483,
+          "H": -0.06413155343387969
+        },
+        "delta": 0.08111881877123708,
+        "releases": {
+          "Q": {
+            "information": "panel gain masses and signed totals only, outer bounds",
+            "S": [
+              -0.05060079498804598,
+              0.026533380306915138
+            ],
+            "E": [
+              0.05458543846432195,
+              0.13171961375928307
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "A": {
+            "information": "gain masses and signed totals by group, outer bounds",
+            "S": [
+              -0.014326260986776118,
+              0.018504972246044984
+            ],
+            "E": [
+              0.0626138465251921,
+              0.0954450797580132
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "U": {
+            "information": "unordered four-grade records by group, sharp limits",
+            "S": [
+              -0.006328128957195035,
+              0.013145624191800055
+            ],
+            "E": [
+              0.06797319457943703,
+              0.08744694772843212
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "P": {
+            "information": "U plus links for B and O only, sharp limits",
+            "S": [
+              0.0030376285733680346,
+              0.0072384316603969785
+            ],
+            "E": [
+              0.0738803871108401,
+              0.07808119019786905
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          },
+          "L": {
+            "information": "observed links for all grades",
+            "S": [
+              0.006463019281995738,
+              0.006463019281995738
+            ],
+            "E": [
+              0.07465579948924135,
+              0.07465579948924135
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          }
+        },
+        "overlap": 0.007828508731687922,
+        "wrong_side": 126
+      },
+      "rktrain3.fixed": {
+        "widths": [
+          96,
+          384
+        ],
+        "groups": 186,
+        "requests": 1488,
+        "binary": true,
+        "weighting": "equal groups, equal requests within each",
+        "mode": "full",
+        "low": {
+          "G": 0.3272849462365591,
+          "H": -0.20698924731182797
+        },
+        "high": {
+          "G": 0.2553763440860215,
+          "H": 0.09408602150537634
+        },
+        "delta": 0.3010752688172043,
+        "releases": {
+          "Q": {
+            "information": "panel gain masses and signed totals only, outer bounds",
+            "S": [
+              -0.12029569892473119,
+              0.34946236559139787
+            ],
+            "E": [
+              -0.04838709677419355,
+              0.4213709677419355
+            ],
+            "direction_S": "open",
+            "direction_E": "open"
+          },
+          "A": {
+            "information": "gain masses and signed totals by group, outer bounds",
+            "S": [
+              -0.03763440860215054,
+              0.22513440860215053
+            ],
+            "E": [
+              0.07594086021505377,
+              0.3387096774193548
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "U": {
+            "information": "unordered four-grade records by group, sharp limits",
+            "S": [
+              0.019489247311827957,
+              0.20161290322580644
+            ],
+            "E": [
+              0.09946236559139784,
+              0.28158602150537637
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          },
+          "P": {
+            "information": "U plus links for B and O only, sharp limits",
+            "S": [
+              0.08064516129032258,
+              0.1478494623655914
+            ],
+            "E": [
+              0.1532258064516129,
+              0.22043010752688172
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          },
+          "L": {
+            "information": "observed links for all grades",
+            "S": [
+              0.12298387096774194,
+              0.12298387096774194
+            ],
+            "E": [
+              0.17809139784946237,
+              0.17809139784946237
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          }
+        },
+        "overlap": 0.10013440860215053,
+        "wrong_side": 16
+      },
+      "rktrain3.native": {
+        "widths": [
+          96,
+          384
+        ],
+        "groups": 186,
+        "requests": 1488,
+        "binary": true,
+        "weighting": "equal groups, equal requests within each",
+        "mode": "full",
+        "low": {
+          "G": 0.2896505376344086,
+          "H": -0.15725806451612903
+        },
+        "high": {
+          "G": 0.2553763440860215,
+          "H": 0.09408602150537634
+        },
+        "delta": 0.2513440860215054,
+        "releases": {
+          "Q": {
+            "information": "panel gain masses and signed totals only, outer bounds",
+            "S": [
+              -0.13239247311827956,
+              0.34946236559139787
+            ],
+            "E": [
+              -0.09811827956989247,
+              0.38373655913978494
+            ],
+            "direction_S": "open",
+            "direction_E": "open"
+          },
+          "A": {
+            "information": "gain masses and signed totals by group, outer bounds",
+            "S": [
+              -0.041666666666666664,
+              0.2056451612903226
+            ],
+            "E": [
+              0.0456989247311828,
+              0.29301075268817206
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "U": {
+            "information": "unordered four-grade records by group, sharp limits",
+            "S": [
+              0.003360215053763441,
+              0.1760752688172043
+            ],
+            "E": [
+              0.07526881720430108,
+              0.24798387096774194
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          },
+          "P": {
+            "information": "U plus links for B and O only, sharp limits",
+            "S": [
+              0.04973118279569892,
+              0.11760752688172044
+            ],
+            "E": [
+              0.13373655913978494,
+              0.20161290322580644
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          },
+          "L": {
+            "information": "observed links for all grades",
+            "S": [
+              0.0907258064516129,
+              0.0907258064516129
+            ],
+            "E": [
+              0.16061827956989247,
+              0.16061827956989247
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          }
+        },
+        "overlap": 0.08534946236559139,
+        "wrong_side": 16
+      },
+      "rktrain7.fixed": {
+        "widths": [
+          96,
+          384
+        ],
+        "groups": 186,
+        "requests": 1488,
+        "binary": true,
+        "weighting": "equal groups, equal requests within each",
+        "mode": "full",
+        "low": {
+          "G": 0.3064516129032258,
+          "H": -0.2110215053763441
+        },
+        "high": {
+          "G": 0.12298387096774194,
+          "H": -0.013440860215053764
+        },
+        "delta": 0.1975806451612903,
+        "releases": {
+          "Q": {
+            "information": "panel gain masses and signed totals only, outer bounds",
+            "S": [
+              -0.09543010752688172,
+              0.10954301075268817
+            ],
+            "E": [
+              0.08803763440860216,
+              0.29301075268817206
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "A": {
+            "information": "gain masses and signed totals by group, outer bounds",
+            "S": [
+              -0.033602150537634407,
+              0.08400537634408602
+            ],
+            "E": [
+              0.1135752688172043,
+              0.23118279569892472
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "U": {
+            "information": "unordered four-grade records by group, sharp limits",
+            "S": [
+              -0.016129032258064516,
+              0.07661290322580645
+            ],
+            "E": [
+              0.12096774193548387,
+              0.21370967741935484
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "P": {
+            "information": "U plus links for B and O only, sharp limits",
+            "S": [
+              0.014112903225806451,
+              0.05040322580645161
+            ],
+            "E": [
+              0.14717741935483872,
+              0.18346774193548387
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          },
+          "L": {
+            "information": "observed links for all grades",
+            "S": [
+              0.03293010752688172,
+              0.03293010752688172
+            ],
+            "E": [
+              0.1646505376344086,
+              0.1646505376344086
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          }
+        },
+        "overlap": 0.043010752688172046,
+        "wrong_side": 16
+      },
+      "rktrain7.native": {
+        "widths": [
+          96,
+          384
+        ],
+        "groups": 186,
+        "requests": 1488,
+        "binary": true,
+        "weighting": "equal groups, equal requests within each",
+        "mode": "full",
+        "low": {
+          "G": 0.3474462365591398,
+          "H": -0.23790322580645162
+        },
+        "high": {
+          "G": 0.12298387096774194,
+          "H": -0.013440860215053764
+        },
+        "delta": 0.22446236559139784,
+        "releases": {
+          "Q": {
+            "information": "panel gain masses and signed totals only, outer bounds",
+            "S": [
+              -0.10954301075268817,
+              0.10954301075268817
+            ],
+            "E": [
+              0.11491935483870967,
+              0.334005376344086
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "A": {
+            "information": "gain masses and signed totals by group, outer bounds",
+            "S": [
+              -0.038978494623655914,
+              0.07795698924731183
+            ],
+            "E": [
+              0.14650537634408603,
+              0.26344086021505375
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "U": {
+            "information": "unordered four-grade records by group, sharp limits",
+            "S": [
+              -0.015456989247311828,
+              0.07190860215053764
+            ],
+            "E": [
+              0.15255376344086022,
+              0.2399193548387097
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "P": {
+            "information": "U plus links for B and O only, sharp limits",
+            "S": [
+              0.016801075268817203,
+              0.049059139784946235
+            ],
+            "E": [
+              0.17540322580645162,
+              0.20766129032258066
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          },
+          "L": {
+            "information": "observed links for all grades",
+            "S": [
+              0.033602150537634407,
+              0.033602150537634407
+            ],
+            "E": [
+              0.19086021505376344,
+              0.19086021505376344
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          }
+        },
+        "overlap": 0.043682795698924734,
+        "wrong_side": 16
+      }
+    }
+  },
+  "exact": {
+    "summary": {
+      "Q": {
+        "S": {
+          "+": 0,
+          "-": 0,
+          "zero": 0,
+          "open": 16
+        },
+        "E": {
+          "+": 6,
+          "-": 0,
+          "zero": 0,
+          "open": 10
+        }
+      },
+      "A": {
+        "S": {
+          "+": 0,
+          "-": 0,
+          "zero": 0,
+          "open": 16
+        },
+        "E": {
+          "+": 10,
+          "-": 0,
+          "zero": 0,
+          "open": 6
+        },
+        "strictly_narrower": 16
+      },
+      "U": {
+        "S": {
+          "+": 2,
+          "-": 0,
+          "zero": 0,
+          "open": 14
+        },
+        "E": {
+          "+": 14,
+          "-": 0,
+          "zero": 0,
+          "open": 2
+        },
+        "strictly_narrower": 16
+      },
+      "P": {
+        "S": {
+          "+": 12,
+          "-": 0,
+          "zero": 0,
+          "open": 4
+        },
+        "E": {
+          "+": 16,
+          "-": 0,
+          "zero": 0,
+          "open": 0
+        },
+        "strictly_narrower": 16
+      },
+      "L": {
+        "S": {
+          "+": 14,
+          "-": 2,
+          "zero": 0,
+          "open": 0
+        },
+        "E": {
+          "+": 16,
+          "-": 0,
+          "zero": 0,
+          "open": 0
+        },
+        "strictly_narrower": 16
+      }
+    },
+    "tables": {
+      "kheval3.fixed": {
+        "widths": [
+          96,
+          384
+        ],
+        "groups": 136,
+        "requests": 1088,
+        "binary": true,
+        "weighting": "equal groups, equal requests within each",
+        "mode": "full",
+        "low": {
+          "G": 0.2545955882352941,
+          "H": -0.029411764705882353
+        },
+        "high": {
+          "G": 0.21875,
+          "H": 0.08455882352941177
+        },
+        "delta": 0.11397058823529412,
+        "releases": {
+          "Q": {
+            "information": "panel gain masses and signed totals only, outer bounds",
+            "S": [
+              -0.13419117647058823,
+              0.28400735294117646
+            ],
+            "E": [
+              -0.17003676470588236,
+              0.24816176470588236
+            ],
+            "direction_S": "open",
+            "direction_E": "open"
+          },
+          "A": {
+            "information": "gain masses and signed totals by group, outer bounds",
+            "S": [
+              -0.03768382352941176,
+              0.13694852941176472
+            ],
+            "E": [
+              -0.02297794117647059,
+              0.15165441176470587
+            ],
+            "direction_S": "open",
+            "direction_E": "open"
+          },
+          "U": {
+            "information": "unordered four-grade records by group, sharp limits",
+            "S": [
+              -0.011948529411764705,
+              0.109375
+            ],
+            "E": [
+              0.004595588235294118,
+              0.12591911764705882
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "P": {
+            "information": "U plus links for B and O only, sharp limits",
+            "S": [
+              0.051470588235294115,
+              0.08272058823529412
+            ],
+            "E": [
+              0.03125,
+              0.0625
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          },
+          "L": {
+            "information": "observed links for all grades",
+            "S": [
+              0.06433823529411764,
+              0.06433823529411764
+            ],
+            "E": [
+              0.04963235294117647,
+              0.04963235294117647
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          }
+        },
+        "overlap": 0.08823529411764706,
+        "wrong_side": 86
+      },
+      "kheval3.native": {
+        "widths": [
+          96,
+          384
+        ],
+        "groups": 136,
+        "requests": 1088,
+        "binary": true,
+        "weighting": "equal groups, equal requests within each",
+        "mode": "full",
+        "low": {
+          "G": 0.25919117647058826,
+          "H": -0.012867647058823529
+        },
+        "high": {
+          "G": 0.21875,
+          "H": 0.08455882352941177
+        },
+        "delta": 0.0974264705882353,
+        "releases": {
+          "Q": {
+            "information": "panel gain masses and signed totals only, outer bounds",
+            "S": [
+              -0.13419117647058823,
+              0.27205882352941174
+            ],
+            "E": [
+              -0.17463235294117646,
+              0.23161764705882354
+            ],
+            "direction_S": "open",
+            "direction_E": "open"
+          },
+          "A": {
+            "information": "gain masses and signed totals by group, outer bounds",
+            "S": [
+              -0.046875,
+              0.12591911764705882
+            ],
+            "E": [
+              -0.02849264705882353,
+              0.14430147058823528
+            ],
+            "direction_S": "open",
+            "direction_E": "open"
+          },
+          "U": {
+            "information": "unordered four-grade records by group, sharp limits",
+            "S": [
+              -0.01838235294117647,
+              0.10386029411764706
+            ],
+            "E": [
+              -0.006433823529411764,
+              0.11580882352941177
+            ],
+            "direction_S": "open",
+            "direction_E": "open"
+          },
+          "P": {
+            "information": "U plus links for B and O only, sharp limits",
+            "S": [
+              0.042279411764705885,
+              0.07720588235294118
+            ],
+            "E": [
+              0.02022058823529412,
+              0.05514705882352941
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          },
+          "L": {
+            "information": "observed links for all grades",
+            "S": [
+              0.0625,
+              0.0625
+            ],
+            "E": [
+              0.034926470588235295,
+              0.034926470588235295
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          }
+        },
+        "overlap": 0.09375,
+        "wrong_side": 86
+      },
+      "kheval7.fixed": {
+        "widths": [
+          96,
+          384
+        ],
+        "groups": 136,
+        "requests": 1088,
+        "binary": true,
+        "weighting": "equal groups, equal requests within each",
+        "mode": "full",
+        "low": {
+          "G": 0.20036764705882354,
+          "H": -0.022058823529411766
+        },
+        "high": {
+          "G": 0.10477941176470588,
+          "H": 0.042279411764705885
+        },
+        "delta": 0.06433823529411764,
+        "releases": {
+          "Q": {
+            "information": "panel gain masses and signed totals only, outer bounds",
+            "S": [
+              -0.0625,
+              0.14705882352941177
+            ],
+            "E": [
+              -0.08272058823529412,
+              0.12683823529411764
+            ],
+            "direction_S": "open",
+            "direction_E": "open"
+          },
+          "A": {
+            "information": "gain masses and signed totals by group, outer bounds",
+            "S": [
+              -0.02389705882352941,
+              0.07720588235294118
+            ],
+            "E": [
+              -0.012867647058823529,
+              0.08823529411764706
+            ],
+            "direction_S": "open",
+            "direction_E": "open"
+          },
+          "U": {
+            "information": "unordered four-grade records by group, sharp limits",
+            "S": [
+              -0.011948529411764705,
+              0.0625
+            ],
+            "E": [
+              0.001838235294117647,
+              0.07628676470588236
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "P": {
+            "information": "U plus links for B and O only, sharp limits",
+            "S": [
+              0.011029411764705883,
+              0.04136029411764706
+            ],
+            "E": [
+              0.02297794117647059,
+              0.05330882352941176
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          },
+          "L": {
+            "information": "observed links for all grades",
+            "S": [
+              0.029411764705882353,
+              0.029411764705882353
+            ],
+            "E": [
+              0.034926470588235295,
+              0.034926470588235295
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          }
+        },
+        "overlap": 0.03952205882352941,
+        "wrong_side": 86
+      },
+      "kheval7.native": {
+        "widths": [
+          96,
+          384
+        ],
+        "groups": 136,
+        "requests": 1088,
+        "binary": true,
+        "weighting": "equal groups, equal requests within each",
+        "mode": "full",
+        "low": {
+          "G": 0.18933823529411764,
+          "H": -0.02665441176470588
+        },
+        "high": {
+          "G": 0.10477941176470588,
+          "H": 0.042279411764705885
+        },
+        "delta": 0.06893382352941177,
+        "releases": {
+          "Q": {
+            "information": "panel gain masses and signed totals only, outer bounds",
+            "S": [
+              -0.0625,
+              0.14705882352941177
+            ],
+            "E": [
+              -0.078125,
+              0.13143382352941177
+            ],
+            "direction_S": "open",
+            "direction_E": "open"
+          },
+          "A": {
+            "information": "gain masses and signed totals by group, outer bounds",
+            "S": [
+              -0.02389705882352941,
+              0.06985294117647059
+            ],
+            "E": [
+              -0.0009191176470588235,
+              0.09283088235294118
+            ],
+            "direction_S": "open",
+            "direction_E": "open"
+          },
+          "U": {
+            "information": "unordered four-grade records by group, sharp limits",
+            "S": [
+              -0.008272058823529412,
+              0.05606617647058824
+            ],
+            "E": [
+              0.012867647058823529,
+              0.07720588235294118
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "P": {
+            "information": "U plus links for B and O only, sharp limits",
+            "S": [
+              0.011948529411764705,
+              0.03216911764705882
+            ],
+            "E": [
+              0.03676470588235294,
+              0.05698529411764706
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          },
+          "L": {
+            "information": "observed links for all grades",
+            "S": [
+              0.021139705882352942,
+              0.021139705882352942
+            ],
+            "E": [
+              0.04779411764705882,
+              0.04779411764705882
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          }
+        },
+        "overlap": 0.03308823529411765,
+        "wrong_side": 86
+      },
+      "kceval3.fixed": {
+        "widths": [
+          96,
+          384
+        ],
+        "groups": 36,
+        "requests": 288,
+        "binary": true,
+        "weighting": "equal groups, equal requests within each",
+        "mode": "full",
+        "low": {
+          "G": 0.3194444444444444,
+          "H": -0.125
+        },
+        "high": {
+          "G": 0.3090277777777778,
+          "H": 0.09375
+        },
+        "delta": 0.21875,
+        "releases": {
+          "Q": {
+            "information": "panel gain masses and signed totals only, outer bounds",
+            "S": [
+              -0.19444444444444445,
+              0.4027777777777778
+            ],
+            "E": [
+              -0.1840277777777778,
+              0.4131944444444444
+            ],
+            "direction_S": "open",
+            "direction_E": "open"
+          },
+          "A": {
+            "information": "gain masses and signed totals by group, outer bounds",
+            "S": [
+              -0.05555555555555555,
+              0.2569444444444444
+            ],
+            "E": [
+              -0.03819444444444445,
+              0.2743055555555556
+            ],
+            "direction_S": "open",
+            "direction_E": "open"
+          },
+          "U": {
+            "information": "unordered four-grade records by group, sharp limits",
+            "S": [
+              -0.003472222222222222,
+              0.2152777777777778
+            ],
+            "E": [
+              0.003472222222222222,
+              0.2222222222222222
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "P": {
+            "information": "U plus links for B and O only, sharp limits",
+            "S": [
+              0.09027777777777778,
+              0.16319444444444445
+            ],
+            "E": [
+              0.05555555555555555,
+              0.1284722222222222
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          },
+          "L": {
+            "information": "observed links for all grades",
+            "S": [
+              0.11805555555555555,
+              0.11805555555555555
+            ],
+            "E": [
+              0.10069444444444445,
+              0.10069444444444445
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          }
+        },
+        "overlap": 0.1111111111111111,
+        "wrong_side": 8
+      },
+      "kceval3.native": {
+        "widths": [
+          96,
+          384
+        ],
+        "groups": 36,
+        "requests": 288,
+        "binary": true,
+        "weighting": "equal groups, equal requests within each",
+        "mode": "full",
+        "low": {
+          "G": 0.28125,
+          "H": -0.09722222222222222
+        },
+        "high": {
+          "G": 0.3090277777777778,
+          "H": 0.09375
+        },
+        "delta": 0.1909722222222222,
+        "releases": {
+          "Q": {
+            "information": "panel gain masses and signed totals only, outer bounds",
+            "S": [
+              -0.1840277777777778,
+              0.3784722222222222
+            ],
+            "E": [
+              -0.1875,
+              0.375
+            ],
+            "direction_S": "open",
+            "direction_E": "open"
+          },
+          "A": {
+            "information": "gain masses and signed totals by group, outer bounds",
+            "S": [
+              -0.034722222222222224,
+              0.21875
+            ],
+            "E": [
+              -0.027777777777777776,
+              0.22569444444444445
+            ],
+            "direction_S": "open",
+            "direction_E": "open"
+          },
+          "U": {
+            "information": "unordered four-grade records by group, sharp limits",
+            "S": [
+              0.0,
+              0.19444444444444445
+            ],
+            "E": [
+              -0.003472222222222222,
+              0.1909722222222222
+            ],
+            "direction_S": "open",
+            "direction_E": "open"
+          },
+          "P": {
+            "information": "U plus links for B and O only, sharp limits",
+            "S": [
+              0.06944444444444445,
+              0.14930555555555555
+            ],
+            "E": [
+              0.041666666666666664,
+              0.12152777777777778
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          },
+          "L": {
+            "information": "observed links for all grades",
+            "S": [
+              0.10416666666666667,
+              0.10416666666666667
+            ],
+            "E": [
+              0.08680555555555555,
+              0.08680555555555555
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          }
+        },
+        "overlap": 0.09722222222222222,
+        "wrong_side": 8
+      },
+      "kceval7.fixed": {
+        "widths": [
+          96,
+          384
+        ],
+        "groups": 36,
+        "requests": 288,
+        "binary": true,
+        "weighting": "equal groups, equal requests within each",
+        "mode": "full",
+        "low": {
+          "G": 0.2326388888888889,
+          "H": -0.11805555555555555
+        },
+        "high": {
+          "G": 0.08333333333333333,
+          "H": -0.003472222222222222
+        },
+        "delta": 0.11458333333333333,
+        "releases": {
+          "Q": {
+            "information": "panel gain masses and signed totals only, outer bounds",
+            "S": [
+              -0.08680555555555555,
+              0.0798611111111111
+            ],
+            "E": [
+              0.034722222222222224,
+              0.2013888888888889
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "A": {
+            "information": "gain masses and signed totals by group, outer bounds",
+            "S": [
+              -0.04513888888888889,
+              0.06944444444444445
+            ],
+            "E": [
+              0.04513888888888889,
+              0.1597222222222222
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "U": {
+            "information": "unordered four-grade records by group, sharp limits",
+            "S": [
+              -0.024305555555555556,
+              0.059027777777777776
+            ],
+            "E": [
+              0.05555555555555555,
+              0.1388888888888889
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "P": {
+            "information": "U plus links for B and O only, sharp limits",
+            "S": [
+              0.0,
+              0.034722222222222224
+            ],
+            "E": [
+              0.0798611111111111,
+              0.11458333333333333
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "L": {
+            "information": "observed links for all grades",
+            "S": [
+              0.017361111111111112,
+              0.017361111111111112
+            ],
+            "E": [
+              0.09722222222222222,
+              0.09722222222222222
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          }
+        },
+        "overlap": 0.034722222222222224,
+        "wrong_side": 8
+      },
+      "kceval7.native": {
+        "widths": [
+          96,
+          384
+        ],
+        "groups": 36,
+        "requests": 288,
+        "binary": true,
+        "weighting": "equal groups, equal requests within each",
+        "mode": "full",
+        "low": {
+          "G": 0.24305555555555555,
+          "H": -0.11458333333333333
+        },
+        "high": {
+          "G": 0.08333333333333333,
+          "H": -0.003472222222222222
+        },
+        "delta": 0.1111111111111111,
+        "releases": {
+          "Q": {
+            "information": "panel gain masses and signed totals only, outer bounds",
+            "S": [
+              -0.08680555555555555,
+              0.0798611111111111
+            ],
+            "E": [
+              0.03125,
+              0.19791666666666666
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "A": {
+            "information": "gain masses and signed totals by group, outer bounds",
+            "S": [
+              -0.041666666666666664,
+              0.06944444444444445
+            ],
+            "E": [
+              0.041666666666666664,
+              0.1527777777777778
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "U": {
+            "information": "unordered four-grade records by group, sharp limits",
+            "S": [
+              -0.020833333333333332,
+              0.059027777777777776
+            ],
+            "E": [
+              0.052083333333333336,
+              0.13194444444444445
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "P": {
+            "information": "U plus links for B and O only, sharp limits",
+            "S": [
+              -0.003472222222222222,
+              0.027777777777777776
+            ],
+            "E": [
+              0.08333333333333333,
+              0.11458333333333333
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "L": {
+            "information": "observed links for all grades",
+            "S": [
+              0.017361111111111112,
+              0.017361111111111112
+            ],
+            "E": [
+              0.09375,
+              0.09375
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          }
+        },
+        "overlap": 0.027777777777777776,
+        "wrong_side": 8
+      },
+      "kdeval3.fixed": {
+        "widths": [
+          192,
+          768
+        ],
+        "groups": 173,
+        "requests": 834,
+        "binary": true,
+        "weighting": "equal groups, equal requests within each",
+        "mode": "full",
+        "low": {
+          "G": 0.14553573575164871,
+          "H": -0.09684487562760259
+        },
+        "high": {
+          "G": 0.10963224315825472,
+          "H": -0.06193729199509546
+        },
+        "delta": 0.03490758363250713,
+        "releases": {
+          "Q": {
+            "information": "panel gain masses and signed totals only, outer bounds",
+            "S": [
+              -0.048690860124046116,
+              0.047694951163159256
+            ],
+            "E": [
+              -0.012787367530652127,
+              0.08359844375655325
+            ],
+            "direction_S": "open",
+            "direction_E": "open"
+          },
+          "A": {
+            "information": "gain masses and signed totals by group, outer bounds",
+            "S": [
+              -0.012760553511998599,
+              0.019029477266471487
+            ],
+            "E": [
+              0.015878106366035642,
+              0.047668137144505726
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "U": {
+            "information": "unordered four-grade records by group, sharp limits",
+            "S": [
+              -0.00983826706370059,
+              0.011482913361526079
+            ],
+            "E": [
+              0.023424670270981048,
+              0.04474585069620772
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "P": {
+            "information": "U plus links for B and O only, sharp limits",
+            "S": [
+              -0.0072254335260115606,
+              0.0016377649325626203
+            ],
+            "E": [
+              0.033269818699944505,
+              0.042133017158518686
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "L": {
+            "information": "observed links for all grades",
+            "S": [
+              -0.0016056518946692357,
+              -0.0016056518946692357
+            ],
+            "E": [
+              0.03651323552717636,
+              0.03651323552717636
+            ],
+            "direction_S": "-",
+            "direction_E": "+"
+          }
+        },
+        "overlap": 0.013294797687861272,
+        "wrong_side": 126
+      },
+      "kdeval3.native": {
+        "widths": [
+          192,
+          768
+        ],
+        "groups": 173,
+        "requests": 834,
+        "binary": true,
+        "weighting": "equal groups, equal requests within each",
+        "mode": "full",
+        "low": {
+          "G": 0.1530376382467508,
+          "H": -0.10693591326879325
+        },
+        "high": {
+          "G": 0.10963224315825472,
+          "H": -0.06193729199509546
+        },
+        "delta": 0.044998621273697775,
+        "releases": {
+          "Q": {
+            "information": "panel gain masses and signed totals only, outer bounds",
+            "S": [
+              -0.04610172497795755,
+              0.047694951163159256
+            ],
+            "E": [
+              -0.0026963298894614775,
+              0.09110034625165533
+            ],
+            "direction_S": "open",
+            "direction_E": "open"
+          },
+          "A": {
+            "information": "gain masses and signed totals by group, outer bounds",
+            "S": [
+              -0.019343726280142467,
+              0.024279958962039886
+            ],
+            "E": [
+              0.020718662311657893,
+              0.06434234755384025
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "U": {
+            "information": "unordered four-grade records by group, sharp limits",
+            "S": [
+              -0.01420564021720091,
+              0.012879830509888314
+            ],
+            "E": [
+              0.03211879076380947,
+              0.05920426149089869
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "P": {
+            "information": "U plus links for B and O only, sharp limits",
+            "S": [
+              -0.00783558124598587,
+              0.0033076429030186255
+            ],
+            "E": [
+              0.04169097837067915,
+              0.05283420251968365
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "L": {
+            "information": "observed links for all grades",
+            "S": [
+              -0.0022157996146435453,
+              -0.0022157996146435453
+            ],
+            "E": [
+              0.047214420888341324,
+              0.047214420888341324
+            ],
+            "direction_S": "-",
+            "direction_E": "+"
+          }
+        },
+        "overlap": 0.0197495183044316,
+        "wrong_side": 126
+      },
+      "kdeval7.fixed": {
+        "widths": [
+          192,
+          768
+        ],
+        "groups": 173,
+        "requests": 834,
+        "binary": true,
+        "weighting": "equal groups, equal requests within each",
+        "mode": "full",
+        "low": {
+          "G": 0.1693040723302539,
+          "H": -0.1434336470888664
+        },
+        "high": {
+          "G": 0.11733365618098703,
+          "H": -0.08711278520867097
+        },
+        "delta": 0.05632086188019544,
+        "releases": {
+          "Q": {
+            "information": "panel gain masses and signed totals only, outer bounds",
+            "S": [
+              -0.0258704252413875,
+              0.030220870972316058
+            ],
+            "E": [
+              0.026099990907879383,
+              0.08219128712158294
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "A": {
+            "information": "gain masses and signed totals by group, outer bounds",
+            "S": [
+              -0.004974012726477874,
+              0.014623109709814912
+            ],
+            "E": [
+              0.04169775217038053,
+              0.061294874606673315
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "U": {
+            "information": "unordered four-grade records by group, sharp limits",
+            "S": [
+              -0.0030925665063713348,
+              0.013017457815145676
+            ],
+            "E": [
+              0.04330340406504976,
+              0.059413428386566776
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "P": {
+            "information": "U plus links for B and O only, sharp limits",
+            "S": [
+              0.0019267822736030828,
+              0.008285163776493257
+            ],
+            "E": [
+              0.04803569810370219,
+              0.05439407960659236
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          },
+          "L": {
+            "information": "observed links for all grades",
+            "S": [
+              0.00674373795761079,
+              0.00674373795761079
+            ],
+            "E": [
+              0.04957712392258465,
+              0.04957712392258465
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          }
+        },
+        "overlap": 0.007032755298651252,
+        "wrong_side": 126
+      },
+      "kdeval7.native": {
+        "widths": [
+          192,
+          768
+        ],
+        "groups": 173,
+        "requests": 834,
+        "binary": true,
+        "weighting": "equal groups, equal requests within each",
+        "mode": "full",
+        "low": {
+          "G": 0.1732504801103917,
+          "H": -0.13880897428160263
+        },
+        "high": {
+          "G": 0.11733365618098703,
+          "H": -0.08711278520867097
+        },
+        "delta": 0.05169618907293168,
+        "releases": {
+          "Q": {
+            "information": "panel gain masses and signed totals only, outer bounds",
+            "S": [
+              -0.03444150582878906,
+              0.030220870972316058
+            ],
+            "E": [
+              0.02147531810061562,
+              0.08613769490172074
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "A": {
+            "information": "gain masses and signed totals by group, outer bounds",
+            "S": [
+              -0.008400270249981233,
+              0.01760962223389969
+            ],
+            "E": [
+              0.03408656683903199,
+              0.06009645932291291
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "U": {
+            "information": "unordered four-grade records by group, sharp limits",
+            "S": [
+              -0.0066111152816355125,
+              0.0135954924972266
+            ],
+            "E": [
+              0.03810069657570508,
+              0.05830730435456719
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "P": {
+            "information": "U plus links for B and O only, sharp limits",
+            "S": [
+              0.0015414258188824663,
+              0.008285163776493257
+            ],
+            "E": [
+              0.04341102529643842,
+              0.05015476325404921
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          },
+          "L": {
+            "information": "observed links for all grades",
+            "S": [
+              0.007321772639691715,
+              0.007321772639691715
+            ],
+            "E": [
+              0.044374416433239965,
+              0.044374416433239965
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          }
+        },
+        "overlap": 0.007032755298651252,
+        "wrong_side": 126
+      },
+      "rktrain3.fixed": {
+        "widths": [
+          96,
+          384
+        ],
+        "groups": 186,
+        "requests": 1488,
+        "binary": true,
+        "weighting": "equal groups, equal requests within each",
+        "mode": "full",
+        "low": {
+          "G": 0.3111559139784946,
+          "H": -0.1821236559139785
+        },
+        "high": {
+          "G": 0.24596774193548387,
+          "H": 0.09744623655913978
+        },
+        "delta": 0.27956989247311825,
+        "releases": {
+          "Q": {
+            "information": "panel gain masses and signed totals only, outer bounds",
+            "S": [
+              -0.12903225806451613,
+              0.34341397849462363
+            ],
+            "E": [
+              -0.06384408602150538,
+              0.40860215053763443
+            ],
+            "direction_S": "open",
+            "direction_E": "open"
+          },
+          "A": {
+            "information": "gain masses and signed totals by group, outer bounds",
+            "S": [
+              -0.038978494623655914,
+              0.20900537634408603
+            ],
+            "E": [
+              0.07056451612903226,
+              0.3185483870967742
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "U": {
+            "information": "unordered four-grade records by group, sharp limits",
+            "S": [
+              0.016801075268817203,
+              0.1827956989247312
+            ],
+            "E": [
+              0.0967741935483871,
+              0.26276881720430106
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          },
+          "P": {
+            "information": "U plus links for B and O only, sharp limits",
+            "S": [
+              0.07862903225806452,
+              0.13978494623655913
+            ],
+            "E": [
+              0.13978494623655913,
+              0.20094086021505375
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          },
+          "L": {
+            "information": "observed links for all grades",
+            "S": [
+              0.11223118279569892,
+              0.11223118279569892
+            ],
+            "E": [
+              0.16733870967741934,
+              0.16733870967741934
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          }
+        },
+        "overlap": 0.09475806451612903,
+        "wrong_side": 16
+      },
+      "rktrain3.native": {
+        "widths": [
+          96,
+          384
+        ],
+        "groups": 186,
+        "requests": 1488,
+        "binary": true,
+        "weighting": "equal groups, equal requests within each",
+        "mode": "full",
+        "low": {
+          "G": 0.27889784946236557,
+          "H": -0.14986559139784947
+        },
+        "high": {
+          "G": 0.24596774193548387,
+          "H": 0.09744623655913978
+        },
+        "delta": 0.24731182795698925,
+        "releases": {
+          "Q": {
+            "information": "panel gain masses and signed totals only, outer bounds",
+            "S": [
+              -0.12903225806451613,
+              0.34341397849462363
+            ],
+            "E": [
+              -0.0961021505376344,
+              0.3763440860215054
+            ],
+            "direction_S": "open",
+            "direction_E": "open"
+          },
+          "A": {
+            "information": "gain masses and signed totals by group, outer bounds",
+            "S": [
+              -0.03763440860215054,
+              0.1875
+            ],
+            "E": [
+              0.05981182795698925,
+              0.2849462365591398
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "U": {
+            "information": "unordered four-grade records by group, sharp limits",
+            "S": [
+              0.006720430107526882,
+              0.16061827956989247
+            ],
+            "E": [
+              0.08669354838709678,
+              0.24059139784946237
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          },
+          "P": {
+            "information": "U plus links for B and O only, sharp limits",
+            "S": [
+              0.05712365591397849,
+              0.10752688172043011
+            ],
+            "E": [
+              0.13978494623655913,
+              0.19018817204301075
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          },
+          "L": {
+            "information": "observed links for all grades",
+            "S": [
+              0.08736559139784947,
+              0.08736559139784947
+            ],
+            "E": [
+              0.15994623655913978,
+              0.15994623655913978
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          }
+        },
+        "overlap": 0.07862903225806452,
+        "wrong_side": 16
+      },
+      "rktrain7.fixed": {
+        "widths": [
+          96,
+          384
+        ],
+        "groups": 186,
+        "requests": 1488,
+        "binary": true,
+        "weighting": "equal groups, equal requests within each",
+        "mode": "full",
+        "low": {
+          "G": 0.28360215053763443,
+          "H": -0.15255376344086022
+        },
+        "high": {
+          "G": 0.1196236559139785,
+          "H": -0.012768817204301076
+        },
+        "delta": 0.13978494623655913,
+        "releases": {
+          "Q": {
+            "information": "panel gain masses and signed totals only, outer bounds",
+            "S": [
+              -0.1310483870967742,
+              0.10685483870967742
+            ],
+            "E": [
+              0.03293010752688172,
+              0.2708333333333333
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "A": {
+            "information": "gain masses and signed totals by group, outer bounds",
+            "S": [
+              -0.036290322580645164,
+              0.08938172043010753
+            ],
+            "E": [
+              0.05040322580645161,
+              0.1760752688172043
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "U": {
+            "information": "unordered four-grade records by group, sharp limits",
+            "S": [
+              -0.019489247311827957,
+              0.07997311827956989
+            ],
+            "E": [
+              0.05981182795698925,
+              0.1592741935483871
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "P": {
+            "information": "U plus links for B and O only, sharp limits",
+            "S": [
+              0.012096774193548387,
+              0.05241935483870968
+            ],
+            "E": [
+              0.08736559139784947,
+              0.12768817204301075
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          },
+          "L": {
+            "information": "observed links for all grades",
+            "S": [
+              0.034274193548387094,
+              0.034274193548387094
+            ],
+            "E": [
+              0.10551075268817205,
+              0.10551075268817205
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          }
+        },
+        "overlap": 0.04838709677419355,
+        "wrong_side": 16
+      },
+      "rktrain7.native": {
+        "widths": [
+          96,
+          384
+        ],
+        "groups": 186,
+        "requests": 1488,
+        "binary": true,
+        "weighting": "equal groups, equal requests within each",
+        "mode": "full",
+        "low": {
+          "G": 0.2977150537634409,
+          "H": -0.1431451612903226
+        },
+        "high": {
+          "G": 0.1196236559139785,
+          "H": -0.012768817204301076
+        },
+        "delta": 0.1303763440860215,
+        "releases": {
+          "Q": {
+            "information": "panel gain masses and signed totals only, outer bounds",
+            "S": [
+              -0.13239247311827956,
+              0.10685483870967742
+            ],
+            "E": [
+              0.023521505376344086,
+              0.26276881720430106
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "A": {
+            "information": "gain masses and signed totals by group, outer bounds",
+            "S": [
+              -0.04099462365591398,
+              0.08736559139784947
+            ],
+            "E": [
+              0.043010752688172046,
+              0.17137096774193547
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "U": {
+            "information": "unordered four-grade records by group, sharp limits",
+            "S": [
+              -0.020833333333333332,
+              0.07661290322580645
+            ],
+            "E": [
+              0.053763440860215055,
+              0.15120967741935484
+            ],
+            "direction_S": "open",
+            "direction_E": "+"
+          },
+          "P": {
+            "information": "U plus links for B and O only, sharp limits",
+            "S": [
+              0.009408602150537635,
+              0.053763440860215055
+            ],
+            "E": [
+              0.07661290322580645,
+              0.12096774193548387
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          },
+          "L": {
+            "information": "observed links for all grades",
+            "S": [
+              0.036290322580645164,
+              0.036290322580645164
+            ],
+            "E": [
+              0.09408602150537634,
+              0.09408602150537634
+            ],
+            "direction_S": "+",
+            "direction_E": "+"
+          }
+        },
+        "overlap": 0.046370967741935484,
+        "wrong_side": 16
+      }
+    }
+  }
+}

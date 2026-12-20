@@ -1,0 +1,60 @@
+{
+  "layers": 36,
+  "records": {
+    "B384": {
+      "added": 110592,
+      "bytes": 15777792,
+      "prefill": 428,
+      "reader": 384
+    },
+    "B576": {
+      "added": 110592,
+      "bytes": 22855680,
+      "prefill": 620,
+      "reader": 576
+    },
+    "B768": {
+      "added": 110592,
+      "bytes": 29933568,
+      "prefill": 812,
+      "reader": 768
+    },
+    "L576": {
+      "added": 110592,
+      "bytes": 8699904,
+      "prefill": 236,
+      "reader": 192
+    },
+    "L768": {
+      "added": 110592,
+      "bytes": 15777792,
+      "prefill": 428,
+      "reader": 384
+    },
+    "S384": {
+      "added": 110592,
+      "bytes": 8699904,
+      "prefill": 236,
+      "reader": 192
+    },
+    "S576": {
+      "added": 110592,
+      "bytes": 15777792,
+      "prefill": 428,
+      "reader": 384
+    },
+    "S768": {
+      "added": 110592,
+      "bytes": 22855680,
+      "prefill": 620,
+      "reader": 576
+    },
+    "dense": {
+      "added": 110592,
+      "bytes": 58245120,
+      "prefill": 1580,
+      "reader": 1536
+    }
+  },
+  "source": "4d1f1ca11482aebbaba4223096c4d71c8cc4bf9eddf679b9f7cf31cc498e001f"
+}

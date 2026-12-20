@@ -1,0 +1,78 @@
+{
+  "rows": {
+    "U": {
+      "sources": {
+        "stored": 192,
+        "other": 192
+      },
+      "unique": 384,
+      "extra": 0,
+      "weights": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        12,
+        14,
+        15,
+        16
+      ]
+    },
+    "V": {
+      "sources": {
+        "stored": 192,
+        "new": 144,
+        "other": 48
+      },
+      "unique": 384,
+      "extra": 576,
+      "weights": [
+        8,
+        14
+      ]
+    },
+    "X": {
+      "sources": {
+        "stored": 192,
+        "copied": 144,
+        "other": 48
+      },
+      "unique": 240,
+      "extra": 0,
+      "weights": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        12,
+        14,
+        15,
+        16
+      ]
+    },
+    "Hard": {
+      "sources": {
+        "stored": 192,
+        "new": 192
+      },
+      "unique": 384,
+      "extra": 768,
+      "weights": [
+        16
+      ]
+    }
+  },
+  "grid": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    12,
+    14,
+    15,
+    16
+  ]
+}

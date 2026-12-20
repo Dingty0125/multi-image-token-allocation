@@ -1,0 +1,876 @@
+{
+  "contrast_order": [
+    "QP",
+    "PQ"
+  ],
+  "panels": {
+    "familiar-PQ": {
+      "exchange": true,
+      "fixed": {
+        "budget": 2176,
+        "gain": 12.040441176470589,
+        "profiles": {
+          "PQ": {
+            "additional_C": 0.9191176470588235,
+            "additional_M": 10.569852941176471,
+            "fixed_input_H": -1.1029411764705883,
+            "for_either_total": 707,
+            "for_gain": 751,
+            "high": 13.419117647058824,
+            "low": -4.8713235294117645,
+            "mask": "4b9d7844a0c0e33db3ca324ee9399f0fc0e5f8277e3074269184b92612db0baa",
+            "read": "010",
+            "required": 199,
+            "sufficient_retention_ratio": 1.786259541984733
+          },
+          "QP": {
+            "additional_C": 0.36764705882352944,
+            "additional_M": 5.698529411764706,
+            "fixed_input_H": -0.6433823529411765,
+            "for_either_total": 194,
+            "for_gain": 412,
+            "high": 7.261029411764706,
+            "low": -2.573529411764706,
+            "mask": "cfbd2e41334c64e25b086878c1f2c3eacf22653fb8a6013c6bc65193e99e07f1",
+            "read": "101",
+            "required": 107,
+            "sufficient_retention_ratio": 1.4198473282442747
+          }
+        },
+        "required": 306,
+        "touched": 282
+      },
+      "groups": 136,
+      "requests": 1088,
+      "width": 288
+    },
+    "fmnew7": {
+      "exchange": true,
+      "fixed": {
+        "budget": 1256,
+        "gain": 13.853503184713375,
+        "profiles": {
+          "PQ": {
+            "additional_C": 0.6369426751592356,
+            "additional_M": 10.35031847133758,
+            "fixed_input_H": -1.2738853503184713,
+            "for_either_total": 384,
+            "for_gain": 426,
+            "high": 12.579617834394904,
+            "low": -4.140127388535032,
+            "mask": "fc417cd394045bb18b56613408d13e5412968598f5440695d93413d627b7f8b1",
+            "read": "010",
+            "required": 105,
+            "sufficient_retention_ratio": 1.6551724137931034
+          },
+          "QP": {
+            "additional_C": 0.1592356687898089,
+            "additional_M": 3.9808917197452227,
+            "fixed_input_H": -2.229299363057325,
+            "for_either_total": 114,
+            "for_gain": 254,
+            "high": 5.414012738853503,
+            "low": -3.821656050955414,
+            "mask": "f370db53607126d424e31b4a582bda5a7ce79721e88c8edbea83c9cd9472298a",
+            "read": "101",
+            "required": 58,
+            "sufficient_retention_ratio": 1.1264367816091954
+          }
+        },
+        "required": 163,
+        "touched": 151
+      },
+      "groups": 157,
+      "one_way": {
+        "crossed_only": 1,
+        "gain": 12.738853503184714,
+        "inputs": 628,
+        "overlap": 55,
+        "plans": {
+          "reverse": {
+            "H": {
+              "PP": -6.687898089171974,
+              "PQ": -1.1146496815286624,
+              "QP": -2.229299363057325,
+              "QQ": 3.343949044585987
+            },
+            "inputs": 72,
+            "mask": "1b132321b83ef30a325adb40544834f16a72675fbc33c4d2138999a9165bd7ac",
+            "records": 72
+          },
+          "reverse-crossed": {
+            "H": {
+              "PQ": -1.1146496815286624,
+              "QP": -2.229299363057325
+            },
+            "inputs": 56,
+            "mask": "22ba06ca6c9a17a983a56e13c20113cf4db603f187c4e45cabe722d43fb8be82",
+            "records": 56
+          },
+          "reverse-same": {
+            "H": {
+              "PP": -6.687898089171974,
+              "QQ": 3.343949044585987
+            },
+            "inputs": 71,
+            "mask": "9f6f2c42eca6d05744684555989e752851c73d0955a866508295665a69f0ed6e",
+            "records": 71
+          }
+        },
+        "records": 628,
+        "same_only": 16
+      },
+      "requests": 628,
+      "width": 288,
+      "witnesses": {
+        "add_favor_M": {
+          "common": 87,
+          "correct": [
+            441,
+            365
+          ],
+          "gains": [
+            102,
+            96
+          ],
+          "modified": 24,
+          "net": [
+            1,
+            1
+          ]
+        },
+        "add_tied": {
+          "common": 87,
+          "correct": [
+            441,
+            365
+          ],
+          "gains": [
+            102,
+            96
+          ],
+          "modified": 24,
+          "net": [
+            -14,
+            -8
+          ]
+        },
+        "common_C": 8,
+        "drop_favor_M": {
+          "common": 71,
+          "correct": [
+            410,
+            390
+          ],
+          "gains": [
+            71,
+            71
+          ],
+          "modified": 16,
+          "net": [
+            1,
+            1
+          ]
+        },
+        "drop_tied": {
+          "common": 71,
+          "correct": [
+            410,
+            390
+          ],
+          "gains": [
+            71,
+            71
+          ],
+          "modified": 16,
+          "net": [
+            -14,
+            -8
+          ]
+        },
+        "minimum_union": 16,
+        "need": [
+          15,
+          9
+        ],
+        "net": [
+          -14,
+          -8
+        ],
+        "ordinary": 87
+      }
+    },
+    "fmseen7": {
+      "exchange": true,
+      "fixed": {
+        "budget": 2176,
+        "gain": 12.040441176470589,
+        "profiles": {
+          "PQ": {
+            "additional_C": 1.0110294117647058,
+            "additional_M": 10.569852941176471,
+            "fixed_input_H": -1.0110294117647058,
+            "for_either_total": 707,
+            "for_gain": 751,
+            "high": 13.419117647058824,
+            "low": -4.8713235294117645,
+            "mask": "17dc9fadf5b9502d324d3cd90d46776657c90c56a8f18154387070a782ae2f0b",
+            "read": "010",
+            "required": 199,
+            "sufficient_retention_ratio": 1.7938931297709924
+          },
+          "QP": {
+            "additional_C": 0.2757352941176471,
+            "additional_M": 5.698529411764706,
+            "fixed_input_H": -0.7352941176470589,
+            "for_either_total": 193,
+            "for_gain": 411,
+            "high": 7.261029411764706,
+            "low": -2.573529411764706,
+            "mask": "57f0c7d840e709cdae99adcc9574840937bd09120ae2f1ac1bea4690b14c5265",
+            "read": "101",
+            "required": 107,
+            "sufficient_retention_ratio": 1.4122137404580153
+          }
+        },
+        "required": 306,
+        "touched": 283
+      },
+      "groups": 136,
+      "one_way": {
+        "crossed_only": 0,
+        "gain": 11.029411764705882,
+        "inputs": 1088,
+        "overlap": 92,
+        "plans": {
+          "reverse": {
+            "H": {
+              "PP": -4.6875,
+              "PQ": -0.5514705882352942,
+              "QP": -0.2757352941176471,
+              "QQ": 3.860294117647059
+            },
+            "inputs": 115,
+            "mask": "ae40d7a0d1b28fd636b8b052483f6ae8e2eaad9391b40e5de175efc5483fe26c",
+            "records": 115
+          },
+          "reverse-crossed": {
+            "H": {
+              "PQ": -0.5514705882352942,
+              "QP": -0.2757352941176471
+            },
+            "inputs": 92,
+            "mask": "5b0bd06eb324471fc4f4fd48482a998b167eeb6e274b8e72efb7070fb98a53f1",
+            "records": 92
+          },
+          "reverse-same": {
+            "H": {
+              "PP": -4.6875,
+              "QQ": 3.860294117647059
+            },
+            "inputs": 115,
+            "mask": "ae40d7a0d1b28fd636b8b052483f6ae8e2eaad9391b40e5de175efc5483fe26c",
+            "records": 115
+          }
+        },
+        "records": 1088,
+        "same_only": 23
+      },
+      "requests": 1088,
+      "width": 288,
+      "witnesses": {
+        "add_favor_M": {
+          "common": 131,
+          "correct": [
+            760,
+            665
+          ],
+          "gains": [
+            140,
+            143
+          ],
+          "modified": 21,
+          "net": [
+            1,
+            1
+          ]
+        },
+        "add_tied": {
+          "common": 131,
+          "correct": [
+            760,
+            665
+          ],
+          "gains": [
+            140,
+            143
+          ],
+          "modified": 21,
+          "net": [
+            -8,
+            -11
+          ]
+        },
+        "common_C": 16,
+        "drop_favor_M": {
+          "common": 119,
+          "correct": [
+            739,
+            689
+          ],
+          "gains": [
+            119,
+            119
+          ],
+          "modified": 12,
+          "net": [
+            4,
+            1
+          ]
+        },
+        "drop_tied": {
+          "common": 119,
+          "correct": [
+            739,
+            689
+          ],
+          "gains": [
+            119,
+            119
+          ],
+          "modified": 12,
+          "net": [
+            -8,
+            -11
+          ]
+        },
+        "minimum_union": 12,
+        "need": [
+          9,
+          12
+        ],
+        "net": [
+          -8,
+          -11
+        ],
+        "ordinary": 131
+      }
+    },
+    "mceval3": {
+      "exchange": false,
+      "fixed": {
+        "budget": 576,
+        "gain": 35.416666666666664,
+        "profiles": {
+          "PQ": {
+            "additional_C": 0.0,
+            "additional_M": 14.23611111111111,
+            "fixed_input_H": -2.0833333333333335,
+            "for_either_total": 206,
+            "for_gain": 232,
+            "high": 20.13888888888889,
+            "low": -7.986111111111111,
+            "mask": "298807323f02079c0f5d18c29097713dc4742a0040449fe8cfa985799c43dc71",
+            "read": "010",
+            "required": 81,
+            "sufficient_retention_ratio": 1.3431372549019607
+          },
+          "QP": {
+            "additional_C": 0.6944444444444444,
+            "additional_M": 1.3888888888888888,
+            "fixed_input_H": -7.291666666666667,
+            "for_either_total": 96,
+            "for_gain": 152,
+            "high": 4.513888888888889,
+            "low": -11.11111111111111,
+            "mask": "2762ae2babfd95b51fbdfa2300cd539e914df62547cd6cd2ce5b735cccf796e1",
+            "read": "101",
+            "required": 45,
+            "sufficient_retention_ratio": 0.8333333333333334
+          }
+        },
+        "required": 126,
+        "touched": 99
+      },
+      "groups": 36,
+      "requests": 288,
+      "width": 288
+    },
+    "mceval7": {
+      "exchange": false,
+      "fixed": {
+        "budget": 576,
+        "gain": 16.319444444444443,
+        "profiles": {
+          "PQ": {
+            "additional_C": 0.6944444444444444,
+            "additional_M": 5.902777777777778,
+            "fixed_input_H": -1.7361111111111112,
+            "for_either_total": 194,
+            "for_gain": 212,
+            "high": 8.680555555555555,
+            "low": -5.208333333333333,
+            "mask": "d6d824ea94bb8cc88b5fc73631b8a08c236464fc8fc01905a366b190bce47387",
+            "read": "010",
+            "required": 40,
+            "sufficient_retention_ratio": 1.2553191489361701
+          },
+          "QP": {
+            "additional_C": 1.0416666666666667,
+            "additional_M": 3.125,
+            "fixed_input_H": -3.125,
+            "for_either_total": 52,
+            "for_gain": 118,
+            "high": 6.597222222222222,
+            "low": -7.638888888888889,
+            "mask": "2c47cf89354c319c13eae7855385b8e2ea69b278f86f91109fe4891f93f5dd72",
+            "read": "101",
+            "required": 41,
+            "sufficient_retention_ratio": 1.0
+          }
+        },
+        "required": 81,
+        "touched": 67
+      },
+      "groups": 36,
+      "requests": 288,
+      "width": 288
+    },
+    "mheval3": {
+      "exchange": false,
+      "fixed": {
+        "budget": 2176,
+        "gain": 23.80514705882353,
+        "profiles": {
+          "PQ": {
+            "additional_C": 0.45955882352941174,
+            "additional_M": 7.720588235294118,
+            "fixed_input_H": 1.7463235294117647,
+            "for_either_total": 672,
+            "for_gain": 729,
+            "high": 15.165441176470589,
+            "low": -6.158088235294118,
+            "mask": "9a05c3b04661f627d97c366578110abe6c03d1a74f70599ec07a69f92285a9e9",
+            "read": "010",
+            "required": 232,
+            "sufficient_retention_ratio": 1.3976833976833978
+          },
+          "QP": {
+            "additional_C": 0.18382352941176472,
+            "additional_M": 4.136029411764706,
+            "fixed_input_H": 2.6654411764705883,
+            "for_either_total": 291,
+            "for_gain": 566,
+            "high": 10.753676470588236,
+            "low": -4.136029411764706,
+            "mask": "b8e3f8110d3b49be62ef9f8b8b20afc6a9638856e29df054ad77875274d51f30",
+            "read": "101",
+            "required": 162,
+            "sufficient_retention_ratio": 1.2857142857142858
+          }
+        },
+        "required": 394,
+        "touched": 307
+      },
+      "groups": 136,
+      "requests": 1088,
+      "width": 288
+    },
+    "mheval7": {
+      "exchange": false,
+      "fixed": {
+        "budget": 2176,
+        "gain": 12.316176470588236,
+        "profiles": {
+          "PQ": {
+            "additional_C": 1.1029411764705883,
+            "additional_M": 10.294117647058824,
+            "fixed_input_H": -0.9191176470588235,
+            "for_either_total": 708,
+            "for_gain": 757,
+            "high": 13.327205882352942,
+            "low": -5.055147058823529,
+            "mask": "c9341344159d16a7f82880da91c3ed4e49c977b033a0c855f397fbce40e84bba",
+            "read": "010",
+            "required": 200,
+            "sufficient_retention_ratio": 1.7611940298507462
+          },
+          "QP": {
+            "additional_C": 0.36764705882352944,
+            "additional_M": 5.330882352941177,
+            "fixed_input_H": -0.6433823529411765,
+            "for_either_total": 190,
+            "for_gain": 409,
+            "high": 6.985294117647059,
+            "low": -2.6654411764705883,
+            "mask": "886e2627ef41fec3b7b9061615b7c7d0955af47566b0c92f474d16ee2e81d89b",
+            "read": "101",
+            "required": 105,
+            "sufficient_retention_ratio": 1.3805970149253732
+          }
+        },
+        "required": 305,
+        "touched": 278
+      },
+      "groups": 136,
+      "requests": 1088,
+      "width": 288
+    },
+    "poeval7": {
+      "exchange": false,
+      "fixed": {
+        "budget": 1668,
+        "gain": 18.221825302396827,
+        "profiles": {
+          "PQ": {
+            "additional_C": 1.722326323388251,
+            "additional_M": 2.5171324491880216,
+            "fixed_input_H": -12.315544311932658,
+            "for_either_total": 637,
+            "for_gain": 656,
+            "high": 3.200785305287891,
+            "low": -14.721523491420779,
+            "mask": "52a77d448a0f85b46618a30616a03e46159c0574ba1a13688b0dfeb764c8b8f2",
+            "read": "010",
+            "required": 252,
+            "sufficient_retention_ratio": 0.4622705629026203
+          },
+          "QP": {
+            "additional_C": 0.3597247574355461,
+            "additional_M": 0.5314290718914997,
+            "fixed_input_H": -13.450007088893228,
+            "for_either_total": 253,
+            "for_gain": 479,
+            "high": 0.9595932861828815,
+            "low": -14.237896060620157,
+            "mask": "be7652beb564b6db86be2473d0d1edc8577a85094c6f7822d147f5f6907cef57",
+            "read": "101",
+            "required": 233,
+            "sufficient_retention_ratio": 0.29103820267103153
+          }
+        },
+        "required": 485,
+        "touched": 288
+      },
+      "groups": 173,
+      "one_way": {
+        "crossed_only": 2,
+        "gain": 15.52526040090487,
+        "inputs": 831,
+        "overlap": 236,
+        "plans": {
+          "reverse": {
+            "H": {
+              "PP": -11.113309630142911,
+              "PQ": -10.565821509223342,
+              "QP": -11.512928977028439,
+              "QQ": -10.96544085610887
+            },
+            "inputs": 238,
+            "mask": "d6f60d03323434a80fdeb09e1a1f750ac652f95b9f892752a5f22ea6fc21878f",
+            "records": 239
+          },
+          "reverse-crossed": {
+            "H": {
+              "PQ": -10.565821509223342,
+              "QP": -11.512928977028439
+            },
+            "inputs": 237,
+            "mask": "13a09459e865f3c8c36fb38d26f11f1c6d6f09844468a9d816667722ac37e552",
+            "records": 238
+          },
+          "reverse-same": {
+            "H": {
+              "PP": -11.113309630142911,
+              "QQ": -10.96544085610887
+            },
+            "inputs": 236,
+            "mask": "ca44c1efa3b5b5904d52431d84f0912ea69a4231548abc4370e3de6188325c94",
+            "records": 237
+          }
+        },
+        "records": 834,
+        "same_only": 1
+      },
+      "requests": 834,
+      "width": 384
+    },
+    "poeval7-exact": {
+      "exchange": false,
+      "fixed": {
+        "budget": 1668,
+        "gain": 21.015388895361692,
+        "profiles": {
+          "PQ": {
+            "additional_C": 0.8204881181759794,
+            "additional_M": 2.238528972633019,
+            "fixed_input_H": -16.017599273294614,
+            "for_either_total": 501,
+            "for_gain": 523,
+            "high": 3.011535670495208,
+            "low": -17.611094089332784,
+            "mask": "17afb440dfc26eb3c305ca0753ccc1b7fb8ff705b86d36f5eea31461e4b561e0",
+            "read": "010",
+            "required": 183,
+            "sufficient_retention_ratio": 0.34433427003091177
+          },
+          "QP": {
+            "additional_C": 0.3555372052481879,
+            "additional_M": 0.25690430314707774,
+            "fixed_input_H": -16.765013387760753,
+            "for_either_total": 188,
+            "for_gain": 479,
+            "high": 0.5555555555555556,
+            "low": -17.41920184541742,
+            "mask": "8567b3365ca99ff8cea162ed795b05bc0bf2003447e353ed8fbddb58a19f4eae",
+            "read": "101",
+            "required": 170,
+            "sufficient_retention_ratio": 0.21447520353729074
+          }
+        },
+        "required": 353,
+        "touched": 209
+      },
+      "groups": 173,
+      "one_way": {
+        "crossed_only": 0,
+        "gain": 19.323928461126695,
+        "inputs": 831,
+        "overlap": 182,
+        "plans": {
+          "reverse": {
+            "H": {
+              "PP": -15.24535770625536,
+              "PQ": -14.85556605923828,
+              "QP": -15.338485516146175,
+              "QQ": -14.948693869129094
+            },
+            "inputs": 183,
+            "mask": "85a474380dd57e8d6a5bc19cdbfdc6b73b30ba5da50db07962c7925e8b54daa3",
+            "records": 184
+          },
+          "reverse-crossed": {
+            "H": {
+              "PQ": -14.85556605923828,
+              "QP": -15.338485516146175
+            },
+            "inputs": 181,
+            "mask": "3bfdeafb107b41dfdf214f1b6a8f127cf7025b5ee82a824e492098a9b3522013",
+            "records": 182
+          },
+          "reverse-same": {
+            "H": {
+              "PP": -15.24535770625536,
+              "QQ": -14.948693869129094
+            },
+            "inputs": 183,
+            "mask": "85a474380dd57e8d6a5bc19cdbfdc6b73b30ba5da50db07962c7925e8b54daa3",
+            "records": 184
+          }
+        },
+        "records": 834,
+        "same_only": 2
+      },
+      "requests": 834,
+      "width": 384
+    },
+    "poevals": {
+      "exchange": false,
+      "fixed": {
+        "budget": 1668,
+        "gain": 19.3272771447496,
+        "profiles": {
+          "PQ": {
+            "additional_C": 2.138150131233564,
+            "additional_M": 1.2347579127585928,
+            "fixed_input_H": -10.650686720632265,
+            "for_either_total": 427,
+            "for_gain": 461,
+            "high": 2.834563308991243,
+            "low": -14.38864224809848,
+            "mask": "c61c4cebfc3241fd81165417c48cfa6090961e251a9ce0796676fbb9c7c8992d",
+            "read": "010",
+            "required": 243,
+            "sufficient_retention_ratio": 0.512816588836903
+          },
+          "QP": {
+            "additional_C": 1.5366460824627162,
+            "additional_M": 0.5560172712926879,
+            "fixed_input_H": -13.267669076976636,
+            "for_either_total": 277,
+            "for_gain": 827,
+            "high": 0.9950684410196662,
+            "low": -15.243366329166331,
+            "mask": "9f1494d79184b62c1848de45f003ae9bf3d9f29ce78472f621d29c758788dc2e",
+            "read": "101",
+            "required": 258,
+            "sufficient_retention_ratio": 0.34229474175377234
+          }
+        },
+        "required": 501,
+        "touched": 313
+      },
+      "groups": 173,
+      "one_way": {
+        "crossed_only": 3,
+        "gain": 16.62703824257592,
+        "inputs": 831,
+        "overlap": 219,
+        "plans": {
+          "reverse": {
+            "H": {
+              "PP": -10.303136725868525,
+              "PQ": -8.77240579137211,
+              "QP": -11.189743646896604,
+              "QQ": -9.659012712400187
+            },
+            "inputs": 223,
+            "mask": "55b755dd52c697a1bb9820d0a8e4158be555fe74a5b50e07586e4e2d59924d3b",
+            "records": 223
+          },
+          "reverse-crossed": {
+            "H": {
+              "PQ": -8.77240579137211,
+              "QP": -11.189743646896604
+            },
+            "inputs": 222,
+            "mask": "70e80755cdf531a5141cee9747a5fc1d832a7912bcd78af3f4c840c665b66558",
+            "records": 222
+          },
+          "reverse-same": {
+            "H": {
+              "PP": -10.303136725868525,
+              "QQ": -9.659012712400187
+            },
+            "inputs": 220,
+            "mask": "4c22e6031df231e22659377a64d7dc5b11bb159037da077adc76228bdd7888e3",
+            "records": 220
+          }
+        },
+        "records": 834,
+        "same_only": 1
+      },
+      "requests": 834,
+      "width": 384
+    },
+    "poevals-exact": {
+      "exchange": false,
+      "fixed": {
+        "budget": 1668,
+        "gain": 0.7429789221696737,
+        "profiles": {
+          "PQ": {
+            "additional_C": 0.09633911368015415,
+            "additional_M": 0.0,
+            "fixed_input_H": -0.6904303147077714,
+            "for_either_total": 10,
+            "for_gain": 11,
+            "high": 0.0,
+            "low": -0.7867694283879255,
+            "mask": "7695c9b2e9ea030b0181353ddda6737e4f1f1f3c2f46b8ff246bd43c4a2750e0",
+            "read": "010",
+            "required": 5,
+            "sufficient_retention_ratio": 0.07072691552062868
+          },
+          "QP": {
+            "additional_C": 4.68565040309345,
+            "additional_M": 0.5250481695568401,
+            "fixed_input_H": -0.6904303147077714,
+            "for_either_total": 42,
+            "for_gain": 827,
+            "high": 0.5250481695568401,
+            "low": -5.376080717801221,
+            "mask": "6f085f5a50dbdfd9b3f7f61448d04304b6ae32ec5c61561846d1a1cc06fae8de",
+            "read": "101",
+            "required": 41,
+            "sufficient_retention_ratio": 0.7774066797642436
+          }
+        },
+        "required": 46,
+        "touched": 42
+      },
+      "groups": 173,
+      "one_way": {
+        "crossed_only": 0,
+        "gain": 0.7429789221696737,
+        "inputs": 831,
+        "overlap": 4,
+        "plans": {
+          "reverse": {
+            "H": {
+              "PP": -0.6904303147077714,
+              "PQ": -0.6904303147077714,
+              "QP": -0.6904303147077714,
+              "QQ": -0.6904303147077714
+            },
+            "inputs": 4,
+            "mask": "2ec95eacd6d123a7c0234d826b65d2190834a2c713c4a0cb6c5df086b8b019a7",
+            "records": 4
+          },
+          "reverse-crossed": {
+            "H": {
+              "PQ": -0.6904303147077714,
+              "QP": -0.6904303147077714
+            },
+            "inputs": 4,
+            "mask": "2ec95eacd6d123a7c0234d826b65d2190834a2c713c4a0cb6c5df086b8b019a7",
+            "records": 4
+          },
+          "reverse-same": {
+            "H": {
+              "PP": -0.6904303147077714,
+              "QQ": -0.6904303147077714
+            },
+            "inputs": 4,
+            "mask": "2ec95eacd6d123a7c0234d826b65d2190834a2c713c4a0cb6c5df086b8b019a7",
+            "records": 4
+          }
+        },
+        "records": 834,
+        "same_only": 0
+      },
+      "requests": 834,
+      "width": 384
+    },
+    "single-PQ": {
+      "exchange": true,
+      "fixed": {
+        "budget": 1256,
+        "gain": 14.012738853503185,
+        "profiles": {
+          "PQ": {
+            "additional_C": 0.6369426751592356,
+            "additional_M": 10.35031847133758,
+            "fixed_input_H": -1.1146496815286624,
+            "for_either_total": 384,
+            "for_gain": 426,
+            "high": 12.738853503184714,
+            "low": -4.140127388535032,
+            "mask": "9e6183e40367040fbaccd4834bd5e58d12a9d64c101ef3c501ed2ea041d41ada",
+            "read": "010",
+            "required": 106,
+            "sufficient_retention_ratio": 1.6590909090909092
+          },
+          "QP": {
+            "additional_C": 0.1592356687898089,
+            "additional_M": 4.140127388535032,
+            "fixed_input_H": -2.070063694267516,
+            "for_either_total": 115,
+            "for_gain": 254,
+            "high": 5.732484076433121,
+            "low": -3.821656050955414,
+            "mask": "194b90b3fb516c8cc115ebd75ebc7a267752653b660544bbd28d5a1816426830",
+            "read": "101",
+            "required": 60,
+            "sufficient_retention_ratio": 1.1477272727272727
+          }
+        },
+        "required": 166,
+        "touched": 153
+      },
+      "groups": 157,
+      "requests": 628,
+      "width": 288
+    }
+  }
+}

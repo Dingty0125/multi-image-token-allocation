@@ -1,0 +1,22 @@
+\begingroup
+\small
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.02}
+\begin{tabular}{@{}llrrrrrrrrrrr@{}}
+\toprule
+&&\multicolumn{3}{c}{Changed}&\multicolumn{4}{c}{Parsed amount}&\multicolumn{4}{c}{Literal match}\\
+\cmidrule(lr){3-5}\cmidrule(lr){6-9}\cmidrule(lr){10-13}
+Size & Comparison & IDs & Text & Value & Left & Right & Both & Neither & Left & Right & Both & Neither \\
+\midrule
+3B & Mask $U$ vs.\ $UU$ & 158 & 158 & 130 & 11 & 22 & 13 & 112 & 14 & 25 & 0 & 119 \\
+ & Mask $V$ vs.\ $VV$ & 208 & 208 & 172 & 20 & 16 & 15 & 157 & 25 & 16 & 0 & 167 \\
+ & Mask $U$ vs.\ mask $V$ & 1966 & 1966 & 1719 & 245 & 287 & 118 & 1316 & 257 & 299 & 0 & 1410 \\
+ & $UU$ vs.\ $VV$ & 1959 & 1959 & 1710 & 251 & 278 & 118 & 1312 & 266 & 288 & 0 & 1405 \\
+\midrule
+7B & Mask $U$ vs.\ $UU$ & 270 & 270 & 178 & 18 & 19 & 56 & 177 & 33 & 31 & 0 & 206 \\
+ & Mask $V$ vs.\ $VV$ & 268 & 268 & 173 & 17 & 12 & 57 & 182 & 29 & 33 & 0 & 206 \\
+ & Mask $U$ vs.\ mask $V$ & 2883 & 2883 & 2184 & 358 & 321 & 498 & 1706 & 285 & 452 & 0 & 2146 \\
+ & $UU$ vs.\ $VV$ & 2890 & 2890 & 2179 & 358 & 315 & 498 & 1719 & 275 & 448 & 0 & 2167 \\
+\bottomrule
+\end{tabular}
+\endgroup

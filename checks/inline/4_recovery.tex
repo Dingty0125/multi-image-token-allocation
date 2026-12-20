@@ -1,0 +1,13 @@
+\label{tab:cache-actions}
+\begin{tabular}{@{}lcrrrrrr@{}}
+\toprule
+& & \multicolumn{3}{c}{Photos} & \multicolumn{3}{c}{Pages} \\
+Rule & Suffix & Gain & Loss & $J$ & Gain & Loss & $J$ \\
+\midrule
+O & $(1,1)$ & $0$ & $0$ & $0$ & $0.000$ & $0.000$ & $0.000$ \\
+Mask & $(1,0)$ & $351$ & $74$ & $322$ & $0.444$ & $2.021$ & $0.340$ \\
+Boost & $(8/7,1)$ & $27$ & $5$ & $26$ & $0.157$ & $0.195$ & $0.000$ \\
+Both (Z) & $(8/7,0)$ & $356$ & $76$ & $328$ & $0.489$ & $1.866$ & $0.425$ \\
+Hard & $(1,\text{--})$ & $389$ & $79$ & $389$ & $4.916$ & $2.461$ & $4.916$ \\
+\bottomrule
+\end{tabular}

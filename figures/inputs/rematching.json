@@ -1,0 +1,4518 @@
+{
+  "score": {
+    "kheval3.fixed": {
+      "pairs": 136,
+      "common": 96,
+      "matrix": [
+        [
+          0,
+          0,
+          4,
+          3
+        ],
+        [
+          6,
+          2,
+          16,
+          1
+        ],
+        [
+          4,
+          0,
+          20,
+          0
+        ],
+        [
+          6,
+          0,
+          31,
+          3
+        ]
+      ],
+      "signed_change": 70,
+      "forward": {
+        "low": 25,
+        "high": 71,
+        "matched": 16,
+        "other": 55,
+        "pooled": "1775/96",
+        "within": "65/4",
+        "rate_gap": "-239/1775",
+        "between": "-215/96",
+        "pooled_residual": "-239/96",
+        "within_residual": "-1/4",
+        "fixed_matches": 14,
+        "variable_matches": 2,
+        "cases_in_variable_groups": 4,
+        "limits": [
+          16,
+          17
+        ]
+      },
+      "reverse": {
+        "low": 24,
+        "high": 2,
+        "matched": 0,
+        "other": 2,
+        "pooled": "1/2",
+        "within": "0",
+        "rate_gap": "-1/36",
+        "between": "-1/2",
+        "pooled_residual": "-1/2",
+        "within_residual": "0",
+        "fixed_matches": 0,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          0,
+          0
+        ]
+      },
+      "also_C": {
+        "low": 25,
+        "high": 7,
+        "matched": 1,
+        "other": 6,
+        "pooled": "175/96",
+        "within": "1",
+        "rate_gap": "-79/1775",
+        "between": "-79/96",
+        "pooled_residual": "-79/96",
+        "within_residual": "0",
+        "fixed_matches": 1,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          1,
+          1
+        ]
+      },
+      "any_M": {
+        "low": 25,
+        "high": 78,
+        "matched": 17,
+        "other": 61,
+        "pooled": "325/16",
+        "within": "69/4",
+        "rate_gap": "-318/1775",
+        "between": "-49/16",
+        "pooled_residual": "-53/16",
+        "within_residual": "-1/4",
+        "fixed_matches": 15,
+        "variable_matches": 2,
+        "cases_in_variable_groups": 4,
+        "limits": [
+          17,
+          18
+        ]
+      },
+      "net": 16,
+      "net_limits": {
+        "pooled": [
+          -28,
+          88
+        ],
+        "group": [
+          -1,
+          26
+        ],
+        "endpoints": [
+          11,
+          23
+        ],
+        "common": [
+          16,
+          17
+        ]
+      },
+      "direct_share": "16/35",
+      "direct_share_range": [
+        "16/35",
+        "17/35"
+      ],
+      "full_rematching": {
+        "forward": {
+          "pooled": "165/17",
+          "within": "85/8"
+        },
+        "reverse": {
+          "pooled": "49/34",
+          "within": "1/8"
+        }
+      }
+    },
+    "kheval3.native": {
+      "pairs": 136,
+      "common": 102,
+      "matrix": [
+        [
+          0,
+          0,
+          6,
+          2
+        ],
+        [
+          5,
+          1,
+          15,
+          2
+        ],
+        [
+          4,
+          1,
+          24,
+          0
+        ],
+        [
+          6,
+          1,
+          32,
+          3
+        ]
+      ],
+      "signed_change": 68,
+      "forward": {
+        "low": 23,
+        "high": 77,
+        "matched": 15,
+        "other": 62,
+        "pooled": "1771/102",
+        "within": "31/2",
+        "rate_gap": "-241/1817",
+        "between": "-95/51",
+        "pooled_residual": "-241/102",
+        "within_residual": "-1/2",
+        "fixed_matches": 14,
+        "variable_matches": 1,
+        "cases_in_variable_groups": 4,
+        "limits": [
+          15,
+          16
+        ]
+      },
+      "reverse": {
+        "low": 29,
+        "high": 3,
+        "matched": 1,
+        "other": 2,
+        "pooled": "29/34",
+        "within": "1",
+        "rate_gap": "15/2117",
+        "between": "5/34",
+        "pooled_residual": "5/34",
+        "within_residual": "0",
+        "fixed_matches": 1,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          1,
+          1
+        ]
+      },
+      "also_C": {
+        "low": 23,
+        "high": 7,
+        "matched": 2,
+        "other": 5,
+        "pooled": "161/102",
+        "within": "2",
+        "rate_gap": "43/1817",
+        "between": "43/102",
+        "pooled_residual": "43/102",
+        "within_residual": "0",
+        "fixed_matches": 2,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          2,
+          2
+        ]
+      },
+      "any_M": {
+        "low": 23,
+        "high": 84,
+        "matched": 17,
+        "other": 67,
+        "pooled": "322/17",
+        "within": "35/2",
+        "rate_gap": "-198/1817",
+        "between": "-49/34",
+        "pooled_residual": "-33/17",
+        "within_residual": "-1/2",
+        "fixed_matches": 16,
+        "variable_matches": 1,
+        "cases_in_variable_groups": 4,
+        "limits": [
+          17,
+          18
+        ]
+      },
+      "net": 14,
+      "net_limits": {
+        "pooled": [
+          -28,
+          80
+        ],
+        "group": [
+          -2,
+          19
+        ],
+        "endpoints": [
+          8,
+          18
+        ],
+        "common": [
+          14,
+          15
+        ]
+      },
+      "direct_share": "7/17",
+      "direct_share_range": [
+        "7/17",
+        "15/34"
+      ],
+      "full_rematching": {
+        "forward": {
+          "pooled": "150/17",
+          "within": "15/2"
+        },
+        "reverse": {
+          "pooled": "231/136",
+          "within": "1/2"
+        }
+      }
+    },
+    "kheval7.fixed": {
+      "pairs": 136,
+      "common": 43,
+      "matrix": [
+        [
+          1,
+          0,
+          5,
+          1
+        ],
+        [
+          1,
+          0,
+          5,
+          3
+        ],
+        [
+          2,
+          1,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          17,
+          2
+        ]
+      ],
+      "signed_change": 32,
+      "forward": {
+        "low": 9,
+        "high": 32,
+        "matched": 5,
+        "other": 27,
+        "pooled": "288/43",
+        "within": "5",
+        "rate_gap": "-73/306",
+        "between": "-73/43",
+        "pooled_residual": "-73/43",
+        "within_residual": "0",
+        "fixed_matches": 5,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          5,
+          5
+        ]
+      },
+      "reverse": {
+        "low": 8,
+        "high": 1,
+        "matched": 1,
+        "other": 0,
+        "pooled": "8/43",
+        "within": "1",
+        "rate_gap": "1/8",
+        "between": "35/43",
+        "pooled_residual": "35/43",
+        "within_residual": "0",
+        "fixed_matches": 1,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          1,
+          1
+        ]
+      },
+      "also_C": {
+        "low": 9,
+        "high": 6,
+        "matched": 3,
+        "other": 3,
+        "pooled": "54/43",
+        "within": "3",
+        "rate_gap": "25/102",
+        "between": "75/43",
+        "pooled_residual": "75/43",
+        "within_residual": "0",
+        "fixed_matches": 3,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          3,
+          3
+        ]
+      },
+      "any_M": {
+        "low": 9,
+        "high": 38,
+        "matched": 8,
+        "other": 30,
+        "pooled": "342/43",
+        "within": "8",
+        "rate_gap": "1/153",
+        "between": "2/43",
+        "pooled_residual": "2/43",
+        "within_residual": "0",
+        "fixed_matches": 8,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          8,
+          8
+        ]
+      },
+      "net": 4,
+      "net_limits": {
+        "pooled": [
+          -12,
+          58
+        ],
+        "group": [
+          -2,
+          14
+        ],
+        "endpoints": [
+          -2,
+          11
+        ],
+        "common": [
+          4,
+          4
+        ]
+      },
+      "direct_share": "1/4",
+      "direct_share_range": [
+        "1/4",
+        "1/4"
+      ],
+      "full_rematching": {
+        "forward": {
+          "pooled": "2233/544",
+          "within": "17/4"
+        },
+        "reverse": {
+          "pooled": "159/272",
+          "within": "1/2"
+        }
+      }
+    },
+    "kheval7.native": {
+      "pairs": 136,
+      "common": 36,
+      "matrix": [
+        [
+          1,
+          0,
+          6,
+          0
+        ],
+        [
+          1,
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          0,
+          10,
+          0
+        ],
+        [
+          2,
+          0,
+          9,
+          2
+        ]
+      ],
+      "signed_change": 23,
+      "forward": {
+        "low": 6,
+        "high": 27,
+        "matched": 2,
+        "other": 25,
+        "pooled": "9/2",
+        "within": "2",
+        "rate_gap": "-1/2",
+        "between": "-5/2",
+        "pooled_residual": "-5/2",
+        "within_residual": "0",
+        "fixed_matches": 2,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          2,
+          2
+        ]
+      },
+      "reverse": {
+        "low": 10,
+        "high": 0,
+        "matched": 0,
+        "other": 0,
+        "pooled": "0",
+        "within": "0",
+        "rate_gap": "0",
+        "between": "0",
+        "pooled_residual": "0",
+        "within_residual": "0",
+        "fixed_matches": 0,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          0,
+          0
+        ]
+      },
+      "also_C": {
+        "low": 6,
+        "high": 5,
+        "matched": 3,
+        "other": 2,
+        "pooled": "5/6",
+        "within": "3",
+        "rate_gap": "13/30",
+        "between": "13/6",
+        "pooled_residual": "13/6",
+        "within_residual": "0",
+        "fixed_matches": 3,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          3,
+          3
+        ]
+      },
+      "any_M": {
+        "low": 6,
+        "high": 32,
+        "matched": 5,
+        "other": 27,
+        "pooled": "16/3",
+        "within": "5",
+        "rate_gap": "-1/15",
+        "between": "-1/3",
+        "pooled_residual": "-1/3",
+        "within_residual": "0",
+        "fixed_matches": 5,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          5,
+          5
+        ]
+      },
+      "net": 2,
+      "net_limits": {
+        "pooled": [
+          -12,
+          58
+        ],
+        "group": [
+          0,
+          12
+        ],
+        "endpoints": [
+          1,
+          10
+        ],
+        "common": [
+          2,
+          2
+        ]
+      },
+      "direct_share": "4/23",
+      "direct_share_range": [
+        "4/23",
+        "4/23"
+      ],
+      "full_rematching": {
+        "forward": {
+          "pooled": "2175/544",
+          "within": "15/4"
+        },
+        "reverse": {
+          "pooled": "69/136",
+          "within": "0"
+        }
+      }
+    },
+    "kceval3.fixed": {
+      "pairs": 36,
+      "common": 31,
+      "matrix": [
+        [
+          0,
+          0,
+          4,
+          2
+        ],
+        [
+          0,
+          1,
+          8,
+          8
+        ],
+        [
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          4,
+          0
+        ]
+      ],
+      "signed_change": 32,
+      "forward": {
+        "low": 17,
+        "high": 18,
+        "matched": 8,
+        "other": 10,
+        "pooled": "306/31",
+        "within": "8",
+        "rate_gap": "-29/119",
+        "between": "-58/31",
+        "pooled_residual": "-58/31",
+        "within_residual": "0",
+        "fixed_matches": 8,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          8,
+          8
+        ]
+      },
+      "reverse": {
+        "low": 2,
+        "high": 1,
+        "matched": 0,
+        "other": 1,
+        "pooled": "2/31",
+        "within": "0",
+        "rate_gap": "-1/29",
+        "between": "-2/31",
+        "pooled_residual": "-2/31",
+        "within_residual": "0",
+        "fixed_matches": 0,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          0,
+          0
+        ]
+      },
+      "also_C": {
+        "low": 17,
+        "high": 10,
+        "matched": 8,
+        "other": 2,
+        "pooled": "170/31",
+        "within": "8",
+        "rate_gap": "39/119",
+        "between": "78/31",
+        "pooled_residual": "78/31",
+        "within_residual": "0",
+        "fixed_matches": 8,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          8,
+          8
+        ]
+      },
+      "any_M": {
+        "low": 17,
+        "high": 28,
+        "matched": 16,
+        "other": 12,
+        "pooled": "476/31",
+        "within": "16",
+        "rate_gap": "10/119",
+        "between": "20/31",
+        "pooled_residual": "20/31",
+        "within_residual": "0",
+        "fixed_matches": 16,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          16,
+          16
+        ]
+      },
+      "net": 8,
+      "net_limits": {
+        "pooled": [
+          -7,
+          36
+        ],
+        "group": [
+          0,
+          21
+        ],
+        "endpoints": [
+          5,
+          16
+        ],
+        "common": [
+          8,
+          8
+        ]
+      },
+      "direct_share": "1/2",
+      "direct_share_range": [
+        "1/2",
+        "1/2"
+      ],
+      "full_rematching": {
+        "forward": {
+          "pooled": "45/8",
+          "within": "61/8"
+        },
+        "reverse": {
+          "pooled": "91/288",
+          "within": "0"
+        }
+      }
+    },
+    "kceval3.native": {
+      "pairs": 36,
+      "common": 27,
+      "matrix": [
+        [
+          0,
+          1,
+          2,
+          1
+        ],
+        [
+          0,
+          0,
+          9,
+          6
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          5,
+          1
+        ]
+      ],
+      "signed_change": 30,
+      "forward": {
+        "low": 15,
+        "high": 17,
+        "matched": 9,
+        "other": 8,
+        "pooled": "85/9",
+        "within": "9",
+        "rate_gap": "-1/15",
+        "between": "-4/9",
+        "pooled_residual": "-4/9",
+        "within_residual": "0",
+        "fixed_matches": 9,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          9,
+          9
+        ]
+      },
+      "reverse": {
+        "low": 1,
+        "high": 1,
+        "matched": 0,
+        "other": 1,
+        "pooled": "1/27",
+        "within": "0",
+        "rate_gap": "-1/26",
+        "between": "-1/27",
+        "pooled_residual": "-1/27",
+        "within_residual": "0",
+        "fixed_matches": 0,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          0,
+          0
+        ]
+      },
+      "also_C": {
+        "low": 15,
+        "high": 8,
+        "matched": 6,
+        "other": 2,
+        "pooled": "40/9",
+        "within": "6",
+        "rate_gap": "7/30",
+        "between": "14/9",
+        "pooled_residual": "14/9",
+        "within_residual": "0",
+        "fixed_matches": 6,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          6,
+          6
+        ]
+      },
+      "any_M": {
+        "low": 15,
+        "high": 25,
+        "matched": 15,
+        "other": 10,
+        "pooled": "125/9",
+        "within": "15",
+        "rate_gap": "1/6",
+        "between": "10/9",
+        "pooled_residual": "10/9",
+        "within_residual": "0",
+        "fixed_matches": 15,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          15,
+          15
+        ]
+      },
+      "net": 9,
+      "net_limits": {
+        "pooled": [
+          -7,
+          36
+        ],
+        "group": [
+          0,
+          18
+        ],
+        "endpoints": [
+          5,
+          16
+        ],
+        "common": [
+          9,
+          9
+        ]
+      },
+      "direct_share": "3/5",
+      "direct_share_range": [
+        "3/5",
+        "3/5"
+      ],
+      "full_rematching": {
+        "forward": {
+          "pooled": "41/8",
+          "within": "53/8"
+        },
+        "reverse": {
+          "pooled": "91/288",
+          "within": "0"
+        }
+      }
+    },
+    "kceval7.fixed": {
+      "pairs": 36,
+      "common": 8,
+      "matrix": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "signed_change": 10,
+      "forward": {
+        "low": 6,
+        "high": 4,
+        "matched": 3,
+        "other": 1,
+        "pooled": "3",
+        "within": "3",
+        "rate_gap": "0",
+        "between": "0",
+        "pooled_residual": "0",
+        "within_residual": "0",
+        "fixed_matches": 3,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          3,
+          3
+        ]
+      },
+      "reverse": {
+        "low": 0,
+        "high": 0,
+        "matched": 0,
+        "other": 0,
+        "pooled": "0",
+        "within": "0",
+        "rate_gap": null,
+        "between": "0",
+        "pooled_residual": "0",
+        "within_residual": "0",
+        "fixed_matches": 0,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          0,
+          0
+        ]
+      },
+      "also_C": {
+        "low": 6,
+        "high": 2,
+        "matched": 1,
+        "other": 1,
+        "pooled": "3/2",
+        "within": "1",
+        "rate_gap": "-1/3",
+        "between": "-1/2",
+        "pooled_residual": "-1/2",
+        "within_residual": "0",
+        "fixed_matches": 1,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          1,
+          1
+        ]
+      },
+      "any_M": {
+        "low": 6,
+        "high": 6,
+        "matched": 4,
+        "other": 2,
+        "pooled": "9/2",
+        "within": "4",
+        "rate_gap": "-1/3",
+        "between": "-1/2",
+        "pooled_residual": "-1/2",
+        "within_residual": "0",
+        "fixed_matches": 4,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          4,
+          4
+        ]
+      },
+      "net": 3,
+      "net_limits": {
+        "pooled": [
+          -1,
+          8
+        ],
+        "group": [
+          0,
+          6
+        ],
+        "endpoints": [
+          1,
+          3
+        ],
+        "common": [
+          3,
+          3
+        ]
+      },
+      "direct_share": "3/5",
+      "direct_share_range": [
+        "3/5",
+        "3/5"
+      ],
+      "full_rematching": {
+        "forward": {
+          "pooled": "17/12",
+          "within": "19/8"
+        },
+        "reverse": {
+          "pooled": "1/96",
+          "within": "0"
+        }
+      }
+    },
+    "kceval7.native": {
+      "pairs": 36,
+      "common": 8,
+      "matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          3,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "signed_change": 11,
+      "forward": {
+        "low": 8,
+        "high": 3,
+        "matched": 3,
+        "other": 0,
+        "pooled": "3",
+        "within": "3",
+        "rate_gap": null,
+        "between": "0",
+        "pooled_residual": "0",
+        "within_residual": "0",
+        "fixed_matches": 3,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          3,
+          3
+        ]
+      },
+      "reverse": {
+        "low": 0,
+        "high": 0,
+        "matched": 0,
+        "other": 0,
+        "pooled": "0",
+        "within": "0",
+        "rate_gap": null,
+        "between": "0",
+        "pooled_residual": "0",
+        "within_residual": "0",
+        "fixed_matches": 0,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          0,
+          0
+        ]
+      },
+      "also_C": {
+        "low": 8,
+        "high": 2,
+        "matched": 2,
+        "other": 0,
+        "pooled": "2",
+        "within": "2",
+        "rate_gap": null,
+        "between": "0",
+        "pooled_residual": "0",
+        "within_residual": "0",
+        "fixed_matches": 2,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          2,
+          2
+        ]
+      },
+      "any_M": {
+        "low": 8,
+        "high": 5,
+        "matched": 5,
+        "other": 0,
+        "pooled": "5",
+        "within": "5",
+        "rate_gap": null,
+        "between": "0",
+        "pooled_residual": "0",
+        "within_residual": "0",
+        "fixed_matches": 5,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          5,
+          5
+        ]
+      },
+      "net": 3,
+      "net_limits": {
+        "pooled": [
+          -1,
+          8
+        ],
+        "group": [
+          1,
+          6
+        ],
+        "endpoints": [
+          1,
+          3
+        ],
+        "common": [
+          3,
+          3
+        ]
+      },
+      "direct_share": "6/11",
+      "direct_share_range": [
+        "6/11",
+        "6/11"
+      ],
+      "full_rematching": {
+        "forward": {
+          "pooled": "59/36",
+          "within": "5/2"
+        },
+        "reverse": {
+          "pooled": "1/72",
+          "within": "0"
+        }
+      }
+    },
+    "rktrain3.fixed": {
+      "pairs": 186,
+      "common": 149,
+      "matrix": [
+        [
+          1,
+          0,
+          9,
+          1
+        ],
+        [
+          8,
+          5,
+          55,
+          34
+        ],
+        [
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          6,
+          0,
+          23,
+          4
+        ]
+      ],
+      "signed_change": 183,
+      "forward": {
+        "low": 102,
+        "high": 89,
+        "matched": 55,
+        "other": 34,
+        "pooled": "9078/149",
+        "within": "859/15",
+        "rate_gap": "-883/4794",
+        "between": "-8179/2235",
+        "pooled_residual": "-883/149",
+        "within_residual": "-34/15",
+        "fixed_matches": 50,
+        "variable_matches": 5,
+        "cases_in_variable_groups": 24,
+        "limits": [
+          53,
+          61
+        ]
+      },
+      "reverse": {
+        "low": 3,
+        "high": 5,
+        "matched": 0,
+        "other": 5,
+        "pooled": "15/149",
+        "within": "0",
+        "rate_gap": "-5/146",
+        "between": "-15/149",
+        "pooled_residual": "-15/149",
+        "within_residual": "0",
+        "fixed_matches": 0,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          0,
+          0
+        ]
+      },
+      "also_C": {
+        "low": 102,
+        "high": 39,
+        "matched": 34,
+        "other": 5,
+        "pooled": "3978/149",
+        "within": "967/30",
+        "rate_gap": "32/141",
+        "between": "24743/4470",
+        "pooled_residual": "1088/149",
+        "within_residual": "53/30",
+        "fixed_matches": 27,
+        "variable_matches": 7,
+        "cases_in_variable_groups": 16,
+        "limits": [
+          30,
+          35
+        ]
+      },
+      "any_M": {
+        "low": 102,
+        "high": 128,
+        "matched": 89,
+        "other": 39,
+        "pooled": "13056/149",
+        "within": "179/2",
+        "rate_gap": "205/4794",
+        "between": "559/298",
+        "pooled_residual": "205/149",
+        "within_residual": "-1/2",
+        "fixed_matches": 87,
+        "variable_matches": 2,
+        "cases_in_variable_groups": 8,
+        "limits": [
+          88,
+          91
+        ]
+      },
+      "net": 55,
+      "net_limits": {
+        "pooled": [
+          -13,
+          166
+        ],
+        "group": [
+          7,
+          100
+        ],
+        "endpoints": [
+          21,
+          83
+        ],
+        "common": [
+          53,
+          61
+        ]
+      },
+      "direct_share": "110/183",
+      "direct_share_range": [
+        "106/183",
+        "2/3"
+      ],
+      "full_rematching": {
+        "forward": {
+          "pooled": "8881/248",
+          "within": "385/8"
+        },
+        "reverse": {
+          "pooled": "169/744",
+          "within": "1/8"
+        }
+      }
+    },
+    "rktrain3.native": {
+      "pairs": 186,
+      "common": 127,
+      "matrix": [
+        [
+          2,
+          0,
+          12,
+          8
+        ],
+        [
+          7,
+          5,
+          37,
+          23
+        ],
+        [
+          0,
+          0,
+          5,
+          1
+        ],
+        [
+          3,
+          0,
+          20,
+          4
+        ]
+      ],
+      "signed_change": 135,
+      "forward": {
+        "low": 72,
+        "high": 74,
+        "matched": 37,
+        "other": 37,
+        "pooled": "5328/127",
+        "within": "38",
+        "rate_gap": "-629/3960",
+        "between": "-502/127",
+        "pooled_residual": "-629/127",
+        "within_residual": "-1",
+        "fixed_matches": 35,
+        "variable_matches": 2,
+        "cases_in_variable_groups": 16,
+        "limits": [
+          35,
+          41
+        ]
+      },
+      "reverse": {
+        "low": 6,
+        "high": 5,
+        "matched": 0,
+        "other": 5,
+        "pooled": "30/127",
+        "within": "0",
+        "rate_gap": "-5/121",
+        "between": "-30/127",
+        "pooled_residual": "-30/127",
+        "within_residual": "0",
+        "fixed_matches": 0,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          0,
+          0
+        ]
+      },
+      "also_C": {
+        "low": 72,
+        "high": 36,
+        "matched": 23,
+        "other": 13,
+        "pooled": "2592/127",
+        "within": "45/2",
+        "rate_gap": "329/3960",
+        "between": "531/254",
+        "pooled_residual": "329/127",
+        "within_residual": "1/2",
+        "fixed_matches": 19,
+        "variable_matches": 4,
+        "cases_in_variable_groups": 14,
+        "limits": [
+          20,
+          25
+        ]
+      },
+      "any_M": {
+        "low": 72,
+        "high": 110,
+        "matched": 60,
+        "other": 50,
+        "pooled": "7920/127",
+        "within": "121/2",
+        "rate_gap": "-5/66",
+        "between": "-473/254",
+        "pooled_residual": "-300/127",
+        "within_residual": "-1/2",
+        "fixed_matches": 59,
+        "variable_matches": 1,
+        "cases_in_variable_groups": 6,
+        "limits": [
+          59,
+          62
+        ]
+      },
+      "net": 37,
+      "net_limits": {
+        "pooled": [
+          -22,
+          166
+        ],
+        "group": [
+          2,
+          87
+        ],
+        "endpoints": [
+          14,
+          64
+        ],
+        "common": [
+          35,
+          41
+        ]
+      },
+      "direct_share": "74/135",
+      "direct_share_range": [
+        "14/27",
+        "82/135"
+      ],
+      "full_rematching": {
+        "forward": {
+          "pooled": "2656/93",
+          "within": "303/8"
+        },
+        "reverse": {
+          "pooled": "143/372",
+          "within": "1/8"
+        }
+      }
+    },
+    "rktrain7.fixed": {
+      "pairs": 186,
+      "common": 64,
+      "matrix": [
+        [
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          12,
+          14,
+          10,
+          9
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          6,
+          0,
+          8,
+          0
+        ]
+      ],
+      "signed_change": 49,
+      "forward": {
+        "low": 45,
+        "high": 20,
+        "matched": 10,
+        "other": 10,
+        "pooled": "225/16",
+        "within": "32/3",
+        "rate_gap": "-52/171",
+        "between": "-163/48",
+        "pooled_residual": "-65/16",
+        "within_residual": "-2/3",
+        "fixed_matches": 10,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 3,
+        "limits": [
+          10,
+          11
+        ]
+      },
+      "reverse": {
+        "low": 2,
+        "high": 14,
+        "matched": 0,
+        "other": 14,
+        "pooled": "7/16",
+        "within": "0",
+        "rate_gap": "-7/31",
+        "between": "-7/16",
+        "pooled_residual": "-7/16",
+        "within_residual": "0",
+        "fixed_matches": 0,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          0,
+          0
+        ]
+      },
+      "also_C": {
+        "low": 45,
+        "high": 9,
+        "matched": 9,
+        "other": 0,
+        "pooled": "405/64",
+        "within": "9",
+        "rate_gap": "1/5",
+        "between": "171/64",
+        "pooled_residual": "171/64",
+        "within_residual": "0",
+        "fixed_matches": 9,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          9,
+          9
+        ]
+      },
+      "any_M": {
+        "low": 45,
+        "high": 29,
+        "matched": 19,
+        "other": 10,
+        "pooled": "1305/64",
+        "within": "59/3",
+        "rate_gap": "-89/855",
+        "between": "-139/192",
+        "pooled_residual": "-89/64",
+        "within_residual": "-2/3",
+        "fixed_matches": 19,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 3,
+        "limits": [
+          19,
+          20
+        ]
+      },
+      "net": 10,
+      "net_limits": {
+        "pooled": [
+          -14,
+          47
+        ],
+        "group": [
+          -4,
+          32
+        ],
+        "endpoints": [
+          3,
+          22
+        ],
+        "common": [
+          10,
+          11
+        ]
+      },
+      "direct_share": "20/49",
+      "direct_share_range": [
+        "20/49",
+        "22/49"
+      ],
+      "full_rematching": {
+        "forward": {
+          "pooled": "1927/186",
+          "within": "95/8"
+        },
+        "reverse": {
+          "pooled": "469/744",
+          "within": "1/2"
+        }
+      }
+    },
+    "rktrain7.native": {
+      "pairs": 186,
+      "common": 65,
+      "matrix": [
+        [
+          4,
+          2,
+          0,
+          0
+        ],
+        [
+          13,
+          15,
+          12,
+          8
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          7,
+          1
+        ]
+      ],
+      "signed_change": 50,
+      "forward": {
+        "low": 48,
+        "high": 19,
+        "matched": 12,
+        "other": 7,
+        "pooled": "912/65",
+        "within": "38/3",
+        "rate_gap": "-11/68",
+        "between": "-266/195",
+        "pooled_residual": "-132/65",
+        "within_residual": "-2/3",
+        "fixed_matches": 12,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 3,
+        "limits": [
+          12,
+          13
+        ]
+      },
+      "reverse": {
+        "low": 0,
+        "high": 17,
+        "matched": 0,
+        "other": 17,
+        "pooled": "0",
+        "within": "0",
+        "rate_gap": null,
+        "between": "0",
+        "pooled_residual": "0",
+        "within_residual": "0",
+        "fixed_matches": 0,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          0,
+          0
+        ]
+      },
+      "also_C": {
+        "low": 48,
+        "high": 9,
+        "matched": 8,
+        "other": 1,
+        "pooled": "432/65",
+        "within": "8",
+        "rate_gap": "11/102",
+        "between": "88/65",
+        "pooled_residual": "88/65",
+        "within_residual": "0",
+        "fixed_matches": 8,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          8,
+          8
+        ]
+      },
+      "any_M": {
+        "low": 48,
+        "high": 28,
+        "matched": 20,
+        "other": 8,
+        "pooled": "1344/65",
+        "within": "62/3",
+        "rate_gap": "-11/204",
+        "between": "-2/195",
+        "pooled_residual": "-44/65",
+        "within_residual": "-2/3",
+        "fixed_matches": 20,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 3,
+        "limits": [
+          20,
+          21
+        ]
+      },
+      "net": 12,
+      "net_limits": {
+        "pooled": [
+          -12,
+          47
+        ],
+        "group": [
+          0,
+          29
+        ],
+        "endpoints": [
+          7,
+          21
+        ],
+        "common": [
+          12,
+          13
+        ]
+      },
+      "direct_share": "12/25",
+      "direct_share_range": [
+        "12/25",
+        "13/25"
+      ],
+      "full_rematching": {
+        "forward": {
+          "pooled": "2867/248",
+          "within": "107/8"
+        },
+        "reverse": {
+          "pooled": "67/124",
+          "within": "1/8"
+        }
+      }
+    },
+    "skytrain3.fixed": {
+      "pairs": 186,
+      "common": 147,
+      "matrix": [
+        [
+          1,
+          0,
+          8,
+          2
+        ],
+        [
+          8,
+          5,
+          54,
+          33
+        ],
+        [
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          6,
+          0,
+          24,
+          4
+        ]
+      ],
+      "signed_change": 181,
+      "forward": {
+        "low": 100,
+        "high": 88,
+        "matched": 54,
+        "other": 34,
+        "pooled": "8800/147",
+        "within": "113/2",
+        "rate_gap": "-431/2350",
+        "between": "-989/294",
+        "pooled_residual": "-862/147",
+        "within_residual": "-5/2",
+        "fixed_matches": 50,
+        "variable_matches": 4,
+        "cases_in_variable_groups": 22,
+        "limits": [
+          53,
+          60
+        ]
+      },
+      "reverse": {
+        "low": 2,
+        "high": 5,
+        "matched": 0,
+        "other": 5,
+        "pooled": "10/147",
+        "within": "0",
+        "rate_gap": "-1/29",
+        "between": "-10/147",
+        "pooled_residual": "-10/147",
+        "within_residual": "0",
+        "fixed_matches": 0,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          0,
+          0
+        ]
+      },
+      "also_C": {
+        "low": 100,
+        "high": 39,
+        "matched": 33,
+        "other": 6,
+        "pooled": "1300/49",
+        "within": "373/12",
+        "rate_gap": "951/4700",
+        "between": "2677/588",
+        "pooled_residual": "317/49",
+        "within_residual": "23/12",
+        "fixed_matches": 27,
+        "variable_matches": 6,
+        "cases_in_variable_groups": 17,
+        "limits": [
+          29,
+          34
+        ]
+      },
+      "any_M": {
+        "low": 100,
+        "high": 127,
+        "matched": 87,
+        "other": 40,
+        "pooled": "12700/147",
+        "within": "1051/12",
+        "rate_gap": "89/4700",
+        "between": "233/196",
+        "pooled_residual": "89/147",
+        "within_residual": "-7/12",
+        "fixed_matches": 85,
+        "variable_matches": 2,
+        "cases_in_variable_groups": 9,
+        "limits": [
+          86,
+          89
+        ]
+      },
+      "net": 54,
+      "net_limits": {
+        "pooled": [
+          -12,
+          162
+        ],
+        "group": [
+          6,
+          96
+        ],
+        "endpoints": [
+          19,
+          82
+        ],
+        "common": [
+          53,
+          60
+        ]
+      },
+      "direct_share": "108/181",
+      "direct_share_range": [
+        "106/181",
+        "120/181"
+      ],
+      "full_rematching": {
+        "forward": {
+          "pooled": "2187/62",
+          "within": "185/4"
+        },
+        "reverse": {
+          "pooled": "13/62",
+          "within": "1/8"
+        }
+      }
+    },
+    "skytrain3.native": {
+      "pairs": 186,
+      "common": 124,
+      "matrix": [
+        [
+          3,
+          0,
+          11,
+          6
+        ],
+        [
+          8,
+          5,
+          36,
+          23
+        ],
+        [
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          3,
+          0,
+          21,
+          4
+        ]
+      ],
+      "signed_change": 135,
+      "forward": {
+        "low": 72,
+        "high": 72,
+        "matched": 36,
+        "other": 36,
+        "pooled": "1296/31",
+        "within": "38",
+        "rate_gap": "-5/26",
+        "between": "-118/31",
+        "pooled_residual": "-180/31",
+        "within_residual": "-2",
+        "fixed_matches": 33,
+        "variable_matches": 3,
+        "cases_in_variable_groups": 24,
+        "limits": [
+          34,
+          42
+        ]
+      },
+      "reverse": {
+        "low": 4,
+        "high": 5,
+        "matched": 0,
+        "other": 5,
+        "pooled": "5/31",
+        "within": "0",
+        "rate_gap": "-1/24",
+        "between": "-5/31",
+        "pooled_residual": "-5/31",
+        "within_residual": "0",
+        "fixed_matches": 0,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          0,
+          0
+        ]
+      },
+      "also_C": {
+        "low": 72,
+        "high": 33,
+        "matched": 23,
+        "other": 10,
+        "pooled": "594/31",
+        "within": "85/4",
+        "rate_gap": "119/936",
+        "between": "259/124",
+        "pooled_residual": "119/31",
+        "within_residual": "7/4",
+        "fixed_matches": 18,
+        "variable_matches": 5,
+        "cases_in_variable_groups": 18,
+        "limits": [
+          19,
+          24
+        ]
+      },
+      "any_M": {
+        "low": 72,
+        "high": 105,
+        "matched": 59,
+        "other": 46,
+        "pooled": "1890/31",
+        "within": "237/4",
+        "rate_gap": "-61/936",
+        "between": "-213/124",
+        "pooled_residual": "-61/31",
+        "within_residual": "-1/4",
+        "fixed_matches": 57,
+        "variable_matches": 2,
+        "cases_in_variable_groups": 10,
+        "limits": [
+          57,
+          61
+        ]
+      },
+      "net": 36,
+      "net_limits": {
+        "pooled": [
+          -18,
+          162
+        ],
+        "group": [
+          2,
+          86
+        ],
+        "endpoints": [
+          13,
+          64
+        ],
+        "common": [
+          34,
+          42
+        ]
+      },
+      "direct_share": "8/15",
+      "direct_share_range": [
+        "68/135",
+        "28/45"
+      ],
+      "full_rematching": {
+        "forward": {
+          "pooled": "7047/248",
+          "within": "73/2"
+        },
+        "reverse": {
+          "pooled": "39/124",
+          "within": "1/8"
+        }
+      }
+    },
+    "skytrain7.fixed": {
+      "pairs": 186,
+      "common": 68,
+      "matrix": [
+        [
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          16,
+          13,
+          10,
+          9
+        ],
+        [
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          6,
+          0,
+          8,
+          0
+        ]
+      ],
+      "signed_change": 54,
+      "forward": {
+        "low": 48,
+        "high": 22,
+        "matched": 10,
+        "other": 12,
+        "pooled": "264/17",
+        "within": "32/3",
+        "rate_gap": "-47/120",
+        "between": "-248/51",
+        "pooled_residual": "-94/17",
+        "within_residual": "-2/3",
+        "fixed_matches": 10,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 3,
+        "limits": [
+          10,
+          11
+        ]
+      },
+      "reverse": {
+        "low": 3,
+        "high": 13,
+        "matched": 0,
+        "other": 13,
+        "pooled": "39/68",
+        "within": "0",
+        "rate_gap": "-1/5",
+        "between": "-39/68",
+        "pooled_residual": "-39/68",
+        "within_residual": "0",
+        "fixed_matches": 0,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          0,
+          0
+        ]
+      },
+      "also_C": {
+        "low": 48,
+        "high": 9,
+        "matched": 9,
+        "other": 0,
+        "pooled": "108/17",
+        "within": "9",
+        "rate_gap": "3/16",
+        "between": "45/17",
+        "pooled_residual": "45/17",
+        "within_residual": "0",
+        "fixed_matches": 9,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          9,
+          9
+        ]
+      },
+      "any_M": {
+        "low": 48,
+        "high": 31,
+        "matched": 19,
+        "other": 12,
+        "pooled": "372/17",
+        "within": "59/3",
+        "rate_gap": "-49/240",
+        "between": "-113/51",
+        "pooled_residual": "-49/17",
+        "within_residual": "-2/3",
+        "fixed_matches": 19,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 3,
+        "limits": [
+          19,
+          20
+        ]
+      },
+      "net": 10,
+      "net_limits": {
+        "pooled": [
+          -15,
+          48
+        ],
+        "group": [
+          -2,
+          32
+        ],
+        "endpoints": [
+          3,
+          22
+        ],
+        "common": [
+          10,
+          11
+        ]
+      },
+      "direct_share": "10/27",
+      "direct_share_range": [
+        "10/27",
+        "11/27"
+      ],
+      "full_rematching": {
+        "forward": {
+          "pooled": "330/31",
+          "within": "49/4"
+        },
+        "reverse": {
+          "pooled": "315/496",
+          "within": "1/4"
+        }
+      }
+    },
+    "skytrain7.native": {
+      "pairs": 186,
+      "common": 66,
+      "matrix": [
+        [
+          3,
+          2,
+          0,
+          0
+        ],
+        [
+          14,
+          14,
+          13,
+          9
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          6,
+          0
+        ]
+      ],
+      "signed_change": 53,
+      "forward": {
+        "low": 50,
+        "high": 19,
+        "matched": 13,
+        "other": 6,
+        "pooled": "475/33",
+        "within": "41/3",
+        "rate_gap": "-23/200",
+        "between": "-8/11",
+        "pooled_residual": "-46/33",
+        "within_residual": "-2/3",
+        "fixed_matches": 13,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 3,
+        "limits": [
+          13,
+          14
+        ]
+      },
+      "reverse": {
+        "low": 0,
+        "high": 16,
+        "matched": 0,
+        "other": 16,
+        "pooled": "0",
+        "within": "0",
+        "rate_gap": null,
+        "between": "0",
+        "pooled_residual": "0",
+        "within_residual": "0",
+        "fixed_matches": 0,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          0,
+          0
+        ]
+      },
+      "also_C": {
+        "low": 50,
+        "high": 9,
+        "matched": 9,
+        "other": 0,
+        "pooled": "75/11",
+        "within": "9",
+        "rate_gap": "9/50",
+        "between": "24/11",
+        "pooled_residual": "24/11",
+        "within_residual": "0",
+        "fixed_matches": 9,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          9,
+          9
+        ]
+      },
+      "any_M": {
+        "low": 50,
+        "high": 28,
+        "matched": 22,
+        "other": 6,
+        "pooled": "700/33",
+        "within": "68/3",
+        "rate_gap": "13/200",
+        "between": "16/11",
+        "pooled_residual": "26/33",
+        "within_residual": "-2/3",
+        "fixed_matches": 22,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 3,
+        "limits": [
+          22,
+          23
+        ]
+      },
+      "net": 13,
+      "net_limits": {
+        "pooled": [
+          -12,
+          48
+        ],
+        "group": [
+          1,
+          30
+        ],
+        "endpoints": [
+          8,
+          21
+        ],
+        "common": [
+          13,
+          14
+        ]
+      },
+      "direct_share": "26/53",
+      "direct_share_range": [
+        "26/53",
+        "28/53"
+      ],
+      "full_rematching": {
+        "forward": {
+          "pooled": "366/31",
+          "within": "111/8"
+        },
+        "reverse": {
+          "pooled": "63/124",
+          "within": "0"
+        }
+      }
+    }
+  },
+  "exact": {
+    "kheval3.fixed": {
+      "pairs": 136,
+      "common": 96,
+      "matrix": [
+        [
+          0,
+          0,
+          4,
+          3
+        ],
+        [
+          6,
+          2,
+          16,
+          1
+        ],
+        [
+          4,
+          0,
+          20,
+          0
+        ],
+        [
+          6,
+          0,
+          31,
+          3
+        ]
+      ],
+      "signed_change": 70,
+      "forward": {
+        "low": 25,
+        "high": 71,
+        "matched": 16,
+        "other": 55,
+        "pooled": "1775/96",
+        "within": "65/4",
+        "rate_gap": "-239/1775",
+        "between": "-215/96",
+        "pooled_residual": "-239/96",
+        "within_residual": "-1/4",
+        "fixed_matches": 14,
+        "variable_matches": 2,
+        "cases_in_variable_groups": 4,
+        "limits": [
+          16,
+          17
+        ]
+      },
+      "reverse": {
+        "low": 24,
+        "high": 2,
+        "matched": 0,
+        "other": 2,
+        "pooled": "1/2",
+        "within": "0",
+        "rate_gap": "-1/36",
+        "between": "-1/2",
+        "pooled_residual": "-1/2",
+        "within_residual": "0",
+        "fixed_matches": 0,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          0,
+          0
+        ]
+      },
+      "also_C": {
+        "low": 25,
+        "high": 7,
+        "matched": 1,
+        "other": 6,
+        "pooled": "175/96",
+        "within": "1",
+        "rate_gap": "-79/1775",
+        "between": "-79/96",
+        "pooled_residual": "-79/96",
+        "within_residual": "0",
+        "fixed_matches": 1,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          1,
+          1
+        ]
+      },
+      "any_M": {
+        "low": 25,
+        "high": 78,
+        "matched": 17,
+        "other": 61,
+        "pooled": "325/16",
+        "within": "69/4",
+        "rate_gap": "-318/1775",
+        "between": "-49/16",
+        "pooled_residual": "-53/16",
+        "within_residual": "-1/4",
+        "fixed_matches": 15,
+        "variable_matches": 2,
+        "cases_in_variable_groups": 4,
+        "limits": [
+          17,
+          18
+        ]
+      },
+      "net": 16,
+      "net_limits": {
+        "pooled": [
+          -28,
+          88
+        ],
+        "group": [
+          -1,
+          26
+        ],
+        "endpoints": [
+          11,
+          23
+        ],
+        "common": [
+          16,
+          17
+        ]
+      },
+      "direct_share": "16/35",
+      "direct_share_range": [
+        "16/35",
+        "17/35"
+      ],
+      "full_rematching": {
+        "forward": {
+          "pooled": "165/17",
+          "within": "85/8"
+        },
+        "reverse": {
+          "pooled": "49/34",
+          "within": "1/8"
+        }
+      }
+    },
+    "kheval3.native": {
+      "pairs": 136,
+      "common": 102,
+      "matrix": [
+        [
+          0,
+          0,
+          6,
+          2
+        ],
+        [
+          5,
+          1,
+          15,
+          2
+        ],
+        [
+          4,
+          1,
+          24,
+          0
+        ],
+        [
+          6,
+          1,
+          32,
+          3
+        ]
+      ],
+      "signed_change": 68,
+      "forward": {
+        "low": 23,
+        "high": 77,
+        "matched": 15,
+        "other": 62,
+        "pooled": "1771/102",
+        "within": "31/2",
+        "rate_gap": "-241/1817",
+        "between": "-95/51",
+        "pooled_residual": "-241/102",
+        "within_residual": "-1/2",
+        "fixed_matches": 14,
+        "variable_matches": 1,
+        "cases_in_variable_groups": 4,
+        "limits": [
+          15,
+          16
+        ]
+      },
+      "reverse": {
+        "low": 29,
+        "high": 3,
+        "matched": 1,
+        "other": 2,
+        "pooled": "29/34",
+        "within": "1",
+        "rate_gap": "15/2117",
+        "between": "5/34",
+        "pooled_residual": "5/34",
+        "within_residual": "0",
+        "fixed_matches": 1,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          1,
+          1
+        ]
+      },
+      "also_C": {
+        "low": 23,
+        "high": 7,
+        "matched": 2,
+        "other": 5,
+        "pooled": "161/102",
+        "within": "2",
+        "rate_gap": "43/1817",
+        "between": "43/102",
+        "pooled_residual": "43/102",
+        "within_residual": "0",
+        "fixed_matches": 2,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          2,
+          2
+        ]
+      },
+      "any_M": {
+        "low": 23,
+        "high": 84,
+        "matched": 17,
+        "other": 67,
+        "pooled": "322/17",
+        "within": "35/2",
+        "rate_gap": "-198/1817",
+        "between": "-49/34",
+        "pooled_residual": "-33/17",
+        "within_residual": "-1/2",
+        "fixed_matches": 16,
+        "variable_matches": 1,
+        "cases_in_variable_groups": 4,
+        "limits": [
+          17,
+          18
+        ]
+      },
+      "net": 14,
+      "net_limits": {
+        "pooled": [
+          -28,
+          80
+        ],
+        "group": [
+          -2,
+          19
+        ],
+        "endpoints": [
+          8,
+          18
+        ],
+        "common": [
+          14,
+          15
+        ]
+      },
+      "direct_share": "7/17",
+      "direct_share_range": [
+        "7/17",
+        "15/34"
+      ],
+      "full_rematching": {
+        "forward": {
+          "pooled": "150/17",
+          "within": "15/2"
+        },
+        "reverse": {
+          "pooled": "231/136",
+          "within": "1/2"
+        }
+      }
+    },
+    "kheval7.fixed": {
+      "pairs": 136,
+      "common": 43,
+      "matrix": [
+        [
+          1,
+          0,
+          5,
+          1
+        ],
+        [
+          1,
+          0,
+          5,
+          3
+        ],
+        [
+          2,
+          1,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          17,
+          2
+        ]
+      ],
+      "signed_change": 32,
+      "forward": {
+        "low": 9,
+        "high": 32,
+        "matched": 5,
+        "other": 27,
+        "pooled": "288/43",
+        "within": "5",
+        "rate_gap": "-73/306",
+        "between": "-73/43",
+        "pooled_residual": "-73/43",
+        "within_residual": "0",
+        "fixed_matches": 5,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          5,
+          5
+        ]
+      },
+      "reverse": {
+        "low": 8,
+        "high": 1,
+        "matched": 1,
+        "other": 0,
+        "pooled": "8/43",
+        "within": "1",
+        "rate_gap": "1/8",
+        "between": "35/43",
+        "pooled_residual": "35/43",
+        "within_residual": "0",
+        "fixed_matches": 1,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          1,
+          1
+        ]
+      },
+      "also_C": {
+        "low": 9,
+        "high": 6,
+        "matched": 3,
+        "other": 3,
+        "pooled": "54/43",
+        "within": "3",
+        "rate_gap": "25/102",
+        "between": "75/43",
+        "pooled_residual": "75/43",
+        "within_residual": "0",
+        "fixed_matches": 3,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          3,
+          3
+        ]
+      },
+      "any_M": {
+        "low": 9,
+        "high": 38,
+        "matched": 8,
+        "other": 30,
+        "pooled": "342/43",
+        "within": "8",
+        "rate_gap": "1/153",
+        "between": "2/43",
+        "pooled_residual": "2/43",
+        "within_residual": "0",
+        "fixed_matches": 8,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          8,
+          8
+        ]
+      },
+      "net": 4,
+      "net_limits": {
+        "pooled": [
+          -12,
+          58
+        ],
+        "group": [
+          -2,
+          14
+        ],
+        "endpoints": [
+          -2,
+          11
+        ],
+        "common": [
+          4,
+          4
+        ]
+      },
+      "direct_share": "1/4",
+      "direct_share_range": [
+        "1/4",
+        "1/4"
+      ],
+      "full_rematching": {
+        "forward": {
+          "pooled": "2233/544",
+          "within": "17/4"
+        },
+        "reverse": {
+          "pooled": "159/272",
+          "within": "1/2"
+        }
+      }
+    },
+    "kheval7.native": {
+      "pairs": 136,
+      "common": 36,
+      "matrix": [
+        [
+          1,
+          0,
+          6,
+          0
+        ],
+        [
+          1,
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          0,
+          10,
+          0
+        ],
+        [
+          2,
+          0,
+          9,
+          2
+        ]
+      ],
+      "signed_change": 23,
+      "forward": {
+        "low": 6,
+        "high": 27,
+        "matched": 2,
+        "other": 25,
+        "pooled": "9/2",
+        "within": "2",
+        "rate_gap": "-1/2",
+        "between": "-5/2",
+        "pooled_residual": "-5/2",
+        "within_residual": "0",
+        "fixed_matches": 2,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          2,
+          2
+        ]
+      },
+      "reverse": {
+        "low": 10,
+        "high": 0,
+        "matched": 0,
+        "other": 0,
+        "pooled": "0",
+        "within": "0",
+        "rate_gap": "0",
+        "between": "0",
+        "pooled_residual": "0",
+        "within_residual": "0",
+        "fixed_matches": 0,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          0,
+          0
+        ]
+      },
+      "also_C": {
+        "low": 6,
+        "high": 5,
+        "matched": 3,
+        "other": 2,
+        "pooled": "5/6",
+        "within": "3",
+        "rate_gap": "13/30",
+        "between": "13/6",
+        "pooled_residual": "13/6",
+        "within_residual": "0",
+        "fixed_matches": 3,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          3,
+          3
+        ]
+      },
+      "any_M": {
+        "low": 6,
+        "high": 32,
+        "matched": 5,
+        "other": 27,
+        "pooled": "16/3",
+        "within": "5",
+        "rate_gap": "-1/15",
+        "between": "-1/3",
+        "pooled_residual": "-1/3",
+        "within_residual": "0",
+        "fixed_matches": 5,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          5,
+          5
+        ]
+      },
+      "net": 2,
+      "net_limits": {
+        "pooled": [
+          -12,
+          58
+        ],
+        "group": [
+          0,
+          12
+        ],
+        "endpoints": [
+          1,
+          10
+        ],
+        "common": [
+          2,
+          2
+        ]
+      },
+      "direct_share": "4/23",
+      "direct_share_range": [
+        "4/23",
+        "4/23"
+      ],
+      "full_rematching": {
+        "forward": {
+          "pooled": "2175/544",
+          "within": "15/4"
+        },
+        "reverse": {
+          "pooled": "69/136",
+          "within": "0"
+        }
+      }
+    },
+    "kceval3.fixed": {
+      "pairs": 36,
+      "common": 32,
+      "matrix": [
+        [
+          0,
+          0,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          9,
+          7
+        ],
+        [
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          5,
+          0
+        ]
+      ],
+      "signed_change": 34,
+      "forward": {
+        "low": 18,
+        "high": 19,
+        "matched": 9,
+        "other": 10,
+        "pooled": "171/16",
+        "within": "9",
+        "rate_gap": "-3/14",
+        "between": "-27/16",
+        "pooled_residual": "-27/16",
+        "within_residual": "0",
+        "fixed_matches": 9,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          9,
+          9
+        ]
+      },
+      "reverse": {
+        "low": 2,
+        "high": 1,
+        "matched": 0,
+        "other": 1,
+        "pooled": "1/16",
+        "within": "0",
+        "rate_gap": "-1/30",
+        "between": "-1/16",
+        "pooled_residual": "-1/16",
+        "within_residual": "0",
+        "fixed_matches": 0,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          0,
+          0
+        ]
+      },
+      "also_C": {
+        "low": 18,
+        "high": 10,
+        "matched": 7,
+        "other": 3,
+        "pooled": "45/8",
+        "within": "7",
+        "rate_gap": "11/63",
+        "between": "11/8",
+        "pooled_residual": "11/8",
+        "within_residual": "0",
+        "fixed_matches": 7,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          7,
+          7
+        ]
+      },
+      "any_M": {
+        "low": 18,
+        "high": 29,
+        "matched": 16,
+        "other": 13,
+        "pooled": "261/16",
+        "within": "16",
+        "rate_gap": "-5/126",
+        "between": "-5/16",
+        "pooled_residual": "-5/16",
+        "within_residual": "0",
+        "fixed_matches": 16,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          16,
+          16
+        ]
+      },
+      "net": 9,
+      "net_limits": {
+        "pooled": [
+          -7,
+          39
+        ],
+        "group": [
+          0,
+          19
+        ],
+        "endpoints": [
+          5,
+          15
+        ],
+        "common": [
+          9,
+          9
+        ]
+      },
+      "direct_share": "9/17",
+      "direct_share_range": [
+        "9/17",
+        "9/17"
+      ],
+      "full_rematching": {
+        "forward": {
+          "pooled": "559/96",
+          "within": "7"
+        },
+        "reverse": {
+          "pooled": "7/24",
+          "within": "0"
+        }
+      }
+    },
+    "kceval3.native": {
+      "pairs": 36,
+      "common": 28,
+      "matrix": [
+        [
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          0,
+          0,
+          9,
+          5
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          5,
+          1
+        ]
+      ],
+      "signed_change": 30,
+      "forward": {
+        "low": 14,
+        "high": 18,
+        "matched": 9,
+        "other": 9,
+        "pooled": "9",
+        "within": "9",
+        "rate_gap": "0",
+        "between": "0",
+        "pooled_residual": "0",
+        "within_residual": "0",
+        "fixed_matches": 9,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          9,
+          9
+        ]
+      },
+      "reverse": {
+        "low": 1,
+        "high": 1,
+        "matched": 0,
+        "other": 1,
+        "pooled": "1/28",
+        "within": "0",
+        "rate_gap": "-1/27",
+        "between": "-1/28",
+        "pooled_residual": "-1/28",
+        "within_residual": "0",
+        "fixed_matches": 0,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          0,
+          0
+        ]
+      },
+      "also_C": {
+        "low": 14,
+        "high": 8,
+        "matched": 5,
+        "other": 3,
+        "pooled": "4",
+        "within": "5",
+        "rate_gap": "1/7",
+        "between": "1",
+        "pooled_residual": "1",
+        "within_residual": "0",
+        "fixed_matches": 5,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          5,
+          5
+        ]
+      },
+      "any_M": {
+        "low": 14,
+        "high": 26,
+        "matched": 14,
+        "other": 12,
+        "pooled": "13",
+        "within": "14",
+        "rate_gap": "1/7",
+        "between": "1",
+        "pooled_residual": "1",
+        "within_residual": "0",
+        "fixed_matches": 14,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          14,
+          14
+        ]
+      },
+      "net": 9,
+      "net_limits": {
+        "pooled": [
+          -9,
+          37
+        ],
+        "group": [
+          0,
+          18
+        ],
+        "endpoints": [
+          5,
+          17
+        ],
+        "common": [
+          9,
+          9
+        ]
+      },
+      "direct_share": "3/5",
+      "direct_share_range": [
+        "3/5",
+        "3/5"
+      ],
+      "full_rematching": {
+        "forward": {
+          "pooled": "481/96",
+          "within": "53/8"
+        },
+        "reverse": {
+          "pooled": "3/8",
+          "within": "0"
+        }
+      }
+    },
+    "kceval7.fixed": {
+      "pairs": 36,
+      "common": 10,
+      "matrix": [
+        [
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "signed_change": 5,
+      "forward": {
+        "low": 5,
+        "high": 4,
+        "matched": 3,
+        "other": 1,
+        "pooled": "2",
+        "within": "3",
+        "rate_gap": "2/5",
+        "between": "1",
+        "pooled_residual": "1",
+        "within_residual": "0",
+        "fixed_matches": 3,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          3,
+          3
+        ]
+      },
+      "reverse": {
+        "low": 0,
+        "high": 4,
+        "matched": 0,
+        "other": 4,
+        "pooled": "0",
+        "within": "0",
+        "rate_gap": null,
+        "between": "0",
+        "pooled_residual": "0",
+        "within_residual": "0",
+        "fixed_matches": 0,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          0,
+          0
+        ]
+      },
+      "also_C": {
+        "low": 5,
+        "high": 0,
+        "matched": 0,
+        "other": 0,
+        "pooled": "0",
+        "within": "0",
+        "rate_gap": "0",
+        "between": "0",
+        "pooled_residual": "0",
+        "within_residual": "0",
+        "fixed_matches": 0,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          0,
+          0
+        ]
+      },
+      "any_M": {
+        "low": 5,
+        "high": 4,
+        "matched": 3,
+        "other": 1,
+        "pooled": "2",
+        "within": "3",
+        "rate_gap": "2/5",
+        "between": "1",
+        "pooled_residual": "1",
+        "within_residual": "0",
+        "fixed_matches": 3,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          3,
+          3
+        ]
+      },
+      "net": 3,
+      "net_limits": {
+        "pooled": [
+          -4,
+          7
+        ],
+        "group": [
+          -1,
+          6
+        ],
+        "endpoints": [
+          0,
+          5
+        ],
+        "common": [
+          3,
+          3
+        ]
+      },
+      "direct_share": "6/5",
+      "direct_share_range": [
+        "6/5",
+        "6/5"
+      ],
+      "full_rematching": {
+        "forward": {
+          "pooled": "133/144",
+          "within": "17/8"
+        },
+        "reverse": {
+          "pooled": "1/9",
+          "within": "1/8"
+        }
+      }
+    },
+    "kceval7.native": {
+      "pairs": 36,
+      "common": 8,
+      "matrix": [
+        [
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "signed_change": 5,
+      "forward": {
+        "low": 5,
+        "high": 3,
+        "matched": 3,
+        "other": 0,
+        "pooled": "15/8",
+        "within": "3",
+        "rate_gap": "3/5",
+        "between": "9/8",
+        "pooled_residual": "9/8",
+        "within_residual": "0",
+        "fixed_matches": 3,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          3,
+          3
+        ]
+      },
+      "reverse": {
+        "low": 0,
+        "high": 3,
+        "matched": 0,
+        "other": 3,
+        "pooled": "0",
+        "within": "0",
+        "rate_gap": null,
+        "between": "0",
+        "pooled_residual": "0",
+        "within_residual": "0",
+        "fixed_matches": 0,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          0,
+          0
+        ]
+      },
+      "also_C": {
+        "low": 5,
+        "high": 0,
+        "matched": 0,
+        "other": 0,
+        "pooled": "0",
+        "within": "0",
+        "rate_gap": "0",
+        "between": "0",
+        "pooled_residual": "0",
+        "within_residual": "0",
+        "fixed_matches": 0,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          0,
+          0
+        ]
+      },
+      "any_M": {
+        "low": 5,
+        "high": 3,
+        "matched": 3,
+        "other": 0,
+        "pooled": "15/8",
+        "within": "3",
+        "rate_gap": "3/5",
+        "between": "9/8",
+        "pooled_residual": "9/8",
+        "within_residual": "0",
+        "fixed_matches": 3,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          3,
+          3
+        ]
+      },
+      "net": 3,
+      "net_limits": {
+        "pooled": [
+          -6,
+          7
+        ],
+        "group": [
+          -2,
+          6
+        ],
+        "endpoints": [
+          -1,
+          4
+        ],
+        "common": [
+          3,
+          3
+        ]
+      },
+      "direct_share": "6/5",
+      "direct_share_range": [
+        "6/5",
+        "6/5"
+      ],
+      "full_rematching": {
+        "forward": {
+          "pooled": "91/96",
+          "within": "2"
+        },
+        "reverse": {
+          "pooled": "1/6",
+          "within": "3/8"
+        }
+      }
+    },
+    "rktrain3.fixed": {
+      "pairs": 186,
+      "common": 141,
+      "matrix": [
+        [
+          3,
+          1,
+          11,
+          4
+        ],
+        [
+          8,
+          2,
+          55,
+          24
+        ],
+        [
+          2,
+          0,
+          5,
+          0
+        ],
+        [
+          6,
+          0,
+          17,
+          3
+        ]
+      ],
+      "signed_change": 167,
+      "forward": {
+        "low": 89,
+        "high": 88,
+        "matched": 55,
+        "other": 33,
+        "pooled": "7832/141",
+        "within": "167/3",
+        "rate_gap": "-77/4628",
+        "between": "17/141",
+        "pooled_residual": "-77/141",
+        "within_residual": "-2/3",
+        "fixed_matches": 47,
+        "variable_matches": 8,
+        "cases_in_variable_groups": 26,
+        "limits": [
+          51,
+          61
+        ]
+      },
+      "reverse": {
+        "low": 7,
+        "high": 3,
+        "matched": 0,
+        "other": 3,
+        "pooled": "7/47",
+        "within": "0",
+        "rate_gap": "-3/134",
+        "between": "-7/47",
+        "pooled_residual": "-7/47",
+        "within_residual": "0",
+        "fixed_matches": 0,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          0,
+          0
+        ]
+      },
+      "also_C": {
+        "low": 89,
+        "high": 31,
+        "matched": 24,
+        "other": 7,
+        "pooled": "2759/141",
+        "within": "23",
+        "rate_gap": "625/4628",
+        "between": "484/141",
+        "pooled_residual": "625/141",
+        "within_residual": "1",
+        "fixed_matches": 19,
+        "variable_matches": 5,
+        "cases_in_variable_groups": 16,
+        "limits": [
+          20,
+          26
+        ]
+      },
+      "any_M": {
+        "low": 89,
+        "high": 119,
+        "matched": 79,
+        "other": 40,
+        "pooled": "10591/141",
+        "within": "236/3",
+        "rate_gap": "137/1157",
+        "between": "167/47",
+        "pooled_residual": "548/141",
+        "within_residual": "1/3",
+        "fixed_matches": 75,
+        "variable_matches": 4,
+        "cases_in_variable_groups": 10,
+        "limits": [
+          77,
+          81
+        ]
+      },
+      "net": 55,
+      "net_limits": {
+        "pooled": [
+          -20,
+          166
+        ],
+        "group": [
+          8,
+          97
+        ],
+        "endpoints": [
+          26,
+          80
+        ],
+        "common": [
+          51,
+          61
+        ]
+      },
+      "direct_share": "110/167",
+      "direct_share_range": [
+        "102/167",
+        "122/167"
+      ],
+      "full_rematching": {
+        "forward": {
+          "pooled": "8051/248",
+          "within": "183/4"
+        },
+        "reverse": {
+          "pooled": "35/124",
+          "within": "0"
+        }
+      }
+    },
+    "rktrain3.native": {
+      "pairs": 186,
+      "common": 117,
+      "matrix": [
+        [
+          4,
+          0,
+          14,
+          7
+        ],
+        [
+          6,
+          3,
+          37,
+          17
+        ],
+        [
+          1,
+          0,
+          3,
+          0
+        ],
+        [
+          2,
+          0,
+          20,
+          3
+        ]
+      ],
+      "signed_change": 130,
+      "forward": {
+        "low": 63,
+        "high": 74,
+        "matched": 37,
+        "other": 37,
+        "pooled": "518/13",
+        "within": "112/3",
+        "rate_gap": "-37/378",
+        "between": "-98/39",
+        "pooled_residual": "-37/13",
+        "within_residual": "-1/3",
+        "fixed_matches": 35,
+        "variable_matches": 2,
+        "cases_in_variable_groups": 10,
+        "limits": [
+          35,
+          39
+        ]
+      },
+      "reverse": {
+        "low": 4,
+        "high": 3,
+        "matched": 0,
+        "other": 3,
+        "pooled": "4/39",
+        "within": "0",
+        "rate_gap": "-3/113",
+        "between": "-4/39",
+        "pooled_residual": "-4/39",
+        "within_residual": "0",
+        "fixed_matches": 0,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          0,
+          0
+        ]
+      },
+      "also_C": {
+        "low": 63,
+        "high": 27,
+        "matched": 17,
+        "other": 10,
+        "pooled": "189/13",
+        "within": "49/3",
+        "rate_gap": "16/189",
+        "between": "70/39",
+        "pooled_residual": "32/13",
+        "within_residual": "2/3",
+        "fixed_matches": 15,
+        "variable_matches": 2,
+        "cases_in_variable_groups": 7,
+        "limits": [
+          15,
+          18
+        ]
+      },
+      "any_M": {
+        "low": 63,
+        "high": 101,
+        "matched": 54,
+        "other": 47,
+        "pooled": "707/13",
+        "within": "161/3",
+        "rate_gap": "-5/378",
+        "between": "-28/39",
+        "pooled_residual": "-5/13",
+        "within_residual": "1/3",
+        "fixed_matches": 52,
+        "variable_matches": 2,
+        "cases_in_variable_groups": 7,
+        "limits": [
+          52,
+          55
+        ]
+      },
+      "net": 37,
+      "net_limits": {
+        "pooled": [
+          -19,
+          166
+        ],
+        "group": [
+          4,
+          81
+        ],
+        "endpoints": [
+          20,
+          58
+        ],
+        "common": [
+          35,
+          39
+        ]
+      },
+      "direct_share": "37/65",
+      "direct_share_range": [
+        "7/13",
+        "3/5"
+      ],
+      "full_rematching": {
+        "forward": {
+          "pooled": "10043/372",
+          "within": "36"
+        },
+        "reverse": {
+          "pooled": "133/496",
+          "within": "0"
+        }
+      }
+    },
+    "rktrain7.fixed": {
+      "pairs": 186,
+      "common": 72,
+      "matrix": [
+        [
+          3,
+          1,
+          5,
+          1
+        ],
+        [
+          17,
+          14,
+          9,
+          6
+        ],
+        [
+          0,
+          0,
+          5,
+          0
+        ],
+        [
+          5,
+          0,
+          6,
+          0
+        ]
+      ],
+      "signed_change": 51,
+      "forward": {
+        "low": 46,
+        "high": 25,
+        "matched": 9,
+        "other": 16,
+        "pooled": "575/36",
+        "within": "28/3",
+        "rate_gap": "-251/598",
+        "between": "-239/36",
+        "pooled_residual": "-251/36",
+        "within_residual": "-1/3",
+        "fixed_matches": 6,
+        "variable_matches": 3,
+        "cases_in_variable_groups": 14,
+        "limits": [
+          6,
+          12
+        ]
+      },
+      "reverse": {
+        "low": 5,
+        "high": 15,
+        "matched": 0,
+        "other": 15,
+        "pooled": "25/24",
+        "within": "0",
+        "rate_gap": "-15/67",
+        "between": "-25/24",
+        "pooled_residual": "-25/24",
+        "within_residual": "0",
+        "fixed_matches": 0,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          0,
+          0
+        ]
+      },
+      "also_C": {
+        "low": 46,
+        "high": 7,
+        "matched": 6,
+        "other": 1,
+        "pooled": "161/36",
+        "within": "6",
+        "rate_gap": "55/598",
+        "between": "55/36",
+        "pooled_residual": "55/36",
+        "within_residual": "0",
+        "fixed_matches": 6,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          6,
+          6
+        ]
+      },
+      "any_M": {
+        "low": 46,
+        "high": 32,
+        "matched": 15,
+        "other": 17,
+        "pooled": "184/9",
+        "within": "46/3",
+        "rate_gap": "-98/299",
+        "between": "-46/9",
+        "pooled_residual": "-49/9",
+        "within_residual": "-1/3",
+        "fixed_matches": 12,
+        "variable_matches": 3,
+        "cases_in_variable_groups": 14,
+        "limits": [
+          12,
+          18
+        ]
+      },
+      "net": 9,
+      "net_limits": {
+        "pooled": [
+          -30,
+          46
+        ],
+        "group": [
+          -3,
+          33
+        ],
+        "endpoints": [
+          3,
+          23
+        ],
+        "common": [
+          6,
+          12
+        ]
+      },
+      "direct_share": "6/17",
+      "direct_share_range": [
+        "4/17",
+        "8/17"
+      ],
+      "full_rematching": {
+        "forward": {
+          "pooled": "5911/744",
+          "within": "19/2"
+        },
+        "reverse": {
+          "pooled": "325/248",
+          "within": "3/8"
+        }
+      }
+    },
+    "rktrain7.native": {
+      "pairs": 186,
+      "common": 69,
+      "matrix": [
+        [
+          4,
+          0,
+          5,
+          1
+        ],
+        [
+          16,
+          13,
+          12,
+          6
+        ],
+        [
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          3,
+          1,
+          4,
+          0
+        ]
+      ],
+      "signed_change": 54,
+      "forward": {
+        "low": 47,
+        "high": 25,
+        "matched": 12,
+        "other": 13,
+        "pooled": "1175/69",
+        "within": "23/2",
+        "rate_gap": "-347/1034",
+        "between": "-763/138",
+        "pooled_residual": "-347/69",
+        "within_residual": "1/2",
+        "fixed_matches": 10,
+        "variable_matches": 2,
+        "cases_in_variable_groups": 6,
+        "limits": [
+          10,
+          13
+        ]
+      },
+      "reverse": {
+        "low": 4,
+        "high": 14,
+        "matched": 0,
+        "other": 14,
+        "pooled": "56/69",
+        "within": "0",
+        "rate_gap": "-14/65",
+        "between": "-56/69",
+        "pooled_residual": "-56/69",
+        "within_residual": "0",
+        "fixed_matches": 0,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          0,
+          0
+        ]
+      },
+      "also_C": {
+        "low": 47,
+        "high": 7,
+        "matched": 6,
+        "other": 1,
+        "pooled": "329/69",
+        "within": "11/2",
+        "rate_gap": "85/1034",
+        "between": "101/138",
+        "pooled_residual": "85/69",
+        "within_residual": "1/2",
+        "fixed_matches": 5,
+        "variable_matches": 1,
+        "cases_in_variable_groups": 2,
+        "limits": [
+          5,
+          6
+        ]
+      },
+      "any_M": {
+        "low": 47,
+        "high": 32,
+        "matched": 18,
+        "other": 14,
+        "pooled": "1504/69",
+        "within": "17",
+        "rate_gap": "-131/517",
+        "between": "-331/69",
+        "pooled_residual": "-262/69",
+        "within_residual": "1",
+        "fixed_matches": 15,
+        "variable_matches": 3,
+        "cases_in_variable_groups": 8,
+        "limits": [
+          15,
+          19
+        ]
+      },
+      "net": 12,
+      "net_limits": {
+        "pooled": [
+          -35,
+          46
+        ],
+        "group": [
+          -4,
+          29
+        ],
+        "endpoints": [
+          4,
+          23
+        ],
+        "common": [
+          10,
+          13
+        ]
+      },
+      "direct_share": "4/9",
+      "direct_share_range": [
+        "10/27",
+        "13/27"
+      ],
+      "full_rematching": {
+        "forward": {
+          "pooled": "23/3",
+          "within": "79/8"
+        },
+        "reverse": {
+          "pooled": "2275/1488",
+          "within": "1/2"
+        }
+      }
+    },
+    "skytrain3.fixed": {
+      "pairs": 186,
+      "common": 139,
+      "matrix": [
+        [
+          4,
+          0,
+          9,
+          5
+        ],
+        [
+          8,
+          2,
+          56,
+          24
+        ],
+        [
+          2,
+          0,
+          5,
+          0
+        ],
+        [
+          4,
+          0,
+          17,
+          3
+        ]
+      ],
+      "signed_change": 168,
+      "forward": {
+        "low": 90,
+        "high": 87,
+        "matched": 56,
+        "other": 31,
+        "pooled": "7830/139",
+        "within": "113/2",
+        "rate_gap": "-23/2205",
+        "between": "47/278",
+        "pooled_residual": "-46/139",
+        "within_residual": "-1/2",
+        "fixed_matches": 49,
+        "variable_matches": 7,
+        "cases_in_variable_groups": 24,
+        "limits": [
+          52,
+          61
+        ]
+      },
+      "reverse": {
+        "low": 7,
+        "high": 2,
+        "matched": 0,
+        "other": 2,
+        "pooled": "14/139",
+        "within": "0",
+        "rate_gap": "-1/66",
+        "between": "-14/139",
+        "pooled_residual": "-14/139",
+        "within_residual": "0",
+        "fixed_matches": 0,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          0,
+          0
+        ]
+      },
+      "also_C": {
+        "low": 90,
+        "high": 32,
+        "matched": 24,
+        "other": 8,
+        "pooled": "2880/139",
+        "within": "139/6",
+        "rate_gap": "76/735",
+        "between": "2041/834",
+        "pooled_residual": "456/139",
+        "within_residual": "5/6",
+        "fixed_matches": 19,
+        "variable_matches": 5,
+        "cases_in_variable_groups": 17,
+        "limits": [
+          20,
+          26
+        ]
+      },
+      "any_M": {
+        "low": 90,
+        "high": 119,
+        "matched": 80,
+        "other": 39,
+        "pooled": "10710/139",
+        "within": "239/3",
+        "rate_gap": "41/441",
+        "between": "1091/417",
+        "pooled_residual": "410/139",
+        "within_residual": "1/3",
+        "fixed_matches": 76,
+        "variable_matches": 4,
+        "cases_in_variable_groups": 10,
+        "limits": [
+          78,
+          82
+        ]
+      },
+      "net": 56,
+      "net_limits": {
+        "pooled": [
+          -21,
+          164
+        ],
+        "group": [
+          9,
+          97
+        ],
+        "endpoints": [
+          26,
+          82
+        ],
+        "common": [
+          52,
+          61
+        ]
+      },
+      "direct_share": "2/3",
+      "direct_share_range": [
+        "13/21",
+        "61/84"
+      ],
+      "full_rematching": {
+        "forward": {
+          "pooled": "2993/93",
+          "within": "183/4"
+        },
+        "reverse": {
+          "pooled": "147/496",
+          "within": "0"
+        }
+      }
+    },
+    "skytrain3.native": {
+      "pairs": 186,
+      "common": 117,
+      "matrix": [
+        [
+          5,
+          0,
+          12,
+          6
+        ],
+        [
+          6,
+          3,
+          37,
+          19
+        ],
+        [
+          1,
+          0,
+          3,
+          0
+        ],
+        [
+          2,
+          0,
+          20,
+          3
+        ]
+      ],
+      "signed_change": 130,
+      "forward": {
+        "low": 65,
+        "high": 72,
+        "matched": 37,
+        "other": 35,
+        "pooled": "40",
+        "within": "227/6",
+        "rate_gap": "-27/260",
+        "between": "-13/6",
+        "pooled_residual": "-3",
+        "within_residual": "-5/6",
+        "fixed_matches": 35,
+        "variable_matches": 2,
+        "cases_in_variable_groups": 11,
+        "limits": [
+          36,
+          40
+        ]
+      },
+      "reverse": {
+        "low": 4,
+        "high": 3,
+        "matched": 0,
+        "other": 3,
+        "pooled": "4/39",
+        "within": "0",
+        "rate_gap": "-3/113",
+        "between": "-4/39",
+        "pooled_residual": "-4/39",
+        "within_residual": "0",
+        "fixed_matches": 0,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          0,
+          0
+        ]
+      },
+      "also_C": {
+        "low": 65,
+        "high": 28,
+        "matched": 19,
+        "other": 9,
+        "pooled": "140/9",
+        "within": "52/3",
+        "rate_gap": "31/260",
+        "between": "16/9",
+        "pooled_residual": "31/9",
+        "within_residual": "5/3",
+        "fixed_matches": 16,
+        "variable_matches": 3,
+        "cases_in_variable_groups": 9,
+        "limits": [
+          16,
+          19
+        ]
+      },
+      "any_M": {
+        "low": 65,
+        "high": 100,
+        "matched": 56,
+        "other": 44,
+        "pooled": "500/9",
+        "within": "331/6",
+        "rate_gap": "1/65",
+        "between": "-7/18",
+        "pooled_residual": "4/9",
+        "within_residual": "5/6",
+        "fixed_matches": 54,
+        "variable_matches": 2,
+        "cases_in_variable_groups": 5,
+        "limits": [
+          54,
+          56
+        ]
+      },
+      "net": 37,
+      "net_limits": {
+        "pooled": [
+          -17,
+          164
+        ],
+        "group": [
+          6,
+          81
+        ],
+        "endpoints": [
+          21,
+          61
+        ],
+        "common": [
+          36,
+          40
+        ]
+      },
+      "direct_share": "37/65",
+      "direct_share_range": [
+        "36/65",
+        "8/13"
+      ],
+      "full_rematching": {
+        "forward": {
+          "pooled": "82/3",
+          "within": "289/8"
+        },
+        "reverse": {
+          "pooled": "119/496",
+          "within": "0"
+        }
+      }
+    },
+    "skytrain7.fixed": {
+      "pairs": 186,
+      "common": 74,
+      "matrix": [
+        [
+          2,
+          0,
+          6,
+          1
+        ],
+        [
+          20,
+          12,
+          10,
+          6
+        ],
+        [
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          6,
+          0,
+          6,
+          1
+        ]
+      ],
+      "signed_change": 58,
+      "forward": {
+        "low": 48,
+        "high": 26,
+        "matched": 10,
+        "other": 16,
+        "pooled": "624/37",
+        "within": "71/6",
+        "rate_gap": "-127/312",
+        "between": "-1117/222",
+        "pooled_residual": "-254/37",
+        "within_residual": "-11/6",
+        "fixed_matches": 10,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 9,
+        "limits": [
+          10,
+          14
+        ]
+      },
+      "reverse": {
+        "low": 4,
+        "high": 12,
+        "matched": 0,
+        "other": 12,
+        "pooled": "24/37",
+        "within": "0",
+        "rate_gap": "-6/35",
+        "between": "-24/37",
+        "pooled_residual": "-24/37",
+        "within_residual": "0",
+        "fixed_matches": 0,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          0,
+          0
+        ]
+      },
+      "also_C": {
+        "low": 48,
+        "high": 8,
+        "matched": 6,
+        "other": 2,
+        "pooled": "192/37",
+        "within": "6",
+        "rate_gap": "5/104",
+        "between": "30/37",
+        "pooled_residual": "30/37",
+        "within_residual": "0",
+        "fixed_matches": 6,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          6,
+          6
+        ]
+      },
+      "any_M": {
+        "low": 48,
+        "high": 34,
+        "matched": 16,
+        "other": 18,
+        "pooled": "816/37",
+        "within": "107/6",
+        "rate_gap": "-14/39",
+        "between": "-937/222",
+        "pooled_residual": "-224/37",
+        "within_residual": "-11/6",
+        "fixed_matches": 16,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 9,
+        "limits": [
+          16,
+          20
+        ]
+      },
+      "net": 10,
+      "net_limits": {
+        "pooled": [
+          -32,
+          48
+        ],
+        "group": [
+          0,
+          35
+        ],
+        "endpoints": [
+          5,
+          24
+        ],
+        "common": [
+          10,
+          14
+        ]
+      },
+      "direct_share": "10/29",
+      "direct_share_range": [
+        "10/29",
+        "14/29"
+      ],
+      "full_rematching": {
+        "forward": {
+          "pooled": "257/31",
+          "within": "91/8"
+        },
+        "reverse": {
+          "pooled": "122/93",
+          "within": "1/8"
+        }
+      }
+    },
+    "skytrain7.native": {
+      "pairs": 186,
+      "common": 69,
+      "matrix": [
+        [
+          6,
+          0,
+          5,
+          2
+        ],
+        [
+          16,
+          12,
+          13,
+          5
+        ],
+        [
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          2,
+          1,
+          3,
+          1
+        ]
+      ],
+      "signed_change": 54,
+      "forward": {
+        "low": 46,
+        "high": 24,
+        "matched": 13,
+        "other": 11,
+        "pooled": "16",
+        "within": "79/6",
+        "rate_gap": "-9/46",
+        "between": "-17/6",
+        "pooled_residual": "-3",
+        "within_residual": "-1/6",
+        "fixed_matches": 12,
+        "variable_matches": 1,
+        "cases_in_variable_groups": 5,
+        "limits": [
+          12,
+          14
+        ]
+      },
+      "reverse": {
+        "low": 3,
+        "high": 13,
+        "matched": 0,
+        "other": 13,
+        "pooled": "13/23",
+        "within": "0",
+        "rate_gap": "-13/66",
+        "between": "-13/23",
+        "pooled_residual": "-13/23",
+        "within_residual": "0",
+        "fixed_matches": 0,
+        "variable_matches": 0,
+        "cases_in_variable_groups": 0,
+        "limits": [
+          0,
+          0
+        ]
+      },
+      "also_C": {
+        "low": 46,
+        "high": 8,
+        "matched": 5,
+        "other": 3,
+        "pooled": "16/3",
+        "within": "31/6",
+        "rate_gap": "-1/46",
+        "between": "-1/6",
+        "pooled_residual": "-1/3",
+        "within_residual": "-1/6",
+        "fixed_matches": 4,
+        "variable_matches": 1,
+        "cases_in_variable_groups": 5,
+        "limits": [
+          4,
+          6
+        ]
+      },
+      "any_M": {
+        "low": 46,
+        "high": 32,
+        "matched": 18,
+        "other": 14,
+        "pooled": "64/3",
+        "within": "55/3",
+        "rate_gap": "-5/23",
+        "between": "-3",
+        "pooled_residual": "-10/3",
+        "within_residual": "-1/3",
+        "fixed_matches": 16,
+        "variable_matches": 2,
+        "cases_in_variable_groups": 7,
+        "limits": [
+          17,
+          20
+        ]
+      },
+      "net": 13,
+      "net_limits": {
+        "pooled": [
+          -30,
+          48
+        ],
+        "group": [
+          -2,
+          32
+        ],
+        "endpoints": [
+          2,
+          25
+        ],
+        "common": [
+          12,
+          14
+        ]
+      },
+      "direct_share": "13/27",
+      "direct_share_range": [
+        "4/9",
+        "14/27"
+      ],
+      "full_rematching": {
+        "forward": {
+          "pooled": "240/31",
+          "within": "83/8"
+        },
+        "reverse": {
+          "pooled": "305/248",
+          "within": "3/8"
+        }
+      }
+    }
+  }
+}

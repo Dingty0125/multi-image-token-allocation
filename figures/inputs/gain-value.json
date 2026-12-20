@@ -1,0 +1,46 @@
+{
+  "evaluation": {
+    "high": [
+      64,
+      -42
+    ],
+    "low": [
+      -40,
+      -76
+    ],
+    "observed": [
+      14,
+      -58
+    ],
+    "pairs": 557,
+    "requests": 3132,
+    "support": {
+      "1": 2971,
+      "2": 146,
+      "3": 3,
+      "4": 12
+    }
+  },
+  "examples": {
+    "1": {
+      "high": "64",
+      "low": "-40",
+      "observed": "14"
+    },
+    "2": {
+      "high": "22",
+      "low": "-116",
+      "observed": "-44"
+    },
+    "3": {
+      "high": "-20",
+      "low": "-192",
+      "observed": "-102"
+    }
+  },
+  "tie": {
+    "high": "53/21",
+    "observed": "36/29"
+  },
+  "weight_on_prediction": 288
+}

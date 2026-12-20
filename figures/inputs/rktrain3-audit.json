@@ -1,0 +1,14 @@
+{
+  "key": "rktrain3",
+  "files": 188,
+  "blocks": 186,
+  "questions": 1488,
+  "anchors": 36,
+  "seconds": 2267.6923358226195,
+  "equal_signal": 0,
+  "hits": 1472,
+  "kv_total": 42456711168,
+  "banks": 1488,
+  "generations": 72912,
+  "capped": 52
+}

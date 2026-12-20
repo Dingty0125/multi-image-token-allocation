@@ -1,0 +1,1678 @@
+{
+  "eq:arms": [
+    "2",
+    2
+  ],
+  "eq:boot": [
+    "9",
+    13
+  ],
+  "eq:capacity": [
+    "18",
+    50
+  ],
+  "eq:factor-range": [
+    "26",
+    118
+  ],
+  "eq:fetch-partition": [
+    "24",
+    71
+  ],
+  "eq:force": [
+    "7",
+    8
+  ],
+  "eq:gain": [
+    "3",
+    3
+  ],
+  "eq:inside": [
+    "5",
+    6
+  ],
+  "eq:lower": [
+    "13",
+    20
+  ],
+  "eq:offset": [
+    "1",
+    2
+  ],
+  "eq:once": [
+    "23",
+    56
+  ],
+  "eq:outside": [
+    "6",
+    6
+  ],
+  "eq:partial-envelope": [
+    "27",
+    134
+  ],
+  "eq:signed": [
+    "4",
+    3
+  ],
+  "eq:site-order": [
+    "25",
+    80
+  ],
+  "fig:control": [
+    "1",
+    1
+  ],
+  "fig:fetch-layout": [
+    "6",
+    71
+  ],
+  "fig:membership": [
+    "3",
+    8
+  ],
+  "fig:onset": [
+    "7",
+    81
+  ],
+  "fig:orientations": [
+    "5",
+    68
+  ],
+  "fig:prefix": [
+    "4",
+    61
+  ],
+  "fig:query-roles": [
+    "8",
+    103
+  ],
+  "fig:suffix-menu": [
+    "10",
+    155
+  ],
+  "fig:target-pairs": [
+    "9",
+    135
+  ],
+  "fig:width": [
+    "2",
+    7
+  ],
+  "sec:access": [
+    "G.2",
+    47
+  ],
+  "sec:additional": [
+    "6",
+    8
+  ],
+  "sec:agreement": [
+    "R",
+    130
+  ],
+  "sec:agreement-summary": [
+    "R.2",
+    131
+  ],
+  "sec:aligned-policy": [
+    "Z.1",
+    164
+  ],
+  "sec:alignment": [
+    "I",
+    54
+  ],
+  "sec:anchor-coverage": [
+    "O.2",
+    110
+  ],
+  "sec:anchor-screen": [
+    "O.3",
+    111
+  ],
+  "sec:anchor-words": [
+    "O.1",
+    109
+  ],
+  "sec:choices": [
+    "E",
+    31
+  ],
+  "sec:complete": [
+    "V",
+    142
+  ],
+  "sec:complete-anchor": [
+    "V.2",
+    144
+  ],
+  "sec:complete-value": [
+    "V.1",
+    144
+  ],
+  "sec:conclusion": [
+    "7",
+    8
+  ],
+  "sec:controls": [
+    "3",
+    2
+  ],
+  "sec:credit": [
+    "I.5",
+    56
+  ],
+  "sec:credit-scale": [
+    "Z.9",
+    172
+  ],
+  "sec:directional-overlap": [
+    "Z.11",
+    174
+  ],
+  "sec:dose-tests": [
+    "Z.19",
+    184
+  ],
+  "sec:equal-sources": [
+    "K.8",
+    69
+  ],
+  "sec:erasure": [
+    "U",
+    140
+  ],
+  "sec:erasure-opposite": [
+    "U.2",
+    141
+  ],
+  "sec:error-sets": [
+    "Y.3",
+    161
+  ],
+  "sec:existing-cache": [
+    "4.1",
+    3
+  ],
+  "sec:extended-menu": [
+    "Z.17",
+    182
+  ],
+  "sec:factor": [
+    "P",
+    112
+  ],
+  "sec:factor-alone": [
+    "P.4",
+    113
+  ],
+  "sec:factor-balancing": [
+    "P.6",
+    116
+  ],
+  "sec:factor-compute": [
+    "P.2",
+    112
+  ],
+  "sec:factor-cost": [
+    "P.9",
+    119
+  ],
+  "sec:factor-design": [
+    "P.1",
+    112
+  ],
+  "sec:factor-main": [
+    "4.3",
+    5
+  ],
+  "sec:factor-marginal": [
+    "P.8",
+    118
+  ],
+  "sec:factor-needed": [
+    "P.5",
+    115
+  ],
+  "sec:factor-screen": [
+    "P.7",
+    117
+  ],
+  "sec:factor-test": [
+    "P.3",
+    113
+  ],
+  "sec:feature-copies": [
+    "K.6",
+    67
+  ],
+  "sec:fetch": [
+    "L",
+    70
+  ],
+  "sec:fetch-arms": [
+    "L.2",
+    70
+  ],
+  "sec:fetch-checked": [
+    "L.4",
+    72
+  ],
+  "sec:fetch-effects": [
+    "L.3",
+    71
+  ],
+  "sec:fetch-inputs": [
+    "L.1",
+    70
+  ],
+  "sec:fixed-anchors": [
+    "O",
+    109
+  ],
+  "sec:force-proof": [
+    "H.2",
+    49
+  ],
+  "sec:hard-joint": [
+    "Z.4",
+    167
+  ],
+  "sec:hard-page": [
+    "Z.3",
+    166
+  ],
+  "sec:hard-photo": [
+    "Z.2",
+    165
+  ],
+  "sec:hint": [
+    "Q",
+    120
+  ],
+  "sec:hint-design": [
+    "Q.1",
+    120
+  ],
+  "sec:hint-fixed": [
+    "Q.5",
+    124
+  ],
+  "sec:hint-inference": [
+    "Q.2",
+    121
+  ],
+  "sec:hint-results": [
+    "Q.3",
+    122
+  ],
+  "sec:hint-transition": [
+    "Q.4",
+    123
+  ],
+  "sec:history": [
+    "K",
+    59
+  ],
+  "sec:history-arithmetic": [
+    "K.2",
+    60
+  ],
+  "sec:history-design": [
+    "K.1",
+    59
+  ],
+  "sec:history-findings": [
+    "K.4",
+    62
+  ],
+  "sec:history-tests": [
+    "K.3",
+    60
+  ],
+  "sec:hybrid": [
+    "F.1",
+    45
+  ],
+  "sec:information": [
+    "C",
+    20
+  ],
+  "sec:integer": [
+    "J",
+    56
+  ],
+  "sec:intro": [
+    "1",
+    1
+  ],
+  "sec:item-groups": [
+    "K.5",
+    66
+  ],
+  "sec:levels": [
+    "B",
+    13
+  ],
+  "sec:matched": [
+    "D",
+    21
+  ],
+  "sec:matched-dose": [
+    "Z.18",
+    183
+  ],
+  "sec:matched-s": [
+    "Z",
+    162
+  ],
+  "sec:membership": [
+    "H",
+    49
+  ],
+  "sec:missed-credit": [
+    "L.5",
+    75
+  ],
+  "sec:movement": [
+    "M.10",
+    100
+  ],
+  "sec:neutral-pages": [
+    "W",
+    145
+  ],
+  "sec:onset": [
+    "M",
+    77
+  ],
+  "sec:onset-competitors": [
+    "M.7",
+    84
+  ],
+  "sec:onset-exact": [
+    "M.4",
+    81
+  ],
+  "sec:onset-loss": [
+    "M.6",
+    83
+  ],
+  "sec:onset-measured": [
+    "M.5",
+    82
+  ],
+  "sec:onset-native": [
+    "M.1",
+    77
+  ],
+  "sec:onset-order": [
+    "M.3",
+    79
+  ],
+  "sec:onset-votes": [
+    "M.2",
+    78
+  ],
+  "sec:opposed": [
+    "D.4",
+    22
+  ],
+  "sec:ordinary": [
+    "Z.15",
+    179
+  ],
+  "sec:page-decomposition": [
+    "Z.16",
+    181
+  ],
+  "sec:page-onset": [
+    "M.8",
+    89
+  ],
+  "sec:page-suffix": [
+    "Z.14",
+    177
+  ],
+  "sec:partial-scale": [
+    "S.1",
+    134
+  ],
+  "sec:partial-schedule": [
+    "S",
+    134
+  ],
+  "sec:photo-match": [
+    "M.9",
+    94
+  ],
+  "sec:pool": [
+    "R.4",
+    133
+  ],
+  "sec:prefix-pairing": [
+    "N",
+    107
+  ],
+  "sec:preview-mix": [
+    "Z.10",
+    173
+  ],
+  "sec:prices": [
+    "Z.13",
+    176
+  ],
+  "sec:protected": [
+    "Z.12",
+    175
+  ],
+  "sec:protocol": [
+    "A",
+    11
+  ],
+  "sec:receipt-main": [
+    "4.5",
+    6
+  ],
+  "sec:recovery": [
+    "4",
+    3
+  ],
+  "sec:related": [
+    "2",
+    2
+  ],
+  "sec:rematching": [
+    "D.5",
+    30
+  ],
+  "sec:reproduce": [
+    "G",
+    46
+  ],
+  "sec:retrieved-controls": [
+    "L.6",
+    76
+  ],
+  "sec:reuse": [
+    "F",
+    42
+  ],
+  "sec:roles": [
+    "M.12",
+    102
+  ],
+  "sec:roles-identify": [
+    "M.11",
+    102
+  ],
+  "sec:signs": [
+    "B.3",
+    14
+  ],
+  "sec:site-credit": [
+    "Z.7",
+    170
+  ],
+  "sec:site-margins": [
+    "Z.8",
+    171
+  ],
+  "sec:source-roles": [
+    "K.7",
+    68
+  ],
+  "sec:split-interaction": [
+    "Z.6",
+    169
+  ],
+  "sec:split-weights": [
+    "Z.5",
+    168
+  ],
+  "sec:suffix-calibration": [
+    "Y.1",
+    157
+  ],
+  "sec:suffix-menu": [
+    "Y",
+    155
+  ],
+  "sec:suffix-odds": [
+    "Y.2",
+    160
+  ],
+  "sec:target": [
+    "T",
+    135
+  ],
+  "sec:target-cross": [
+    "T.3",
+    138
+  ],
+  "sec:target-main": [
+    "4.4",
+    6
+  ],
+  "sec:target-resampling": [
+    "T.4",
+    139
+  ],
+  "sec:visibility": [
+    "X",
+    148
+  ],
+  "sec:visibility-integration": [
+    "X.3",
+    153
+  ],
+  "sec:visibility-limits": [
+    "X.1",
+    150
+  ],
+  "sec:visibility-mixture": [
+    "X.2",
+    152
+  ],
+  "sec:visibility-tree": [
+    "X.4",
+    154
+  ],
+  "sec:width": [
+    "5",
+    6
+  ],
+  "sec:worked": [
+    "G.1",
+    46
+  ],
+  "tab:access": [
+    "S58",
+    48
+  ],
+  "tab:agreement-bounds": [
+    "S177",
+    131
+  ],
+  "tab:agreement-flags": [
+    "S178",
+    132
+  ],
+  "tab:agreement-levels": [
+    "S175",
+    130
+  ],
+  "tab:agreement-margins": [
+    "S176",
+    131
+  ],
+  "tab:aligned-policy-counts": [
+    "S232",
+    164
+  ],
+  "tab:aligned-policy-family": [
+    "S233",
+    164
+  ],
+  "tab:anchor-cases": [
+    "S146",
+    110
+  ],
+  "tab:anchor-main": [
+    "S148",
+    111
+  ],
+  "tab:anchor-missing": [
+    "S145",
+    109
+  ],
+  "tab:anchor-reverse": [
+    "S147",
+    111
+  ],
+  "tab:assignment": [
+    "S40",
+    36
+  ],
+  "tab:block-time": [
+    "S57",
+    47
+  ],
+  "tab:borrow-levels": [
+    "S49",
+    43
+  ],
+  "tab:borrow-outside": [
+    "S51",
+    43
+  ],
+  "tab:borrow-share": [
+    "S52",
+    44
+  ],
+  "tab:borrow-uniform": [
+    "S50",
+    43
+  ],
+  "tab:cache-actions": [
+    "1",
+    4
+  ],
+  "tab:change": [
+    "10",
+    7
+  ],
+  "tab:completion": [
+    "9",
+    6
+  ],
+  "tab:credit-scale-grid": [
+    "S246",
+    172
+  ],
+  "tab:credit-turnover": [
+    "S70",
+    58
+  ],
+  "tab:decomposed-levels": [
+    "S258",
+    181
+  ],
+  "tab:decomposed-tests": [
+    "S260",
+    182
+  ],
+  "tab:dose-levels": [
+    "S261",
+    183
+  ],
+  "tab:dose-tests": [
+    "S262",
+    184
+  ],
+  "tab:eight-choices": [
+    "S193",
+    143
+  ],
+  "tab:eight-family": [
+    "S191",
+    142
+  ],
+  "tab:eight-frontier": [
+    "S194",
+    144
+  ],
+  "tab:eight-mix": [
+    "S195",
+    144
+  ],
+  "tab:eight-neutral": [
+    "S198",
+    145
+  ],
+  "tab:eight-prefix": [
+    "S192",
+    142
+  ],
+  "tab:eight-shift": [
+    "S196",
+    144
+  ],
+  "tab:equal-stages": [
+    "S84",
+    69
+  ],
+  "tab:erasure-levels": [
+    "S188",
+    140
+  ],
+  "tab:erasure-nets": [
+    "S189",
+    140
+  ],
+  "tab:erasure-opposite": [
+    "S190",
+    141
+  ],
+  "tab:error-contrasts": [
+    "S225",
+    161
+  ],
+  "tab:error-main": [
+    "7",
+    5
+  ],
+  "tab:error-signs": [
+    "S226",
+    161
+  ],
+  "tab:factor-balance": [
+    "S154",
+    116
+  ],
+  "tab:factor-cells": [
+    "S150",
+    114
+  ],
+  "tab:factor-cost": [
+    "S159",
+    119
+  ],
+  "tab:factor-effects": [
+    "S160",
+    119
+  ],
+  "tab:factor-grid": [
+    "S153",
+    115
+  ],
+  "tab:factor-main": [
+    "6",
+    5
+  ],
+  "tab:factor-margins": [
+    "S158",
+    118
+  ],
+  "tab:factor-omit": [
+    "S152",
+    115
+  ],
+  "tab:factor-profiles": [
+    "S156",
+    117
+  ],
+  "tab:factor-screen": [
+    "S157",
+    117
+  ],
+  "tab:factor-sets": [
+    "S155",
+    116
+  ],
+  "tab:factor-slices": [
+    "S151",
+    114
+  ],
+  "tab:factor-tests": [
+    "S149",
+    114
+  ],
+  "tab:feature-mirror": [
+    "S83",
+    68
+  ],
+  "tab:feature-strings": [
+    "S81",
+    67
+  ],
+  "tab:feature-width": [
+    "S82",
+    67
+  ],
+  "tab:fixed-query": [
+    "5",
+    5
+  ],
+  "tab:forced": [
+    "S59",
+    50
+  ],
+  "tab:hard-page-family": [
+    "S240",
+    167
+  ],
+  "tab:hard-page-flags": [
+    "S238",
+    166
+  ],
+  "tab:hard-page-forfeits": [
+    "S239",
+    166
+  ],
+  "tab:hard-page-levels": [
+    "S237",
+    166
+  ],
+  "tab:hard-photo-counts": [
+    "S234",
+    165
+  ],
+  "tab:hard-photo-family": [
+    "S236",
+    165
+  ],
+  "tab:hard-photo-sets": [
+    "S235",
+    165
+  ],
+  "tab:hint-all": [
+    "S170",
+    125
+  ],
+  "tab:hint-command": [
+    "S161",
+    120
+  ],
+  "tab:hint-flags": [
+    "S162",
+    121
+  ],
+  "tab:hint-flow": [
+    "S167",
+    123
+  ],
+  "tab:hint-gains": [
+    "S171",
+    126
+  ],
+  "tab:hint-levels": [
+    "S164",
+    122
+  ],
+  "tab:hint-losses": [
+    "S174",
+    129
+  ],
+  "tab:hint-net-all": [
+    "S172",
+    127
+  ],
+  "tab:hint-net-gains": [
+    "S173",
+    128
+  ],
+  "tab:hint-shifts": [
+    "S165",
+    123
+  ],
+  "tab:hint-tests": [
+    "S163",
+    122
+  ],
+  "tab:hint-turnover": [
+    "S166",
+    123
+  ],
+  "tab:history-conjunctions": [
+    "S79",
+    65
+  ],
+  "tab:history-discrepancy": [
+    "S74",
+    63
+  ],
+  "tab:history-effects": [
+    "S72",
+    63
+  ],
+  "tab:history-levels": [
+    "S75",
+    64
+  ],
+  "tab:history-origins": [
+    "S76",
+    64
+  ],
+  "tab:history-paths": [
+    "S77",
+    65
+  ],
+  "tab:history-probes": [
+    "S78",
+    65
+  ],
+  "tab:history-repeats": [
+    "S73",
+    63
+  ],
+  "tab:hybrid-levels": [
+    "S55",
+    45
+  ],
+  "tab:hybrid-tests": [
+    "S56",
+    45
+  ],
+  "tab:integer": [
+    "S71",
+    58
+  ],
+  "tab:item-groups": [
+    "S80",
+    66
+  ],
+  "tab:layout-drift": [
+    "S19",
+    26
+  ],
+  "tab:layout-grade": [
+    "S18",
+    26
+  ],
+  "tab:layout-ranges": [
+    "S16",
+    25
+  ],
+  "tab:levels-exact": [
+    "S5",
+    16
+  ],
+  "tab:levels-score": [
+    "S4",
+    15
+  ],
+  "tab:limits-pair": [
+    "S66",
+    53
+  ],
+  "tab:limits-pool": [
+    "S65",
+    53
+  ],
+  "tab:links": [
+    "S14",
+    24
+  ],
+  "tab:margins": [
+    "S13",
+    24
+  ],
+  "tab:mass-calibrate": [
+    "S215",
+    157
+  ],
+  "tab:mass-changes": [
+    "S223",
+    159
+  ],
+  "tab:mass-delete": [
+    "S221",
+    158
+  ],
+  "tab:mass-direction": [
+    "S219",
+    158
+  ],
+  "tab:mass-family": [
+    "S216",
+    157
+  ],
+  "tab:mass-flag": [
+    "S222",
+    159
+  ],
+  "tab:mass-leave": [
+    "S217",
+    157
+  ],
+  "tab:mass-limits": [
+    "S220",
+    158
+  ],
+  "tab:mass-nested": [
+    "S224",
+    160
+  ],
+  "tab:mass-overlap": [
+    "S218",
+    157
+  ],
+  "tab:mass-panels": [
+    "S213",
+    156
+  ],
+  "tab:mass-pool": [
+    "S214",
+    156
+  ],
+  "tab:matched-s-any": [
+    "S231",
+    163
+  ],
+  "tab:matched-s-counts": [
+    "S227",
+    162
+  ],
+  "tab:matched-s-family": [
+    "S229",
+    163
+  ],
+  "tab:matched-s-main": [
+    "8",
+    5
+  ],
+  "tab:matched-s-other": [
+    "S230",
+    163
+  ],
+  "tab:matched-s-sets": [
+    "S228",
+    162
+  ],
+  "tab:menu-answers": [
+    "S20",
+    26
+  ],
+  "tab:missed-credit": [
+    "S91",
+    75
+  ],
+  "tab:movement-groups": [
+    "S136",
+    101
+  ],
+  "tab:movement-total": [
+    "S135",
+    101
+  ],
+  "tab:neutral-grades": [
+    "S202",
+    147
+  ],
+  "tab:neutral-levels": [
+    "S197",
+    145
+  ],
+  "tab:neutral-marks": [
+    "S200",
+    147
+  ],
+  "tab:neutral-tests": [
+    "S199",
+    146
+  ],
+  "tab:neutral-traces": [
+    "S201",
+    147
+  ],
+  "tab:onset-added": [
+    "S109",
+    87
+  ],
+  "tab:onset-cells": [
+    "S105",
+    86
+  ],
+  "tab:onset-changes": [
+    "S108",
+    87
+  ],
+  "tab:onset-cohort": [
+    "S103",
+    85
+  ],
+  "tab:onset-competitor-counts": [
+    "S111",
+    88
+  ],
+  "tab:onset-competitor-votes": [
+    "S112",
+    89
+  ],
+  "tab:onset-competitors": [
+    "S110",
+    88
+  ],
+  "tab:onset-contrasts": [
+    "S107",
+    87
+  ],
+  "tab:onset-displays": [
+    "S97",
+    79
+  ],
+  "tab:onset-exact": [
+    "S102",
+    81
+  ],
+  "tab:onset-links": [
+    "S106",
+    86
+  ],
+  "tab:onset-matrix": [
+    "S95",
+    78
+  ],
+  "tab:onset-native": [
+    "S94",
+    78
+  ],
+  "tab:onset-native-flags": [
+    "S96",
+    79
+  ],
+  "tab:onset-order": [
+    "S101",
+    81
+  ],
+  "tab:onset-panel": [
+    "S104",
+    85
+  ],
+  "tab:onset-rules": [
+    "S100",
+    81
+  ],
+  "tab:onset-vote-limits": [
+    "S99",
+    80
+  ],
+  "tab:onset-votes": [
+    "S98",
+    80
+  ],
+  "tab:opponents": [
+    "S23",
+    28
+  ],
+  "tab:ordinary-levels": [
+    "S256",
+    179
+  ],
+  "tab:ordinary-tests": [
+    "S257",
+    180
+  ],
+  "tab:page-onset-bounds": [
+    "S118",
+    92
+  ],
+  "tab:page-onset-drift": [
+    "S120",
+    93
+  ],
+  "tab:page-onset-flags": [
+    "S119",
+    93
+  ],
+  "tab:page-onset-flow": [
+    "S115",
+    91
+  ],
+  "tab:page-onset-matrix": [
+    "S114",
+    91
+  ],
+  "tab:page-onset-overall": [
+    "S116",
+    92
+  ],
+  "tab:page-onset-primary": [
+    "S113",
+    91
+  ],
+  "tab:page-onset-sets": [
+    "S117",
+    92
+  ],
+  "tab:page-period": [
+    "S121",
+    93
+  ],
+  "tab:pair-controls": [
+    "S54",
+    44
+  ],
+  "tab:pair-levels": [
+    "S53",
+    44
+  ],
+  "tab:paired-starts": [
+    "3",
+    4
+  ],
+  "tab:panels": [
+    "S1",
+    11
+  ],
+  "tab:partial-schedule": [
+    "S181",
+    134
+  ],
+  "tab:photo-complements-counts": [
+    "S132",
+    99
+  ],
+  "tab:photo-complements-flags": [
+    "S134",
+    99
+  ],
+  "tab:photo-complements-moves": [
+    "S133",
+    99
+  ],
+  "tab:photo-match-counts": [
+    "S123",
+    96
+  ],
+  "tab:photo-match-display": [
+    "S126",
+    97
+  ],
+  "tab:photo-match-execution": [
+    "S129",
+    98
+  ],
+  "tab:photo-match-flags": [
+    "S130",
+    98
+  ],
+  "tab:photo-match-flow": [
+    "S125",
+    96
+  ],
+  "tab:photo-match-matrix": [
+    "S124",
+    96
+  ],
+  "tab:photo-match-members": [
+    "S128",
+    97
+  ],
+  "tab:photo-match-preview": [
+    "S127",
+    97
+  ],
+  "tab:photo-match-primary": [
+    "S122",
+    96
+  ],
+  "tab:photo-match-votes": [
+    "S131",
+    98
+  ],
+  "tab:pool-losses": [
+    "S180",
+    133
+  ],
+  "tab:pool-order": [
+    "S179",
+    133
+  ],
+  "tab:prefix-pair-limits": [
+    "S144",
+    108
+  ],
+  "tab:prefix-pairs": [
+    "S143",
+    107
+  ],
+  "tab:prefix-pairs-main": [
+    "4",
+    4
+  ],
+  "tab:preview-mix-limits": [
+    "S248",
+    173
+  ],
+  "tab:preview-mix-parts": [
+    "S247",
+    173
+  ],
+  "tab:price-decisions": [
+    "S252",
+    176
+  ],
+  "tab:price-lines": [
+    "S251",
+    176
+  ],
+  "tab:protected-cells": [
+    "S249",
+    175
+  ],
+  "tab:protected-tests": [
+    "S250",
+    175
+  ],
+  "tab:quota-levels": [
+    "S253",
+    177
+  ],
+  "tab:quota-other": [
+    "S255",
+    178
+  ],
+  "tab:quota-tests": [
+    "S254",
+    177
+  ],
+  "tab:rank-a": [
+    "S39",
+    36
+  ],
+  "tab:rank-counts-exact": [
+    "S43",
+    38
+  ],
+  "tab:rank-counts-score": [
+    "S41",
+    37
+  ],
+  "tab:rank-delta": [
+    "S46",
+    40
+  ],
+  "tab:rank-development": [
+    "S38",
+    36
+  ],
+  "tab:rank-h": [
+    "S45",
+    39
+  ],
+  "tab:rank-links-exact": [
+    "S44",
+    38
+  ],
+  "tab:rank-links-score": [
+    "S42",
+    37
+  ],
+  "tab:rank-parts": [
+    "S47",
+    41
+  ],
+  "tab:rank-swap": [
+    "S48",
+    41
+  ],
+  "tab:reader-actions": [
+    "S87",
+    73
+  ],
+  "tab:reader-coverage": [
+    "S88",
+    74
+  ],
+  "tab:reader-effects": [
+    "S86",
+    73
+  ],
+  "tab:reader-main": [
+    "S85",
+    72
+  ],
+  "tab:reader-shared": [
+    "S90",
+    74
+  ],
+  "tab:reader-slices": [
+    "S89",
+    74
+  ],
+  "tab:receipt-changes": [
+    "S22",
+    27
+  ],
+  "tab:receipt-levels": [
+    "S21",
+    27
+  ],
+  "tab:recipes": [
+    "S2",
+    12
+  ],
+  "tab:release-mass": [
+    "S68",
+    55
+  ],
+  "tab:release-sharp": [
+    "S69",
+    57
+  ],
+  "tab:release-sign": [
+    "S67",
+    54
+  ],
+  "tab:rematching": [
+    "S27",
+    30
+  ],
+  "tab:retrieved-limits": [
+    "S93",
+    76
+  ],
+  "tab:retrieved-scores": [
+    "S92",
+    76
+  ],
+  "tab:reversed-menus": [
+    "S25",
+    29
+  ],
+  "tab:reversed-paths": [
+    "S26",
+    29
+  ],
+  "tab:reversed-receipts": [
+    "S24",
+    29
+  ],
+  "tab:role-cells": [
+    "S139",
+    105
+  ],
+  "tab:role-contrast": [
+    "S137",
+    104
+  ],
+  "tab:role-drift": [
+    "S141",
+    106
+  ],
+  "tab:role-free": [
+    "S138",
+    104
+  ],
+  "tab:rr-change": [
+    "S63",
+    52
+  ],
+  "tab:rr-counts": [
+    "S60",
+    51
+  ],
+  "tab:rr-free": [
+    "S64",
+    52
+  ],
+  "tab:rr-level": [
+    "S62",
+    51
+  ],
+  "tab:rr-link": [
+    "S61",
+    51
+  ],
+  "tab:same-query": [
+    "S142",
+    106
+  ],
+  "tab:single-budget": [
+    "S36",
+    35
+  ],
+  "tab:single-cost": [
+    "S32",
+    34
+  ],
+  "tab:single-drift": [
+    "S33",
+    34
+  ],
+  "tab:single-gaps": [
+    "S30",
+    33
+  ],
+  "tab:single-max": [
+    "S34",
+    35
+  ],
+  "tab:single-mean": [
+    "S29",
+    33
+  ],
+  "tab:single-onset": [
+    "S35",
+    35
+  ],
+  "tab:single-plain": [
+    "S31",
+    34
+  ],
+  "tab:single-price": [
+    "S28",
+    33
+  ],
+  "tab:single-time": [
+    "S37",
+    35
+  ],
+  "tab:site-credit-family": [
+    "S245",
+    170
+  ],
+  "tab:site-credit-levels": [
+    "S244",
+    170
+  ],
+  "tab:site-credit-main": [
+    "2",
+    4
+  ],
+  "tab:split-weights-counts": [
+    "S241",
+    168
+  ],
+  "tab:split-weights-family": [
+    "S243",
+    169
+  ],
+  "tab:split-weights-main": [
+    "S259",
+    181
+  ],
+  "tab:split-weights-sets": [
+    "S242",
+    168
+  ],
+  "tab:switch": [
+    "S11",
+    21
+  ],
+  "tab:target-criteria": [
+    "S182",
+    135
+  ],
+  "tab:target-crossing": [
+    "S186",
+    138
+  ],
+  "tab:target-ranges": [
+    "S185",
+    137
+  ],
+  "tab:target-replay": [
+    "S184",
+    137
+  ],
+  "tab:target-resampling": [
+    "S187",
+    139
+  ],
+  "tab:target-versions": [
+    "S183",
+    136
+  ],
+  "tab:trace-classes": [
+    "S17",
+    25
+  ],
+  "tab:transfer-all": [
+    "S168",
+    124
+  ],
+  "tab:transfer-limits": [
+    "S169",
+    124
+  ],
+  "tab:transitions": [
+    "S15",
+    25
+  ],
+  "tab:visibility-break": [
+    "S208",
+    151
+  ],
+  "tab:visibility-edges": [
+    "S212",
+    154
+  ],
+  "tab:visibility-frequency": [
+    "S211",
+    153
+  ],
+  "tab:visibility-joint": [
+    "S206",
+    149
+  ],
+  "tab:visibility-letters": [
+    "S203",
+    148
+  ],
+  "tab:visibility-matrix": [
+    "S204",
+    148
+  ],
+  "tab:visibility-mixture": [
+    "S210",
+    152
+  ],
+  "tab:visibility-pieces": [
+    "S209",
+    151
+  ],
+  "tab:visibility-sets": [
+    "S205",
+    149
+  ],
+  "tab:visibility-tests": [
+    "S207",
+    150
+  ],
+  "tab:visible-weights": [
+    "S140",
+    105
+  ],
+  "tab:width-adjacent": [
+    "S8",
+    18
+  ],
+  "tab:width-bases": [
+    "S6",
+    17
+  ],
+  "tab:width-flags": [
+    "S3",
+    14
+  ],
+  "tab:width-limits": [
+    "S9",
+    18
+  ],
+  "tab:width-shifts": [
+    "S7",
+    17
+  ],
+  "tab:width-signs": [
+    "S10",
+    19
+  ],
+  "tab:witness": [
+    "S12",
+    23
+  ]
+}

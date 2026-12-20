@@ -1,0 +1,19 @@
+\begingroup
+\small
+\setlength{\tabcolsep}{3.97pt}
+\renewcommand{\arraystretch}{1.055}
+\begin{tabular}{@{}lrrrrrrrrrrrrr@{}}
+\toprule
+ & \multicolumn{4}{c}{Requests and flags} & \multicolumn{3}{c}{Gains} & \multicolumn{3}{c}{Missed by Any} & \multicolumn{3}{c}{101 minus Any on gains} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-8}\cmidrule(lr){9-11}\cmidrule(lr){12-14}
+Panel & All & Err. & Rows & Calls & $g$ & Err. & Recount & $n$ & Frozen & Recount & Net & Frozen & Recount \\
+\midrule
+Familiar & 1088 & 58 & 158 & 227 & 131 & 3 & $[123,148]$ & 13 & $[13,16]$ & $[13,19]$ & $+6$ & $[5,10]$ & $[0,11]$ \\
+Single & 628 & 42 & 103 & 142 & 87 & 0 & $[86,99]$ & 15 & $[12,16]$ & $[12,18]$ & $+10$ & $[7,12]$ & $[4,12]$ \\
+Two cues & 1808 & 50 & 301 & 436 & 226 & 0 & $[206,242]$ & 50 & $[39,50]$ & $[37,55]$ & $+26$ & $[10,30]$ & $[7,36]$ \\
+U & 696 & 16 & 135 & 208 & 78 & 1 & $[70,93]$ & 11 & $[9,11]$ & $[8,19]$ & $+2$ & $[0,4]$ & $[-9,9]$ \\
+Eval. & 3132 & 108 & 539 & 786 & 391 & 1 & $[362,434]$ & 76 & $[60,77]$ & $[57,92]$ & $+38$ & $[17,46]$ & $[2,57]$ \\
+All & 4220 & 166 & 697 & 1013 & 522 & 4 & $[485,582]$ & 89 & $[73,93]$ & $[70,111]$ & $+44$ & $[22,56]$ & $[2,68]$ \\
+\bottomrule
+\end{tabular}
+\endgroup

@@ -1,0 +1,24 @@
+# Which gains are shared across visual budgets?
+
+Run `python -m analysis.rank_recovery` for the complete table. To analyze freshly graded files, append `--data work/graded`. Regenerate the three relevant banks following [encoding](ENCODING.md), [priority assignments](MIXED.md) and [question order](ORDER_CONTROL.md). The analysis joins identical ordered sets of 1,488 original questions by group, display, prompt, annotated side, predicted side and equal-reference flag. The grading programs check image, prompt, user text, packing and references against the raw records. The analysis files contain anonymized decisions and grades. They retain all 16 wrong choices and all equal-reference questions. W questions have no corresponding split intervention.
+
+## Estimand
+
+The joint visual pass and split-prefix reader use SS for saliency on both receipts, GG for spatial coverage and RR for the equation-based adaptation to relevance, correspondence and representativeness. The 3B selector is unchanged. Changing the ranking changes the measured support and the baseline. Even RR balance uses text. S and G use a separate measurement bank from R. No comparison isolates a single term in a ranking formula. The equations and priority rules, the two amended 7B development checks and the scope of ordinary-path comparisons are in the linked protocols.
+
+For each ranking and setting, let B be balanced success, M the success after changing only nominal totals on fixed sites, C the success after changing only counts while preserving equal nominal totals, and O the success after changing both. Compare 96 sites under fixed totals (f1) and native totals (n1) with the common 384-site endpoint (n4). For a gain indicator g=(1−B)O and d=M−C, the signed contribution per request is h=gd. M assigns seven eighths of the nominal total to the predicted side with half the retained sites. C assigns half the nominal total to that side with seven eighths of the sites. A positive contribution favors M. The column h in each level is the sum. The column r divides that sum by the number of gains when defined. Report H, the sum divided by 1,488, along with all four outcomes on gains. All terms use the chosen grading rule throughout.
+
+For each schedule, the signed change is h at high minus h at low. Split it into the following contributions, with the full denominator for each.
+
+* Shared gains contribute the change in d times the product of both gain indicators.
+* New gains contribute h at high and departing gains contribute minus h at low.
+
+An exclusive C to exclusive M switch contributes two signed units. The reverse contributes minus two. A transition involving a neutral outcome can add or subtract one. Between rankings, subtract the two signed changes and their respective components. Each ranking has its own shared gains. Also report the difference restricted to requests that **both** rankings gain at **both** endpoints and its complement. The latter may include changes within a ranking's own shared gains. A zero sum on the intersection can conceal opposing changes.
+
+## Uncertainty
+
+The three estimates RR, RR minus SS and RR minus GG each contribute three H levels, two changes and four change components per reader. One retrospective family contains 54 terms across the two readers. Repeat the family separately for trimmed case-insensitive string matching. Draw 100,000 resamples of 186 complete eight-request groups with replacement using PCG64 and seed 261339 for each grade. Divide each centered deviation by the population standard deviation of group means divided by the square root of 186. Use the inverted empirical 95th percentile of the maximum absolute standardized deviation across nonconstant columns. Show constants without an interval. The standalone SS and GG estimates retain their earlier family. Coverage does not extend across the two families, grades or sequence of exploratory choices.
+
+For the 30 levels and changes, free each grade with a recorded any-step tie or cap to either value. Within each cell enumerate the feasible four-bit records, take both extremes and orient them according to the combined coefficient of that measurement. The selected calls used in different cells are distinct, even when the measured strings coincide. Use a single variable for each recorded call within a contrast. The resulting bounds hold for that finite table with predictions, unflagged calls, bank membership and execution path fixed. They are separate from the resampling intervals. Neither the common-gain intersection nor the normalized ratio is used for a separate inferential decision.
+
+Low-budget RR has very few successes on the original receipt task. Its common gains can be sparse. The table checks sensitivity to a complete priority rule on this panel and makes no prediction about a new selector or dataset.

@@ -1,0 +1,838 @@
+{
+  "score": {
+    "kheval3.native": {
+      "fixed": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.0974264705882353,
+        "upper": 0.0974264705882353,
+        "monotone_low": 0.0974264705882353,
+        "monotone_high": 0.0974264705882353
+      },
+      "caps": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.0974264705882353,
+        "upper": 0.0974264705882353,
+        "monotone_low": 0.0974264705882353,
+        "monotone_high": 0.0974264705882353
+      },
+      "first": {
+        "calls": 224,
+        "requests": 185,
+        "lower": 0.06341911764705882,
+        "upper": 0.13419117647058823,
+        "monotone_low": 0.06341911764705882,
+        "monotone_high": 0.13419117647058823
+      }
+    },
+    "kheval3.fixed": {
+      "fixed": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.11397058823529412,
+        "upper": 0.11397058823529412,
+        "monotone_low": 0.11397058823529412,
+        "monotone_high": 0.11397058823529412
+      },
+      "caps": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.11397058823529412,
+        "upper": 0.11397058823529412,
+        "monotone_low": 0.11397058823529412,
+        "monotone_high": 0.11397058823529412
+      },
+      "first": {
+        "calls": 187,
+        "requests": 159,
+        "lower": 0.09191176470588236,
+        "upper": 0.13878676470588236,
+        "monotone_low": 0.09191176470588236,
+        "monotone_high": 0.13878676470588236
+      }
+    },
+    "kheval7.native": {
+      "fixed": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.06893382352941177,
+        "upper": 0.06893382352941177,
+        "monotone_low": 0.06893382352941177,
+        "monotone_high": 0.06893382352941177
+      },
+      "caps": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.06893382352941177,
+        "upper": 0.06893382352941177,
+        "monotone_low": 0.06893382352941177,
+        "monotone_high": 0.06893382352941177
+      },
+      "first": {
+        "calls": 143,
+        "requests": 121,
+        "lower": 0.051470588235294115,
+        "upper": 0.08731617647058823,
+        "monotone_low": 0.051470588235294115,
+        "monotone_high": 0.08731617647058823
+      }
+    },
+    "kheval7.fixed": {
+      "fixed": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.06433823529411764,
+        "upper": 0.06433823529411764,
+        "monotone_low": 0.06433823529411764,
+        "monotone_high": 0.06433823529411764
+      },
+      "caps": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.06433823529411764,
+        "upper": 0.06433823529411764,
+        "monotone_low": 0.06433823529411764,
+        "monotone_high": 0.06433823529411764
+      },
+      "first": {
+        "calls": 129,
+        "requests": 109,
+        "lower": 0.05238970588235294,
+        "upper": 0.08363970588235294,
+        "monotone_low": 0.05238970588235294,
+        "monotone_high": 0.08363970588235294
+      }
+    },
+    "kceval3.native": {
+      "fixed": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.19791666666666666,
+        "upper": 0.19791666666666666,
+        "monotone_low": 0.19791666666666666,
+        "monotone_high": 0.19791666666666666
+      },
+      "caps": {
+        "calls": 3,
+        "requests": 3,
+        "lower": 0.19444444444444445,
+        "upper": 0.19791666666666666,
+        "monotone_low": 0.19444444444444445,
+        "monotone_high": 0.19791666666666666
+      },
+      "first": {
+        "calls": 48,
+        "requests": 43,
+        "lower": 0.14583333333333334,
+        "upper": 0.2152777777777778,
+        "monotone_low": 0.14583333333333334,
+        "monotone_high": 0.2152777777777778
+      }
+    },
+    "kceval3.fixed": {
+      "fixed": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.21180555555555555,
+        "upper": 0.21180555555555555,
+        "monotone_low": 0.21180555555555555,
+        "monotone_high": 0.21180555555555555
+      },
+      "caps": {
+        "calls": 29,
+        "requests": 13,
+        "lower": 0.1909722222222222,
+        "upper": 0.22916666666666666,
+        "monotone_low": 0.1909722222222222,
+        "monotone_high": 0.22916666666666666
+      },
+      "first": {
+        "calls": 72,
+        "requests": 54,
+        "lower": 0.13194444444444445,
+        "upper": 0.2326388888888889,
+        "monotone_low": 0.13194444444444445,
+        "monotone_high": 0.2326388888888889
+      }
+    },
+    "kceval7.native": {
+      "fixed": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.2152777777777778,
+        "upper": 0.2152777777777778,
+        "monotone_low": 0.2152777777777778,
+        "monotone_high": 0.2152777777777778
+      },
+      "caps": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.2152777777777778,
+        "upper": 0.2152777777777778,
+        "monotone_low": 0.2152777777777778,
+        "monotone_high": 0.2152777777777778
+      },
+      "first": {
+        "calls": 29,
+        "requests": 28,
+        "lower": 0.2013888888888889,
+        "upper": 0.21875,
+        "monotone_low": 0.2013888888888889,
+        "monotone_high": 0.21875
+      }
+    },
+    "kceval7.fixed": {
+      "fixed": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.1909722222222222,
+        "upper": 0.1909722222222222,
+        "monotone_low": 0.1909722222222222,
+        "monotone_high": 0.1909722222222222
+      },
+      "caps": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.1909722222222222,
+        "upper": 0.1909722222222222,
+        "monotone_low": 0.1909722222222222,
+        "monotone_high": 0.1909722222222222
+      },
+      "first": {
+        "calls": 35,
+        "requests": 32,
+        "lower": 0.1597222222222222,
+        "upper": 0.2013888888888889,
+        "monotone_low": 0.1597222222222222,
+        "monotone_high": 0.2013888888888889
+      }
+    },
+    "kdeval3.native": {
+      "fixed": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.08165717382362386,
+        "upper": 0.08165717382362386,
+        "monotone_low": 0.039043112428015524,
+        "monotone_high": 0.09763680914649973
+      },
+      "caps": {
+        "calls": 19,
+        "requests": 12,
+        "lower": 0.07707418455855367,
+        "upper": 0.08583511613561826,
+        "monotone_low": 0.03441883497136812,
+        "monotone_high": 0.10216474748946697
+      },
+      "first": {
+        "calls": 152,
+        "requests": 115,
+        "lower": 0.05225011971500471,
+        "upper": 0.102976547913596,
+        "monotone_low": 0.013630021986023345,
+        "monotone_high": 0.1201115566212472
+      }
+    },
+    "kdeval3.fixed": {
+      "fixed": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.0823150353777411,
+        "upper": 0.0823150353777411,
+        "monotone_low": 0.029192922571025258,
+        "monotone_high": 0.1019583923953186
+      },
+      "caps": {
+        "calls": 43,
+        "requests": 27,
+        "lower": 0.07226263505559125,
+        "upper": 0.08951086873878993,
+        "monotone_low": 0.019109428672502458,
+        "monotone_high": 0.10909916427597488
+      },
+      "first": {
+        "calls": 206,
+        "requests": 150,
+        "lower": 0.05454223723330958,
+        "upper": 0.10871650857440308,
+        "monotone_low": 0.004009002444908599,
+        "monotone_high": 0.12770199689614856
+      }
+    },
+    "kdeval7.native": {
+      "fixed": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.08111881877123708,
+        "upper": 0.08111881877123708,
+        "monotone_low": 0.047459684521908255,
+        "monotone_high": 0.09596029513574567
+      },
+      "caps": {
+        "calls": 10,
+        "requests": 7,
+        "lower": 0.08111881877123708,
+        "upper": 0.08160867867130567,
+        "monotone_low": 0.047459684521908255,
+        "monotone_high": 0.09596029513574567
+      },
+      "first": {
+        "calls": 189,
+        "requests": 143,
+        "lower": 0.05591265636995273,
+        "upper": 0.10515321910511496,
+        "monotone_low": 0.024764941884969086,
+        "monotone_high": 0.12281638702073928
+      }
+    },
+    "kdeval7.fixed": {
+      "fixed": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.09342084586694835,
+        "upper": 0.09342084586694835,
+        "monotone_low": 0.05242350682677102,
+        "monotone_high": 0.10581868167723318
+      },
+      "caps": {
+        "calls": 8,
+        "requests": 7,
+        "lower": 0.09201364533004722,
+        "upper": 0.09391070576701693,
+        "monotone_low": 0.05242350682677102,
+        "monotone_high": 0.10664444550877737
+      },
+      "first": {
+        "calls": 163,
+        "requests": 139,
+        "lower": 0.0678386486595213,
+        "upper": 0.10825844538126629,
+        "monotone_low": 0.03744277464950705,
+        "monotone_high": 0.1197132866378021
+      }
+    },
+    "rktrain3.native": {
+      "fixed": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.2513440860215054,
+        "upper": 0.2513440860215054,
+        "monotone_low": 0.2513440860215054,
+        "monotone_high": 0.2513440860215054
+      },
+      "caps": {
+        "calls": 3,
+        "requests": 3,
+        "lower": 0.2493279569892473,
+        "upper": 0.2513440860215054,
+        "monotone_low": 0.2493279569892473,
+        "monotone_high": 0.2513440860215054
+      },
+      "first": {
+        "calls": 206,
+        "requests": 186,
+        "lower": 0.2318548387096774,
+        "upper": 0.26814516129032256,
+        "monotone_low": 0.2318548387096774,
+        "monotone_high": 0.26814516129032256
+      }
+    },
+    "rktrain3.fixed": {
+      "fixed": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.3010752688172043,
+        "upper": 0.3010752688172043,
+        "monotone_low": 0.3010752688172043,
+        "monotone_high": 0.3010752688172043
+      },
+      "caps": {
+        "calls": 23,
+        "requests": 21,
+        "lower": 0.29368279569892475,
+        "upper": 0.301747311827957,
+        "monotone_low": 0.29368279569892475,
+        "monotone_high": 0.301747311827957
+      },
+      "first": {
+        "calls": 227,
+        "requests": 202,
+        "lower": 0.2708333333333333,
+        "upper": 0.31586021505376344,
+        "monotone_low": 0.2708333333333333,
+        "monotone_high": 0.31586021505376344
+      }
+    },
+    "rktrain7.native": {
+      "fixed": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.22446236559139784,
+        "upper": 0.22446236559139784,
+        "monotone_low": 0.22446236559139784,
+        "monotone_high": 0.22446236559139784
+      },
+      "caps": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.22446236559139784,
+        "upper": 0.22446236559139784,
+        "monotone_low": 0.22446236559139784,
+        "monotone_high": 0.22446236559139784
+      },
+      "first": {
+        "calls": 230,
+        "requests": 209,
+        "lower": 0.20026881720430106,
+        "upper": 0.2399193548387097,
+        "monotone_low": 0.20026881720430106,
+        "monotone_high": 0.2399193548387097
+      }
+    },
+    "rktrain7.fixed": {
+      "fixed": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.1975806451612903,
+        "upper": 0.1975806451612903,
+        "monotone_low": 0.1975806451612903,
+        "monotone_high": 0.1975806451612903
+      },
+      "caps": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.1975806451612903,
+        "upper": 0.1975806451612903,
+        "monotone_low": 0.1975806451612903,
+        "monotone_high": 0.1975806451612903
+      },
+      "first": {
+        "calls": 205,
+        "requests": 187,
+        "lower": 0.176747311827957,
+        "upper": 0.20766129032258066,
+        "monotone_low": 0.176747311827957,
+        "monotone_high": 0.20766129032258066
+      }
+    }
+  },
+  "exact": {
+    "kheval3.native": {
+      "fixed": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.0974264705882353,
+        "upper": 0.0974264705882353,
+        "monotone_low": 0.0974264705882353,
+        "monotone_high": 0.0974264705882353
+      },
+      "caps": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.0974264705882353,
+        "upper": 0.0974264705882353,
+        "monotone_low": 0.0974264705882353,
+        "monotone_high": 0.0974264705882353
+      },
+      "first": {
+        "calls": 224,
+        "requests": 185,
+        "lower": 0.06341911764705882,
+        "upper": 0.13419117647058823,
+        "monotone_low": 0.06341911764705882,
+        "monotone_high": 0.13419117647058823
+      }
+    },
+    "kheval3.fixed": {
+      "fixed": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.11397058823529412,
+        "upper": 0.11397058823529412,
+        "monotone_low": 0.11397058823529412,
+        "monotone_high": 0.11397058823529412
+      },
+      "caps": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.11397058823529412,
+        "upper": 0.11397058823529412,
+        "monotone_low": 0.11397058823529412,
+        "monotone_high": 0.11397058823529412
+      },
+      "first": {
+        "calls": 187,
+        "requests": 159,
+        "lower": 0.09191176470588236,
+        "upper": 0.13878676470588236,
+        "monotone_low": 0.09191176470588236,
+        "monotone_high": 0.13878676470588236
+      }
+    },
+    "kheval7.native": {
+      "fixed": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.06893382352941177,
+        "upper": 0.06893382352941177,
+        "monotone_low": 0.06893382352941177,
+        "monotone_high": 0.06893382352941177
+      },
+      "caps": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.06893382352941177,
+        "upper": 0.06893382352941177,
+        "monotone_low": 0.06893382352941177,
+        "monotone_high": 0.06893382352941177
+      },
+      "first": {
+        "calls": 143,
+        "requests": 121,
+        "lower": 0.051470588235294115,
+        "upper": 0.08731617647058823,
+        "monotone_low": 0.051470588235294115,
+        "monotone_high": 0.08731617647058823
+      }
+    },
+    "kheval7.fixed": {
+      "fixed": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.06433823529411764,
+        "upper": 0.06433823529411764,
+        "monotone_low": 0.06433823529411764,
+        "monotone_high": 0.06433823529411764
+      },
+      "caps": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.06433823529411764,
+        "upper": 0.06433823529411764,
+        "monotone_low": 0.06433823529411764,
+        "monotone_high": 0.06433823529411764
+      },
+      "first": {
+        "calls": 129,
+        "requests": 109,
+        "lower": 0.05238970588235294,
+        "upper": 0.08363970588235294,
+        "monotone_low": 0.05238970588235294,
+        "monotone_high": 0.08363970588235294
+      }
+    },
+    "kceval3.native": {
+      "fixed": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.1909722222222222,
+        "upper": 0.1909722222222222,
+        "monotone_low": 0.1909722222222222,
+        "monotone_high": 0.1909722222222222
+      },
+      "caps": {
+        "calls": 3,
+        "requests": 3,
+        "lower": 0.1875,
+        "upper": 0.1909722222222222,
+        "monotone_low": 0.1875,
+        "monotone_high": 0.1909722222222222
+      },
+      "first": {
+        "calls": 48,
+        "requests": 43,
+        "lower": 0.14583333333333334,
+        "upper": 0.21180555555555555,
+        "monotone_low": 0.14583333333333334,
+        "monotone_high": 0.21180555555555555
+      }
+    },
+    "kceval3.fixed": {
+      "fixed": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.21875,
+        "upper": 0.21875,
+        "monotone_low": 0.21875,
+        "monotone_high": 0.21875
+      },
+      "caps": {
+        "calls": 29,
+        "requests": 13,
+        "lower": 0.19791666666666666,
+        "upper": 0.2361111111111111,
+        "monotone_low": 0.19791666666666666,
+        "monotone_high": 0.2361111111111111
+      },
+      "first": {
+        "calls": 72,
+        "requests": 54,
+        "lower": 0.14583333333333334,
+        "upper": 0.24305555555555555,
+        "monotone_low": 0.14583333333333334,
+        "monotone_high": 0.24305555555555555
+      }
+    },
+    "kceval7.native": {
+      "fixed": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.1111111111111111,
+        "upper": 0.1111111111111111,
+        "monotone_low": 0.1111111111111111,
+        "monotone_high": 0.1111111111111111
+      },
+      "caps": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.1111111111111111,
+        "upper": 0.1111111111111111,
+        "monotone_low": 0.1111111111111111,
+        "monotone_high": 0.1111111111111111
+      },
+      "first": {
+        "calls": 29,
+        "requests": 28,
+        "lower": 0.1076388888888889,
+        "upper": 0.1111111111111111,
+        "monotone_low": 0.1076388888888889,
+        "monotone_high": 0.1111111111111111
+      }
+    },
+    "kceval7.fixed": {
+      "fixed": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.11458333333333333,
+        "upper": 0.11458333333333333,
+        "monotone_low": 0.11458333333333333,
+        "monotone_high": 0.11458333333333333
+      },
+      "caps": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.11458333333333333,
+        "upper": 0.11458333333333333,
+        "monotone_low": 0.11458333333333333,
+        "monotone_high": 0.11458333333333333
+      },
+      "first": {
+        "calls": 35,
+        "requests": 32,
+        "lower": 0.10416666666666667,
+        "upper": 0.1284722222222222,
+        "monotone_low": 0.10416666666666667,
+        "monotone_high": 0.1284722222222222
+      }
+    },
+    "kdeval3.native": {
+      "fixed": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.044998621273697775,
+        "upper": 0.044998621273697775,
+        "monotone_low": 0.044998621273697775,
+        "monotone_high": 0.044998621273697775
+      },
+      "caps": {
+        "calls": 19,
+        "requests": 12,
+        "lower": 0.04181943052225269,
+        "upper": 0.04759977734306194,
+        "monotone_low": 0.04181943052225269,
+        "monotone_high": 0.04759977734306194
+      },
+      "first": {
+        "calls": 152,
+        "requests": 115,
+        "lower": 0.021030617536907915,
+        "upper": 0.0638650310360613,
+        "monotone_low": 0.021030617536907915,
+        "monotone_high": 0.0638650310360613
+      }
+    },
+    "kdeval3.fixed": {
+      "fixed": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.03490758363250713,
+        "upper": 0.03490758363250713,
+        "monotone_low": 0.03490758363250713,
+        "monotone_high": 0.03490758363250713
+      },
+      "caps": {
+        "calls": 43,
+        "requests": 27,
+        "lower": 0.02626917643918664,
+        "upper": 0.0420483555131634,
+        "monotone_low": 0.02626917643918664,
+        "monotone_high": 0.0420483555131634
+      },
+      "first": {
+        "calls": 206,
+        "requests": 150,
+        "lower": 0.011168750211592781,
+        "upper": 0.058464999241945856,
+        "monotone_low": 0.011168750211592781,
+        "monotone_high": 0.058464999241945856
+      }
+    },
+    "kdeval7.native": {
+      "fixed": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.05169618907293168,
+        "upper": 0.05169618907293168,
+        "monotone_low": 0.05169618907293168,
+        "monotone_high": 0.05169618907293168
+      },
+      "caps": {
+        "calls": 10,
+        "requests": 7,
+        "lower": 0.05169618907293168,
+        "upper": 0.05169618907293168,
+        "monotone_low": 0.05169618907293168,
+        "monotone_high": 0.05169618907293168
+      },
+      "first": {
+        "calls": 189,
+        "requests": 143,
+        "lower": 0.02900144643599251,
+        "upper": 0.07798300437708802,
+        "monotone_low": 0.02900144643599251,
+        "monotone_high": 0.07798300437708802
+      }
+    },
+    "kdeval7.fixed": {
+      "fixed": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.05632086188019544,
+        "upper": 0.05632086188019544,
+        "monotone_low": 0.05632086188019544,
+        "monotone_high": 0.05632086188019544
+      },
+      "caps": {
+        "calls": 8,
+        "requests": 7,
+        "lower": 0.05632086188019544,
+        "upper": 0.05632086188019544,
+        "monotone_low": 0.05632086188019544,
+        "monotone_high": 0.05632086188019544
+      },
+      "first": {
+        "calls": 163,
+        "requests": 139,
+        "lower": 0.04134012970293147,
+        "upper": 0.07027627063329206,
+        "monotone_low": 0.04134012970293147,
+        "monotone_high": 0.07027627063329206
+      }
+    },
+    "rktrain3.native": {
+      "fixed": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.24731182795698925,
+        "upper": 0.24731182795698925,
+        "monotone_low": 0.24731182795698925,
+        "monotone_high": 0.24731182795698925
+      },
+      "caps": {
+        "calls": 3,
+        "requests": 3,
+        "lower": 0.2452956989247312,
+        "upper": 0.24731182795698925,
+        "monotone_low": 0.2452956989247312,
+        "monotone_high": 0.24731182795698925
+      },
+      "first": {
+        "calls": 206,
+        "requests": 186,
+        "lower": 0.23118279569892472,
+        "upper": 0.2647849462365591,
+        "monotone_low": 0.23118279569892472,
+        "monotone_high": 0.2647849462365591
+      }
+    },
+    "rktrain3.fixed": {
+      "fixed": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.27956989247311825,
+        "upper": 0.27956989247311825,
+        "monotone_low": 0.27956989247311825,
+        "monotone_high": 0.27956989247311825
+      },
+      "caps": {
+        "calls": 23,
+        "requests": 21,
+        "lower": 0.2721774193548387,
+        "upper": 0.27956989247311825,
+        "monotone_low": 0.2721774193548387,
+        "monotone_high": 0.27956989247311825
+      },
+      "first": {
+        "calls": 227,
+        "requests": 202,
+        "lower": 0.25201612903225806,
+        "upper": 0.2923387096774194,
+        "monotone_low": 0.25201612903225806,
+        "monotone_high": 0.2923387096774194
+      }
+    },
+    "rktrain7.native": {
+      "fixed": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.1303763440860215,
+        "upper": 0.1303763440860215,
+        "monotone_low": 0.1303763440860215,
+        "monotone_high": 0.1303763440860215
+      },
+      "caps": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.1303763440860215,
+        "upper": 0.1303763440860215,
+        "monotone_low": 0.1303763440860215,
+        "monotone_high": 0.1303763440860215
+      },
+      "first": {
+        "calls": 230,
+        "requests": 209,
+        "lower": 0.11290322580645161,
+        "upper": 0.13844086021505375,
+        "monotone_low": 0.11290322580645161,
+        "monotone_high": 0.13844086021505375
+      }
+    },
+    "rktrain7.fixed": {
+      "fixed": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.13978494623655913,
+        "upper": 0.13978494623655913,
+        "monotone_low": 0.13978494623655913,
+        "monotone_high": 0.13978494623655913
+      },
+      "caps": {
+        "calls": 0,
+        "requests": 0,
+        "lower": 0.13978494623655913,
+        "upper": 0.13978494623655913,
+        "monotone_low": 0.13978494623655913,
+        "monotone_high": 0.13978494623655913
+      },
+      "first": {
+        "calls": 205,
+        "requests": 187,
+        "lower": 0.12432795698924731,
+        "upper": 0.14583333333333334,
+        "monotone_low": 0.12432795698924731,
+        "monotone_high": 0.14583333333333334
+      }
+    }
+  }
+}

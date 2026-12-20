@@ -1,0 +1,187 @@
+{
+  "add": [
+    [
+      252
+    ],
+    [
+      36
+    ],
+    [
+      144
+    ],
+    [
+      72,
+      216
+    ],
+    [
+      18,
+      270
+    ],
+    [
+      9,
+      279
+    ],
+    [
+      0,
+      288
+    ]
+  ],
+  "direction": [
+    216,
+    252,
+    270,
+    279
+  ],
+  "examples": [
+    [
+      "7",
+      "1",
+      "7"
+    ],
+    [
+      "8",
+      "1",
+      "8"
+    ]
+  ],
+  "panels": {
+    "U": {
+      "both": 1,
+      "forward_only": 52,
+      "gains": 78,
+      "miss": [
+        25,
+        23,
+        23,
+        23,
+        15,
+        13,
+        11
+      ],
+      "neither": 23,
+      "positive": [
+        15,
+        15,
+        15,
+        12,
+        25
+      ],
+      "reverse_only": 2
+    },
+    "evaluation": {
+      "both": 5,
+      "forward_only": 258,
+      "gains": 391,
+      "miss": [
+        128,
+        124,
+        124,
+        118,
+        90,
+        82,
+        76
+      ],
+      "neither": 124,
+      "positive": [
+        88,
+        82,
+        89,
+        75,
+        110
+      ],
+      "reverse_only": 4
+    },
+    "familiar": {
+      "both": 1,
+      "forward_only": 97,
+      "gains": 131,
+      "miss": [
+        33,
+        30,
+        30,
+        26,
+        18,
+        14,
+        13
+      ],
+      "neither": 30,
+      "positive": [
+        19,
+        19,
+        20,
+        19,
+        24
+      ],
+      "reverse_only": 3
+    },
+    "pool": {
+      "both": 6,
+      "forward_only": 355,
+      "gains": 522,
+      "miss": [
+        161,
+        154,
+        154,
+        144,
+        108,
+        96,
+        89
+      ],
+      "neither": 154,
+      "positive": [
+        107,
+        101,
+        109,
+        94,
+        134
+      ],
+      "reverse_only": 7
+    },
+    "single": {
+      "both": 1,
+      "forward_only": 56,
+      "gains": 87,
+      "miss": [
+        30,
+        29,
+        29,
+        28,
+        20,
+        18,
+        15
+      ],
+      "neither": 29,
+      "positive": [
+        19,
+        18,
+        19,
+        18,
+        24
+      ],
+      "reverse_only": 1
+    },
+    "two": {
+      "both": 3,
+      "forward_only": 150,
+      "gains": 226,
+      "miss": [
+        73,
+        72,
+        72,
+        67,
+        55,
+        51,
+        50
+      ],
+      "neither": 72,
+      "positive": [
+        54,
+        49,
+        55,
+        45,
+        61
+      ],
+      "reverse_only": 1
+    }
+  }
+}

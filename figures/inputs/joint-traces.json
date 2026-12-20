@@ -1,0 +1,470 @@
+{
+  "3": {
+    "score.fixed": {
+      "both": {
+        "double": {
+          "n": 142,
+          "pairs": 75
+        },
+        "forward": {
+          "n": 51,
+          "pairs": 34
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0
+        }
+      },
+      "clear": {
+        "double": {
+          "n": 89,
+          "pairs": 64
+        },
+        "forward": {
+          "n": 35,
+          "pairs": 27
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0
+        }
+      },
+      "clear_same": {
+        "double": {
+          "n": 13,
+          "pairs": 13
+        },
+        "forward": {
+          "n": 6,
+          "pairs": 6
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0
+        }
+      },
+      "clear_identical": {
+        "double": {
+          "n": 12,
+          "pairs": 12
+        },
+        "forward": {
+          "n": 5,
+          "pairs": 5
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0
+        }
+      }
+    },
+    "score.native": {
+      "both": {
+        "double": {
+          "n": 121,
+          "pairs": 66
+        },
+        "forward": {
+          "n": 34,
+          "pairs": 25
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0
+        }
+      },
+      "clear": {
+        "double": {
+          "n": 79,
+          "pairs": 53
+        },
+        "forward": {
+          "n": 22,
+          "pairs": 17
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0
+        }
+      },
+      "clear_same": {
+        "double": {
+          "n": 11,
+          "pairs": 11
+        },
+        "forward": {
+          "n": 1,
+          "pairs": 1
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0
+        }
+      },
+      "clear_identical": {
+        "double": {
+          "n": 11,
+          "pairs": 11
+        },
+        "forward": {
+          "n": 1,
+          "pairs": 1
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0
+        }
+      }
+    },
+    "exact.fixed": {
+      "both": {
+        "double": {
+          "n": 133,
+          "pairs": 71
+        },
+        "forward": {
+          "n": 51,
+          "pairs": 34
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0
+        }
+      },
+      "clear": {
+        "double": {
+          "n": 83,
+          "pairs": 60
+        },
+        "forward": {
+          "n": 32,
+          "pairs": 25
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0
+        }
+      },
+      "clear_same": {
+        "double": {
+          "n": 10,
+          "pairs": 10
+        },
+        "forward": {
+          "n": 4,
+          "pairs": 4
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0
+        }
+      },
+      "clear_identical": {
+        "double": {
+          "n": 9,
+          "pairs": 9
+        },
+        "forward": {
+          "n": 3,
+          "pairs": 3
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0
+        }
+      }
+    },
+    "exact.native": {
+      "both": {
+        "double": {
+          "n": 112,
+          "pairs": 62
+        },
+        "forward": {
+          "n": 33,
+          "pairs": 23
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0
+        }
+      },
+      "clear": {
+        "double": {
+          "n": 73,
+          "pairs": 50
+        },
+        "forward": {
+          "n": 22,
+          "pairs": 18
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0
+        }
+      },
+      "clear_same": {
+        "double": {
+          "n": 9,
+          "pairs": 9
+        },
+        "forward": {
+          "n": 0,
+          "pairs": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0
+        }
+      },
+      "clear_identical": {
+        "double": {
+          "n": 9,
+          "pairs": 9
+        },
+        "forward": {
+          "n": 0,
+          "pairs": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0
+        }
+      }
+    }
+  },
+  "7": {
+    "score.fixed": {
+      "both": {
+        "double": {
+          "n": 64,
+          "pairs": 48
+        },
+        "forward": {
+          "n": 9,
+          "pairs": 9
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0
+        }
+      },
+      "clear": {
+        "double": {
+          "n": 23,
+          "pairs": 20
+        },
+        "forward": {
+          "n": 5,
+          "pairs": 5
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0
+        }
+      },
+      "clear_same": {
+        "double": {
+          "n": 2,
+          "pairs": 2
+        },
+        "forward": {
+          "n": 0,
+          "pairs": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0
+        }
+      },
+      "clear_identical": {
+        "double": {
+          "n": 2,
+          "pairs": 2
+        },
+        "forward": {
+          "n": 0,
+          "pairs": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0
+        }
+      }
+    },
+    "score.native": {
+      "both": {
+        "double": {
+          "n": 63,
+          "pairs": 46
+        },
+        "forward": {
+          "n": 12,
+          "pairs": 10
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0
+        }
+      },
+      "clear": {
+        "double": {
+          "n": 26,
+          "pairs": 24
+        },
+        "forward": {
+          "n": 5,
+          "pairs": 5
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0
+        }
+      },
+      "clear_same": {
+        "double": {
+          "n": 3,
+          "pairs": 3
+        },
+        "forward": {
+          "n": 0,
+          "pairs": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0
+        }
+      },
+      "clear_identical": {
+        "double": {
+          "n": 3,
+          "pairs": 3
+        },
+        "forward": {
+          "n": 0,
+          "pairs": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0
+        }
+      }
+    },
+    "exact.fixed": {
+      "both": {
+        "double": {
+          "n": 68,
+          "pairs": 51
+        },
+        "forward": {
+          "n": 8,
+          "pairs": 8
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0
+        }
+      },
+      "clear": {
+        "double": {
+          "n": 30,
+          "pairs": 25
+        },
+        "forward": {
+          "n": 4,
+          "pairs": 4
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0
+        }
+      },
+      "clear_same": {
+        "double": {
+          "n": 9,
+          "pairs": 8
+        },
+        "forward": {
+          "n": 0,
+          "pairs": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0
+        }
+      },
+      "clear_identical": {
+        "double": {
+          "n": 9,
+          "pairs": 8
+        },
+        "forward": {
+          "n": 0,
+          "pairs": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0
+        }
+      }
+    },
+    "exact.native": {
+      "both": {
+        "double": {
+          "n": 63,
+          "pairs": 50
+        },
+        "forward": {
+          "n": 10,
+          "pairs": 10
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0
+        }
+      },
+      "clear": {
+        "double": {
+          "n": 27,
+          "pairs": 25
+        },
+        "forward": {
+          "n": 7,
+          "pairs": 7
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0
+        }
+      },
+      "clear_same": {
+        "double": {
+          "n": 5,
+          "pairs": 5
+        },
+        "forward": {
+          "n": 0,
+          "pairs": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0
+        }
+      },
+      "clear_identical": {
+        "double": {
+          "n": 5,
+          "pairs": 5
+        },
+        "forward": {
+          "n": 0,
+          "pairs": 0
+        },
+        "backward": {
+          "n": 0,
+          "pairs": 0
+        }
+      }
+    }
+  }
+}

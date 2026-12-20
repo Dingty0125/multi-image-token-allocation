@@ -1,0 +1,16 @@
+{
+ "3": {
+  "min_cosine": 0.9999561309814453,
+  "text": 5,
+  "first": 0,
+  "length": 1,
+  "comparisons": 144
+ },
+ "7": {
+  "min_cosine": 0.9947115182876587,
+  "text": 10,
+  "first": 0,
+  "length": 4,
+  "comparisons": 144
+ }
+}

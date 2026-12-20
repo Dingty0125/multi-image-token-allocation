@@ -1,0 +1,17 @@
+{
+  "key": "kheval7",
+  "files": 138,
+  "blocks": 136,
+  "requests": 1088,
+  "source": "pheval7",
+  "seconds": 1146.9081180598587,
+  "kv_total": 48290070528,
+  "banks": 1088,
+  "generations": 53312,
+  "capped": 0,
+  "historical": 7616,
+  "string_drift": 71,
+  "grade_drift": 49,
+  "margin_drift": 3465,
+  "displays": 272
+}

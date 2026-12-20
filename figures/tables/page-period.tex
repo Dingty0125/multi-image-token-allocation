@@ -1,0 +1,18 @@
+\begingroup
+\footnotesize
+\setlength{\tabcolsep}{4.15pt}
+\renewcommand{\arraystretch}{1.1}
+\begin{tabular}{@{}lrrrlrrrrrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{Original ANLS gains} & & \multicolumn{8}{c}{After trimming both sides} \\
+\cmidrule(lr){2-4}\cmidrule(lr){6-13}
+Reader & Count & End & Match & Grade & $o{>}0$ & Rows & Groups & Shared & $G$ & $H$(P) & $H$(Q) & $\Delta$ \\
+\midrule
+7B & 258 & 10 & 1 & A & 656 & 257 & 117 & 257 & $18.22$ & $-12.95$ & $-12.87$ & $0.08$ \\
+ &  &  &  & E & 525 & 200 & 98 & 200 & $21.24$ & $-16.73$ & $-16.50$ & $0.22$ \\
+\midrule
+Smol & 260 & 259 & 139 & A & 476 & 267 & 133 & 255 & $21.02$ & $-13.26$ & $-12.62$ & $0.64$ \\
+ &  &  &  & E & 278 & 144 & 92 & 143 & $18.54$ & $-13.27$ & $-13.06$ & $0.21$ \\
+\bottomrule
+\end{tabular}
+\endgroup

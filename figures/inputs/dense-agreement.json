@@ -1,0 +1,1113 @@
+{
+  "amount": {
+    "M96": {
+      "step": 1,
+      "singleton": {
+        "actions": 383,
+        "hits": 0,
+        "successes": [],
+        "flags": [
+          378,
+          379,
+          380
+        ],
+        "clear_hits": 0
+      },
+      "nine": {
+        "actions": 383,
+        "hits": 0,
+        "successes": [],
+        "flags": [
+          382,
+          383
+        ],
+        "clear_hits": 0
+      },
+      "shared": {
+        "forced": {
+          "n": 0,
+          "intervals": []
+        },
+        "observed": {
+          "n": 0,
+          "intervals": []
+        },
+        "possible": {
+          "n": 0,
+          "intervals": []
+        }
+      }
+    },
+    "M96.including_suppression": {
+      "step": 1,
+      "singleton": {
+        "actions": 385,
+        "hits": 0,
+        "successes": [],
+        "flags": [
+          378,
+          379,
+          380,
+          384
+        ],
+        "clear_hits": 0
+      },
+      "nine": {
+        "actions": 385,
+        "hits": 0,
+        "successes": [],
+        "flags": [
+          382,
+          383,
+          384
+        ],
+        "clear_hits": 0
+      },
+      "shared": {
+        "forced": {
+          "n": 0,
+          "intervals": []
+        },
+        "observed": {
+          "n": 0,
+          "intervals": []
+        },
+        "possible": {
+          "n": 1,
+          "intervals": [
+            [
+              384,
+              384
+            ]
+          ]
+        }
+      }
+    },
+    "C96": {
+      "step": 4,
+      "singleton": {
+        "actions": 95,
+        "hits": 13,
+        "successes": [
+          [
+            332,
+            380
+          ]
+        ],
+        "flags": [
+          296,
+          372,
+          380
+        ],
+        "clear_hits": 11
+      },
+      "nine": {
+        "actions": 95,
+        "hits": 13,
+        "successes": [
+          [
+            332,
+            380
+          ]
+        ],
+        "flags": [
+          292,
+          340,
+          372
+        ],
+        "clear_hits": 11
+      },
+      "shared": {
+        "forced": {
+          "n": 10,
+          "intervals": [
+            [
+              332,
+              336
+            ],
+            [
+              344,
+              368
+            ],
+            [
+              376,
+              376
+            ]
+          ]
+        },
+        "observed": {
+          "n": 13,
+          "intervals": [
+            [
+              332,
+              380
+            ]
+          ]
+        },
+        "possible": {
+          "n": 13,
+          "intervals": [
+            [
+              332,
+              380
+            ]
+          ]
+        }
+      }
+    },
+    "M384": {
+      "step": 1,
+      "singleton": {
+        "actions": 383,
+        "hits": 126,
+        "successes": [
+          [
+            258,
+            383
+          ]
+        ],
+        "flags": [
+          252,
+          253,
+          254,
+          256,
+          257
+        ],
+        "clear_hits": 126
+      },
+      "nine": {
+        "actions": 383,
+        "hits": 127,
+        "successes": [
+          [
+            257,
+            383
+          ]
+        ],
+        "flags": [
+          252,
+          254,
+          255,
+          256
+        ],
+        "clear_hits": 127
+      },
+      "shared": {
+        "forced": {
+          "n": 126,
+          "intervals": [
+            [
+              258,
+              383
+            ]
+          ]
+        },
+        "observed": {
+          "n": 126,
+          "intervals": [
+            [
+              258,
+              383
+            ]
+          ]
+        },
+        "possible": {
+          "n": 130,
+          "intervals": [
+            [
+              252,
+              252
+            ],
+            [
+              254,
+              254
+            ],
+            [
+              256,
+              383
+            ]
+          ]
+        }
+      }
+    },
+    "M384.including_suppression": {
+      "step": 1,
+      "singleton": {
+        "actions": 385,
+        "hits": 127,
+        "successes": [
+          [
+            258,
+            384
+          ]
+        ],
+        "flags": [
+          252,
+          253,
+          254,
+          256,
+          257
+        ],
+        "clear_hits": 127
+      },
+      "nine": {
+        "actions": 385,
+        "hits": 128,
+        "successes": [
+          [
+            257,
+            384
+          ]
+        ],
+        "flags": [
+          252,
+          254,
+          255,
+          256
+        ],
+        "clear_hits": 128
+      },
+      "shared": {
+        "forced": {
+          "n": 127,
+          "intervals": [
+            [
+              258,
+              384
+            ]
+          ]
+        },
+        "observed": {
+          "n": 127,
+          "intervals": [
+            [
+              258,
+              384
+            ]
+          ]
+        },
+        "possible": {
+          "n": 131,
+          "intervals": [
+            [
+              252,
+              252
+            ],
+            [
+              254,
+              254
+            ],
+            [
+              256,
+              384
+            ]
+          ]
+        }
+      }
+    },
+    "C384": {
+      "step": 1,
+      "singleton": {
+        "actions": 383,
+        "hits": 13,
+        "successes": [
+          [
+            371,
+            383
+          ]
+        ],
+        "flags": [],
+        "clear_hits": 13
+      },
+      "nine": {
+        "actions": 383,
+        "hits": 13,
+        "successes": [
+          [
+            371,
+            383
+          ]
+        ],
+        "flags": [
+          362
+        ],
+        "clear_hits": 13
+      },
+      "shared": {
+        "forced": {
+          "n": 13,
+          "intervals": [
+            [
+              371,
+              383
+            ]
+          ]
+        },
+        "observed": {
+          "n": 13,
+          "intervals": [
+            [
+              371,
+              383
+            ]
+          ]
+        },
+        "possible": {
+          "n": 13,
+          "intervals": [
+            [
+              371,
+              383
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "string": {
+    "M96": {
+      "step": 1,
+      "singleton": {
+        "actions": 383,
+        "hits": 0,
+        "successes": [],
+        "flags": [
+          378,
+          379,
+          380
+        ],
+        "clear_hits": 0
+      },
+      "nine": {
+        "actions": 383,
+        "hits": 0,
+        "successes": [],
+        "flags": [
+          382,
+          383
+        ],
+        "clear_hits": 0
+      },
+      "shared": {
+        "forced": {
+          "n": 0,
+          "intervals": []
+        },
+        "observed": {
+          "n": 0,
+          "intervals": []
+        },
+        "possible": {
+          "n": 0,
+          "intervals": []
+        }
+      }
+    },
+    "M96.including_suppression": {
+      "step": 1,
+      "singleton": {
+        "actions": 385,
+        "hits": 0,
+        "successes": [],
+        "flags": [
+          378,
+          379,
+          380,
+          384
+        ],
+        "clear_hits": 0
+      },
+      "nine": {
+        "actions": 385,
+        "hits": 0,
+        "successes": [],
+        "flags": [
+          382,
+          383,
+          384
+        ],
+        "clear_hits": 0
+      },
+      "shared": {
+        "forced": {
+          "n": 0,
+          "intervals": []
+        },
+        "observed": {
+          "n": 0,
+          "intervals": []
+        },
+        "possible": {
+          "n": 1,
+          "intervals": [
+            [
+              384,
+              384
+            ]
+          ]
+        }
+      }
+    },
+    "C96": {
+      "step": 4,
+      "singleton": {
+        "actions": 95,
+        "hits": 8,
+        "successes": [
+          [
+            332,
+            352
+          ],
+          [
+            372,
+            372
+          ],
+          [
+            380,
+            380
+          ]
+        ],
+        "flags": [
+          296,
+          372,
+          380
+        ],
+        "clear_hits": 6
+      },
+      "nine": {
+        "actions": 95,
+        "hits": 7,
+        "successes": [
+          [
+            332,
+            352
+          ],
+          [
+            372,
+            372
+          ]
+        ],
+        "flags": [
+          292,
+          340,
+          372
+        ],
+        "clear_hits": 5
+      },
+      "shared": {
+        "forced": {
+          "n": 5,
+          "intervals": [
+            [
+              332,
+              336
+            ],
+            [
+              344,
+              352
+            ]
+          ]
+        },
+        "observed": {
+          "n": 7,
+          "intervals": [
+            [
+              332,
+              352
+            ],
+            [
+              372,
+              372
+            ]
+          ]
+        },
+        "possible": {
+          "n": 7,
+          "intervals": [
+            [
+              332,
+              352
+            ],
+            [
+              372,
+              372
+            ]
+          ]
+        }
+      }
+    },
+    "M384": {
+      "step": 1,
+      "singleton": {
+        "actions": 383,
+        "hits": 126,
+        "successes": [
+          [
+            258,
+            383
+          ]
+        ],
+        "flags": [
+          252,
+          253,
+          254,
+          256,
+          257
+        ],
+        "clear_hits": 126
+      },
+      "nine": {
+        "actions": 383,
+        "hits": 127,
+        "successes": [
+          [
+            257,
+            383
+          ]
+        ],
+        "flags": [
+          252,
+          254,
+          255,
+          256
+        ],
+        "clear_hits": 127
+      },
+      "shared": {
+        "forced": {
+          "n": 126,
+          "intervals": [
+            [
+              258,
+              383
+            ]
+          ]
+        },
+        "observed": {
+          "n": 126,
+          "intervals": [
+            [
+              258,
+              383
+            ]
+          ]
+        },
+        "possible": {
+          "n": 130,
+          "intervals": [
+            [
+              252,
+              252
+            ],
+            [
+              254,
+              254
+            ],
+            [
+              256,
+              383
+            ]
+          ]
+        }
+      }
+    },
+    "M384.including_suppression": {
+      "step": 1,
+      "singleton": {
+        "actions": 385,
+        "hits": 127,
+        "successes": [
+          [
+            258,
+            384
+          ]
+        ],
+        "flags": [
+          252,
+          253,
+          254,
+          256,
+          257
+        ],
+        "clear_hits": 127
+      },
+      "nine": {
+        "actions": 385,
+        "hits": 128,
+        "successes": [
+          [
+            257,
+            384
+          ]
+        ],
+        "flags": [
+          252,
+          254,
+          255,
+          256
+        ],
+        "clear_hits": 128
+      },
+      "shared": {
+        "forced": {
+          "n": 127,
+          "intervals": [
+            [
+              258,
+              384
+            ]
+          ]
+        },
+        "observed": {
+          "n": 127,
+          "intervals": [
+            [
+              258,
+              384
+            ]
+          ]
+        },
+        "possible": {
+          "n": 131,
+          "intervals": [
+            [
+              252,
+              252
+            ],
+            [
+              254,
+              254
+            ],
+            [
+              256,
+              384
+            ]
+          ]
+        }
+      }
+    },
+    "C384": {
+      "step": 1,
+      "singleton": {
+        "actions": 383,
+        "hits": 13,
+        "successes": [
+          [
+            371,
+            383
+          ]
+        ],
+        "flags": [],
+        "clear_hits": 13
+      },
+      "nine": {
+        "actions": 383,
+        "hits": 13,
+        "successes": [
+          [
+            371,
+            383
+          ]
+        ],
+        "flags": [
+          362
+        ],
+        "clear_hits": 13
+      },
+      "shared": {
+        "forced": {
+          "n": 13,
+          "intervals": [
+            [
+              371,
+              383
+            ]
+          ]
+        },
+        "observed": {
+          "n": 13,
+          "intervals": [
+            [
+              371,
+              383
+            ]
+          ]
+        },
+        "possible": {
+          "n": 13,
+          "intervals": [
+            [
+              371,
+              383
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "union": {
+    "M96": {
+      "step": 1,
+      "singleton": {
+        "actions": 383,
+        "hits": 0,
+        "successes": [],
+        "flags": [
+          378,
+          379,
+          380
+        ],
+        "clear_hits": 0
+      },
+      "nine": {
+        "actions": 383,
+        "hits": 0,
+        "successes": [],
+        "flags": [
+          382,
+          383
+        ],
+        "clear_hits": 0
+      },
+      "shared": {
+        "forced": {
+          "n": 0,
+          "intervals": []
+        },
+        "observed": {
+          "n": 0,
+          "intervals": []
+        },
+        "possible": {
+          "n": 0,
+          "intervals": []
+        }
+      }
+    },
+    "M96.including_suppression": {
+      "step": 1,
+      "singleton": {
+        "actions": 385,
+        "hits": 0,
+        "successes": [],
+        "flags": [
+          378,
+          379,
+          380,
+          384
+        ],
+        "clear_hits": 0
+      },
+      "nine": {
+        "actions": 385,
+        "hits": 0,
+        "successes": [],
+        "flags": [
+          382,
+          383,
+          384
+        ],
+        "clear_hits": 0
+      },
+      "shared": {
+        "forced": {
+          "n": 0,
+          "intervals": []
+        },
+        "observed": {
+          "n": 0,
+          "intervals": []
+        },
+        "possible": {
+          "n": 1,
+          "intervals": [
+            [
+              384,
+              384
+            ]
+          ]
+        }
+      }
+    },
+    "C96": {
+      "step": 4,
+      "singleton": {
+        "actions": 95,
+        "hits": 13,
+        "successes": [
+          [
+            332,
+            380
+          ]
+        ],
+        "flags": [
+          296,
+          372,
+          380
+        ],
+        "clear_hits": 11
+      },
+      "nine": {
+        "actions": 95,
+        "hits": 13,
+        "successes": [
+          [
+            332,
+            380
+          ]
+        ],
+        "flags": [
+          292,
+          340,
+          372
+        ],
+        "clear_hits": 11
+      },
+      "shared": {
+        "forced": {
+          "n": 10,
+          "intervals": [
+            [
+              332,
+              336
+            ],
+            [
+              344,
+              368
+            ],
+            [
+              376,
+              376
+            ]
+          ]
+        },
+        "observed": {
+          "n": 13,
+          "intervals": [
+            [
+              332,
+              380
+            ]
+          ]
+        },
+        "possible": {
+          "n": 13,
+          "intervals": [
+            [
+              332,
+              380
+            ]
+          ]
+        }
+      }
+    },
+    "M384": {
+      "step": 1,
+      "singleton": {
+        "actions": 383,
+        "hits": 126,
+        "successes": [
+          [
+            258,
+            383
+          ]
+        ],
+        "flags": [
+          252,
+          253,
+          254,
+          256,
+          257
+        ],
+        "clear_hits": 126
+      },
+      "nine": {
+        "actions": 383,
+        "hits": 127,
+        "successes": [
+          [
+            257,
+            383
+          ]
+        ],
+        "flags": [
+          252,
+          254,
+          255,
+          256
+        ],
+        "clear_hits": 127
+      },
+      "shared": {
+        "forced": {
+          "n": 126,
+          "intervals": [
+            [
+              258,
+              383
+            ]
+          ]
+        },
+        "observed": {
+          "n": 126,
+          "intervals": [
+            [
+              258,
+              383
+            ]
+          ]
+        },
+        "possible": {
+          "n": 130,
+          "intervals": [
+            [
+              252,
+              252
+            ],
+            [
+              254,
+              254
+            ],
+            [
+              256,
+              383
+            ]
+          ]
+        }
+      }
+    },
+    "M384.including_suppression": {
+      "step": 1,
+      "singleton": {
+        "actions": 385,
+        "hits": 127,
+        "successes": [
+          [
+            258,
+            384
+          ]
+        ],
+        "flags": [
+          252,
+          253,
+          254,
+          256,
+          257
+        ],
+        "clear_hits": 127
+      },
+      "nine": {
+        "actions": 385,
+        "hits": 128,
+        "successes": [
+          [
+            257,
+            384
+          ]
+        ],
+        "flags": [
+          252,
+          254,
+          255,
+          256
+        ],
+        "clear_hits": 128
+      },
+      "shared": {
+        "forced": {
+          "n": 127,
+          "intervals": [
+            [
+              258,
+              384
+            ]
+          ]
+        },
+        "observed": {
+          "n": 127,
+          "intervals": [
+            [
+              258,
+              384
+            ]
+          ]
+        },
+        "possible": {
+          "n": 131,
+          "intervals": [
+            [
+              252,
+              252
+            ],
+            [
+              254,
+              254
+            ],
+            [
+              256,
+              384
+            ]
+          ]
+        }
+      }
+    },
+    "C384": {
+      "step": 1,
+      "singleton": {
+        "actions": 383,
+        "hits": 13,
+        "successes": [
+          [
+            371,
+            383
+          ]
+        ],
+        "flags": [],
+        "clear_hits": 13
+      },
+      "nine": {
+        "actions": 383,
+        "hits": 13,
+        "successes": [
+          [
+            371,
+            383
+          ]
+        ],
+        "flags": [
+          362
+        ],
+        "clear_hits": 13
+      },
+      "shared": {
+        "forced": {
+          "n": 13,
+          "intervals": [
+            [
+              371,
+              383
+            ]
+          ]
+        },
+        "observed": {
+          "n": 13,
+          "intervals": [
+            [
+              371,
+              383
+            ]
+          ]
+        },
+        "possible": {
+          "n": 13,
+          "intervals": [
+            [
+              371,
+              383
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

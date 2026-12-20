@@ -1,0 +1,450 @@
+{
+  "components": 91,
+  "graph_sha256": "bfd994de8248947c20fec504353d97cbf1f9ffea26e3bdd142e4ee6d02d91718",
+  "rows": [
+    {
+      "model": "3",
+      "grade": "score",
+      "run": "I",
+      "full": {
+        "pairs": 186,
+        "A": 438,
+        "D": 140,
+        "gains": 380,
+        "common": 149,
+        "forward": 55,
+        "reverse": 0
+      },
+      "outside": {
+        "pairs": 108,
+        "A": 254,
+        "D": 79,
+        "gains": 201,
+        "common": 81,
+        "forward": 36,
+        "reverse": 0
+      },
+      "isolated": {
+        "pairs": 67,
+        "A": 151,
+        "D": 50,
+        "gains": 131,
+        "common": 55,
+        "forward": 27,
+        "reverse": 0
+      },
+      "erase": {
+        "A": 66,
+        "D": 41,
+        "net": 22
+      }
+    },
+    {
+      "model": "3",
+      "grade": "score",
+      "run": "II",
+      "full": {
+        "pairs": 186,
+        "A": 431,
+        "D": 136,
+        "gains": 379,
+        "common": 147,
+        "forward": 54,
+        "reverse": 0
+      },
+      "outside": {
+        "pairs": 108,
+        "A": 252,
+        "D": 81,
+        "gains": 204,
+        "common": 81,
+        "forward": 37,
+        "reverse": 0
+      },
+      "isolated": {
+        "pairs": 67,
+        "A": 150,
+        "D": 51,
+        "gains": 133,
+        "common": 55,
+        "forward": 28,
+        "reverse": 0
+      },
+      "erase": {
+        "A": 66,
+        "D": 42,
+        "net": 21
+      }
+    },
+    {
+      "model": "3",
+      "grade": "score",
+      "run": "III",
+      "full": {
+        "pairs": 186,
+        "A": 436,
+        "D": 139,
+        "gains": 378,
+        "common": 149,
+        "forward": 55,
+        "reverse": 0
+      },
+      "outside": {
+        "pairs": 108,
+        "A": 254,
+        "D": 80,
+        "gains": 205,
+        "common": 82,
+        "forward": 39,
+        "reverse": 0
+      },
+      "isolated": {
+        "pairs": 67,
+        "A": 152,
+        "D": 51,
+        "gains": 133,
+        "common": 56,
+        "forward": 28,
+        "reverse": 0
+      },
+      "erase": {
+        "A": 66,
+        "D": 42,
+        "net": 22
+      }
+    },
+    {
+      "model": "3",
+      "grade": "literal",
+      "run": "I",
+      "full": {
+        "pairs": 186,
+        "A": 450,
+        "D": 145,
+        "gains": 366,
+        "common": 141,
+        "forward": 55,
+        "reverse": 0
+      },
+      "outside": {
+        "pairs": 108,
+        "A": 268,
+        "D": 82,
+        "gains": 190,
+        "common": 76,
+        "forward": 35,
+        "reverse": 0
+      },
+      "isolated": {
+        "pairs": 67,
+        "A": 168,
+        "D": 57,
+        "gains": 129,
+        "common": 51,
+        "forward": 26,
+        "reverse": 0
+      },
+      "erase": {
+        "A": 65,
+        "D": 43,
+        "net": 20
+      }
+    },
+    {
+      "model": "3",
+      "grade": "literal",
+      "run": "II",
+      "full": {
+        "pairs": 186,
+        "A": 444,
+        "D": 143,
+        "gains": 364,
+        "common": 139,
+        "forward": 56,
+        "reverse": 0
+      },
+      "outside": {
+        "pairs": 108,
+        "A": 267,
+        "D": 85,
+        "gains": 193,
+        "common": 77,
+        "forward": 38,
+        "reverse": 0
+      },
+      "isolated": {
+        "pairs": 67,
+        "A": 167,
+        "D": 60,
+        "gains": 132,
+        "common": 52,
+        "forward": 29,
+        "reverse": 0
+      },
+      "erase": {
+        "A": 65,
+        "D": 42,
+        "net": 21
+      }
+    },
+    {
+      "model": "3",
+      "grade": "literal",
+      "run": "III",
+      "full": {
+        "pairs": 186,
+        "A": 448,
+        "D": 143,
+        "gains": 361,
+        "common": 141,
+        "forward": 55,
+        "reverse": 0
+      },
+      "outside": {
+        "pairs": 108,
+        "A": 269,
+        "D": 83,
+        "gains": 192,
+        "common": 77,
+        "forward": 38,
+        "reverse": 0
+      },
+      "isolated": {
+        "pairs": 67,
+        "A": 167,
+        "D": 56,
+        "gains": 129,
+        "common": 52,
+        "forward": 28,
+        "reverse": 0
+      },
+      "erase": {
+        "A": 65,
+        "D": 41,
+        "net": 21
+      }
+    },
+    {
+      "model": "7",
+      "grade": "score",
+      "run": "I",
+      "full": {
+        "pairs": 186,
+        "A": 143,
+        "D": -20,
+        "gains": 183,
+        "common": 64,
+        "forward": 10,
+        "reverse": 0
+      },
+      "outside": {
+        "pairs": 108,
+        "A": 116,
+        "D": -1,
+        "gains": 87,
+        "common": 37,
+        "forward": 5,
+        "reverse": 0
+      },
+      "isolated": {
+        "pairs": 67,
+        "A": 75,
+        "D": 3,
+        "gains": 52,
+        "common": 23,
+        "forward": 3,
+        "reverse": 0
+      },
+      "erase": {
+        "A": 53,
+        "D": 2,
+        "net": 6
+      }
+    },
+    {
+      "model": "7",
+      "grade": "score",
+      "run": "II",
+      "full": {
+        "pairs": 186,
+        "A": 144,
+        "D": -15,
+        "gains": 184,
+        "common": 68,
+        "forward": 10,
+        "reverse": 0
+      },
+      "outside": {
+        "pairs": 108,
+        "A": 118,
+        "D": 1,
+        "gains": 89,
+        "common": 40,
+        "forward": 5,
+        "reverse": 0
+      },
+      "isolated": {
+        "pairs": 67,
+        "A": 76,
+        "D": 2,
+        "gains": 53,
+        "common": 25,
+        "forward": 2,
+        "reverse": 0
+      },
+      "erase": {
+        "A": 55,
+        "D": 1,
+        "net": 5
+      }
+    },
+    {
+      "model": "7",
+      "grade": "score",
+      "run": "III",
+      "full": {
+        "pairs": 186,
+        "A": 144,
+        "D": -16,
+        "gains": 183,
+        "common": 66,
+        "forward": 12,
+        "reverse": 0
+      },
+      "outside": {
+        "pairs": 108,
+        "A": 117,
+        "D": 0,
+        "gains": 87,
+        "common": 39,
+        "forward": 6,
+        "reverse": 0
+      },
+      "isolated": {
+        "pairs": 67,
+        "A": 77,
+        "D": 3,
+        "gains": 51,
+        "common": 24,
+        "forward": 3,
+        "reverse": 0
+      },
+      "erase": {
+        "A": 55,
+        "D": 1,
+        "net": 6
+      }
+    },
+    {
+      "model": "7",
+      "grade": "literal",
+      "run": "I",
+      "full": {
+        "pairs": 186,
+        "A": 122,
+        "D": -19,
+        "gains": 178,
+        "common": 72,
+        "forward": 9,
+        "reverse": 0
+      },
+      "outside": {
+        "pairs": 108,
+        "A": 89,
+        "D": -2,
+        "gains": 114,
+        "common": 55,
+        "forward": 7,
+        "reverse": 0
+      },
+      "isolated": {
+        "pairs": 67,
+        "A": 62,
+        "D": -1,
+        "gains": 68,
+        "common": 34,
+        "forward": 2,
+        "reverse": 0
+      },
+      "erase": {
+        "A": 29,
+        "D": 2,
+        "net": 7
+      }
+    },
+    {
+      "model": "7",
+      "grade": "literal",
+      "run": "II",
+      "full": {
+        "pairs": 186,
+        "A": 128,
+        "D": -13,
+        "gains": 185,
+        "common": 74,
+        "forward": 10,
+        "reverse": 0
+      },
+      "outside": {
+        "pairs": 108,
+        "A": 94,
+        "D": -1,
+        "gains": 117,
+        "common": 54,
+        "forward": 8,
+        "reverse": 0
+      },
+      "isolated": {
+        "pairs": 67,
+        "A": 65,
+        "D": 0,
+        "gains": 70,
+        "common": 33,
+        "forward": 2,
+        "reverse": 0
+      },
+      "erase": {
+        "A": 34,
+        "D": 2,
+        "net": 7
+      }
+    },
+    {
+      "model": "7",
+      "grade": "literal",
+      "run": "III",
+      "full": {
+        "pairs": 186,
+        "A": 114,
+        "D": -18,
+        "gains": 180,
+        "common": 73,
+        "forward": 10,
+        "reverse": 0
+      },
+      "outside": {
+        "pairs": 108,
+        "A": 86,
+        "D": -2,
+        "gains": 118,
+        "common": 56,
+        "forward": 8,
+        "reverse": 0
+      },
+      "isolated": {
+        "pairs": 67,
+        "A": 63,
+        "D": -1,
+        "gains": 68,
+        "common": 35,
+        "forward": 2,
+        "reverse": 0
+      },
+      "erase": {
+        "A": 31,
+        "D": 2,
+        "net": 7
+      }
+    }
+  ]
+}

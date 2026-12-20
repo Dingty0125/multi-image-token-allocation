@@ -1,0 +1,75 @@
+{
+  "panel": {
+    "selection": {
+      "candidates": 1317,
+      "two": 226,
+      "disjoint": 226,
+      "requests": 1808,
+      "pairs": 226
+    },
+    "pool": {
+      "indexed": 5000,
+      "seen": 618,
+      "eligible_images": 4382,
+      "prior_questions": 307,
+      "texts": 13238,
+      "questions": 16318,
+      "distinct_nonofficial": 7904
+    },
+    "eligibility": {
+      "earlier_images": 618,
+      "earlier_questions": 307,
+      "images": 452,
+      "pairs": 226,
+      "other_question_on_earlier_image": 131,
+      "both_six": 175,
+      "tied_vote": 6,
+      "official_endpoint": 30,
+      "vocabulary_overlap": 20,
+      "rendered_match": 6
+    },
+    "votes": {
+      "10": 204,
+      "5": 59,
+      "6": 46,
+      "7": 36,
+      "8": 45,
+      "9": 62
+    },
+    "rendered": 904,
+    "digest": "c7e5b4a2da7448c149cfe67901268bc1e8905f4cd126b4ee3def585b80de1493"
+  },
+  "development": {
+    "minimum": 0.9999018907546997,
+    "maximum": 0.375,
+    "strict": 177,
+    "changed": 3,
+    "reserved": 20562575360,
+    "total": 25298141184,
+    "free_min": 4390453248,
+    "wall": 96,
+    "replays": 180,
+    "ties": {
+      "regular": 9,
+      "auxiliary": 12
+    },
+    "disagreements": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        9
+      ],
+      [
+        1,
+        3,
+        7
+      ]
+    ],
+    "all_tied": true
+  }
+}

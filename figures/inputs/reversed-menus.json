@@ -1,0 +1,4398 @@
+{
+  "3": {
+    "fixed": {
+      "forward": {
+        "score": {
+          "original.base": {
+            "observed": {
+              "n": 55,
+              "pairs": 37,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 47,
+              "pairs": 34,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 60,
+              "pairs": 41,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "original.seven": {
+            "observed": {
+              "n": 54,
+              "pairs": 37,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 45,
+              "pairs": 33,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 58,
+              "pairs": 40,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.base": {
+            "observed": {
+              "n": 54,
+              "pairs": 36,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 40,
+              "pairs": 30,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 60,
+              "pairs": 41,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.seven": {
+            "observed": {
+              "n": 52,
+              "pairs": 35,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 32,
+              "pairs": 24,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 57,
+              "pairs": 39,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.opposed": {
+            "observed": {
+              "n": 20,
+              "pairs": 15,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 4,
+              "pairs": 3,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 22,
+              "pairs": 17,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.full": {
+            "observed": {
+              "n": 9,
+              "pairs": 8,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 3,
+              "pairs": 3,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 10,
+              "pairs": 9,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.base": {
+            "observed": {
+              "n": 51,
+              "pairs": 34,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 35,
+              "pairs": 27,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 57,
+              "pairs": 39,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.seven": {
+            "observed": {
+              "n": 50,
+              "pairs": 34,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 30,
+              "pairs": 24,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 55,
+              "pairs": 38,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.opposed": {
+            "observed": {
+              "n": 19,
+              "pairs": 14,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 3,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 21,
+              "pairs": 16,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.full": {
+            "observed": {
+              "n": 8,
+              "pairs": 7,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 2,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 10,
+              "pairs": 9,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          }
+        },
+        "exact": {
+          "original.base": {
+            "observed": {
+              "n": 55,
+              "pairs": 36,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 47,
+              "pairs": 33,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 60,
+              "pairs": 41,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "original.seven": {
+            "observed": {
+              "n": 54,
+              "pairs": 36,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 44,
+              "pairs": 32,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 58,
+              "pairs": 40,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.base": {
+            "observed": {
+              "n": 56,
+              "pairs": 37,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 38,
+              "pairs": 29,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 61,
+              "pairs": 42,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.seven": {
+            "observed": {
+              "n": 54,
+              "pairs": 36,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 30,
+              "pairs": 23,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 58,
+              "pairs": 40,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.opposed": {
+            "observed": {
+              "n": 22,
+              "pairs": 17,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 3,
+              "pairs": 3,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 25,
+              "pairs": 20,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.full": {
+            "observed": {
+              "n": 8,
+              "pairs": 8,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 3,
+              "pairs": 3,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 9,
+              "pairs": 9,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.base": {
+            "observed": {
+              "n": 51,
+              "pairs": 34,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 32,
+              "pairs": 25,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 56,
+              "pairs": 39,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.seven": {
+            "observed": {
+              "n": 50,
+              "pairs": 34,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 27,
+              "pairs": 22,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 54,
+              "pairs": 38,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.opposed": {
+            "observed": {
+              "n": 21,
+              "pairs": 16,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 2,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 23,
+              "pairs": 18,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.full": {
+            "observed": {
+              "n": 7,
+              "pairs": 7,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 2,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 9,
+              "pairs": 9,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          }
+        },
+        "both": {
+          "original.base": {
+            "observed": {
+              "n": 45,
+              "pairs": 32,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 38,
+              "pairs": 29,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "original.seven": {
+            "observed": {
+              "n": 44,
+              "pairs": 32,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 36,
+              "pairs": 28,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.base": {
+            "observed": {
+              "n": 46,
+              "pairs": 33,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 33,
+              "pairs": 27,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.seven": {
+            "observed": {
+              "n": 44,
+              "pairs": 32,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 26,
+              "pairs": 21,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.opposed": {
+            "observed": {
+              "n": 17,
+              "pairs": 13,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 2,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.full": {
+            "observed": {
+              "n": 6,
+              "pairs": 6,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 2,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.base": {
+            "observed": {
+              "n": 42,
+              "pairs": 30,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 28,
+              "pairs": 23,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.seven": {
+            "observed": {
+              "n": 41,
+              "pairs": 30,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 24,
+              "pairs": 20,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.opposed": {
+            "observed": {
+              "n": 16,
+              "pairs": 12,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 1,
+              "pairs": 1,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.full": {
+            "observed": {
+              "n": 5,
+              "pairs": 5,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 1,
+              "pairs": 1,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          }
+        }
+      },
+      "reverse": {
+        "score": {
+          "original.base": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "original.seven": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.base": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 1,
+              "pairs": 1,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.seven": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 1,
+              "pairs": 1,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.opposed": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 1,
+              "pairs": 1,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.full": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 1,
+              "pairs": 1,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.base": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.seven": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.opposed": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.full": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          }
+        },
+        "exact": {
+          "original.base": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "original.seven": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.base": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 1,
+              "pairs": 1,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.seven": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 1,
+              "pairs": 1,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.opposed": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 1,
+              "pairs": 1,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.full": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 1,
+              "pairs": 1,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.base": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.seven": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.opposed": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.full": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          }
+        },
+        "both": {
+          "original.base": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "original.seven": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.base": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.seven": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.opposed": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.full": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.base": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.seven": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.opposed": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.full": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          }
+        }
+      }
+    },
+    "native": {
+      "forward": {
+        "score": {
+          "original.base": {
+            "observed": {
+              "n": 37,
+              "pairs": 27,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 30,
+              "pairs": 22,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 42,
+              "pairs": 32,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "original.seven": {
+            "observed": {
+              "n": 36,
+              "pairs": 26,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 28,
+              "pairs": 21,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 41,
+              "pairs": 31,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.base": {
+            "observed": {
+              "n": 36,
+              "pairs": 27,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 24,
+              "pairs": 19,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 44,
+              "pairs": 34,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.seven": {
+            "observed": {
+              "n": 35,
+              "pairs": 26,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 20,
+              "pairs": 16,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 42,
+              "pairs": 32,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.opposed": {
+            "observed": {
+              "n": 10,
+              "pairs": 8,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 2,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 15,
+              "pairs": 13,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.full": {
+            "observed": {
+              "n": 3,
+              "pairs": 3,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 5,
+              "pairs": 5,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.base": {
+            "observed": {
+              "n": 34,
+              "pairs": 25,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 22,
+              "pairs": 17,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 40,
+              "pairs": 31,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.seven": {
+            "observed": {
+              "n": 33,
+              "pairs": 24,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 19,
+              "pairs": 15,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 39,
+              "pairs": 30,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.opposed": {
+            "observed": {
+              "n": 10,
+              "pairs": 8,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 2,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 13,
+              "pairs": 11,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.full": {
+            "observed": {
+              "n": 3,
+              "pairs": 3,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 5,
+              "pairs": 5,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          }
+        },
+        "exact": {
+          "original.base": {
+            "observed": {
+              "n": 37,
+              "pairs": 26,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 33,
+              "pairs": 23,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 43,
+              "pairs": 32,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "original.seven": {
+            "observed": {
+              "n": 36,
+              "pairs": 25,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 31,
+              "pairs": 22,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 42,
+              "pairs": 31,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.base": {
+            "observed": {
+              "n": 37,
+              "pairs": 25,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 25,
+              "pairs": 19,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 45,
+              "pairs": 32,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.seven": {
+            "observed": {
+              "n": 36,
+              "pairs": 24,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 21,
+              "pairs": 16,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 44,
+              "pairs": 31,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.opposed": {
+            "observed": {
+              "n": 12,
+              "pairs": 9,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 4,
+              "pairs": 4,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 19,
+              "pairs": 16,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.full": {
+            "observed": {
+              "n": 3,
+              "pairs": 3,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 1,
+              "pairs": 1,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 6,
+              "pairs": 6,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.base": {
+            "observed": {
+              "n": 33,
+              "pairs": 23,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 22,
+              "pairs": 18,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 40,
+              "pairs": 30,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.seven": {
+            "observed": {
+              "n": 32,
+              "pairs": 22,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 19,
+              "pairs": 16,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 39,
+              "pairs": 29,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.opposed": {
+            "observed": {
+              "n": 12,
+              "pairs": 9,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 4,
+              "pairs": 4,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 17,
+              "pairs": 14,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.full": {
+            "observed": {
+              "n": 3,
+              "pairs": 3,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 1,
+              "pairs": 1,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 6,
+              "pairs": 6,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          }
+        },
+        "both": {
+          "original.base": {
+            "observed": {
+              "n": 30,
+              "pairs": 23,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 26,
+              "pairs": 19,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "original.seven": {
+            "observed": {
+              "n": 29,
+              "pairs": 22,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 24,
+              "pairs": 18,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.base": {
+            "observed": {
+              "n": 30,
+              "pairs": 23,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 20,
+              "pairs": 16,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.seven": {
+            "observed": {
+              "n": 29,
+              "pairs": 22,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 16,
+              "pairs": 13,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.opposed": {
+            "observed": {
+              "n": 8,
+              "pairs": 6,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 2,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.full": {
+            "observed": {
+              "n": 1,
+              "pairs": 1,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.base": {
+            "observed": {
+              "n": 27,
+              "pairs": 21,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 18,
+              "pairs": 14,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.seven": {
+            "observed": {
+              "n": 26,
+              "pairs": 20,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 15,
+              "pairs": 12,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.opposed": {
+            "observed": {
+              "n": 8,
+              "pairs": 6,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 2,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.full": {
+            "observed": {
+              "n": 1,
+              "pairs": 1,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          }
+        }
+      },
+      "reverse": {
+        "score": {
+          "original.base": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "original.seven": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.base": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 3,
+              "pairs": 3,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.seven": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 3,
+              "pairs": 3,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.opposed": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 2,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.full": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 2,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.base": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.seven": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.opposed": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.full": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          }
+        },
+        "exact": {
+          "original.base": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "original.seven": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.base": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 1,
+              "pairs": 1,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.seven": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 1,
+              "pairs": 1,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.opposed": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 1,
+              "pairs": 1,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.full": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 1,
+              "pairs": 1,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.base": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.seven": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.opposed": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.full": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          }
+        },
+        "both": {
+          "original.base": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "original.seven": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.base": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.seven": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.opposed": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.full": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.base": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.seven": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.opposed": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.full": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "7": {
+    "fixed": {
+      "forward": {
+        "score": {
+          "original.base": {
+            "observed": {
+              "n": 10,
+              "pairs": 10,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 10,
+              "pairs": 10,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 10,
+              "pairs": 10,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "original.seven": {
+            "observed": {
+              "n": 9,
+              "pairs": 9,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 7,
+              "pairs": 7,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 9,
+              "pairs": 9,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.base": {
+            "observed": {
+              "n": 10,
+              "pairs": 10,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 5,
+              "pairs": 5,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 25,
+              "pairs": 24,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.seven": {
+            "observed": {
+              "n": 10,
+              "pairs": 10,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 3,
+              "pairs": 3,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 23,
+              "pairs": 22,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.opposed": {
+            "observed": {
+              "n": 5,
+              "pairs": 5,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 16,
+              "pairs": 16,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.full": {
+            "observed": {
+              "n": 3,
+              "pairs": 3,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 9,
+              "pairs": 9,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.base": {
+            "observed": {
+              "n": 9,
+              "pairs": 9,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 5,
+              "pairs": 5,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 10,
+              "pairs": 10,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.seven": {
+            "observed": {
+              "n": 9,
+              "pairs": 9,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 3,
+              "pairs": 3,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 9,
+              "pairs": 9,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.opposed": {
+            "observed": {
+              "n": 5,
+              "pairs": 5,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 5,
+              "pairs": 5,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.full": {
+            "observed": {
+              "n": 3,
+              "pairs": 3,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 3,
+              "pairs": 3,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          }
+        },
+        "exact": {
+          "original.base": {
+            "observed": {
+              "n": 9,
+              "pairs": 9,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 9,
+              "pairs": 9,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 10,
+              "pairs": 10,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "original.seven": {
+            "observed": {
+              "n": 8,
+              "pairs": 8,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 8,
+              "pairs": 8,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 8,
+              "pairs": 8,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.base": {
+            "observed": {
+              "n": 10,
+              "pairs": 10,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 4,
+              "pairs": 4,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 20,
+              "pairs": 20,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.seven": {
+            "observed": {
+              "n": 9,
+              "pairs": 9,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 3,
+              "pairs": 3,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 18,
+              "pairs": 18,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.opposed": {
+            "observed": {
+              "n": 3,
+              "pairs": 3,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 11,
+              "pairs": 11,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.full": {
+            "observed": {
+              "n": 2,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 8,
+              "pairs": 8,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.base": {
+            "observed": {
+              "n": 8,
+              "pairs": 8,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 4,
+              "pairs": 4,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 8,
+              "pairs": 8,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.seven": {
+            "observed": {
+              "n": 7,
+              "pairs": 7,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 3,
+              "pairs": 3,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 7,
+              "pairs": 7,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.opposed": {
+            "observed": {
+              "n": 3,
+              "pairs": 3,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 4,
+              "pairs": 4,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.full": {
+            "observed": {
+              "n": 2,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 3,
+              "pairs": 3,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          }
+        },
+        "both": {
+          "original.base": {
+            "observed": {
+              "n": 2,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 2,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "original.seven": {
+            "observed": {
+              "n": 2,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 2,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.base": {
+            "observed": {
+              "n": 3,
+              "pairs": 3,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 2,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.seven": {
+            "observed": {
+              "n": 3,
+              "pairs": 3,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 1,
+              "pairs": 1,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.opposed": {
+            "observed": {
+              "n": 2,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.full": {
+            "observed": {
+              "n": 2,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.base": {
+            "observed": {
+              "n": 2,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 2,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.seven": {
+            "observed": {
+              "n": 2,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 1,
+              "pairs": 1,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.opposed": {
+            "observed": {
+              "n": 2,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.full": {
+            "observed": {
+              "n": 2,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          }
+        }
+      },
+      "reverse": {
+        "score": {
+          "original.base": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 1,
+              "pairs": 1,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "original.seven": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.base": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 2,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.seven": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 2,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.opposed": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 1,
+              "pairs": 1,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.full": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.base": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.seven": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.opposed": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.full": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          }
+        },
+        "exact": {
+          "original.base": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "original.seven": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.base": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.seven": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.opposed": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.full": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.base": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.seven": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.opposed": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.full": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          }
+        },
+        "both": {
+          "original.base": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "original.seven": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.base": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.seven": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.opposed": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.full": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.base": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.seven": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.opposed": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.full": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          }
+        }
+      }
+    },
+    "native": {
+      "forward": {
+        "score": {
+          "original.base": {
+            "observed": {
+              "n": 12,
+              "pairs": 10,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 10,
+              "pairs": 10,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 14,
+              "pairs": 12,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "original.seven": {
+            "observed": {
+              "n": 11,
+              "pairs": 10,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 8,
+              "pairs": 8,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 13,
+              "pairs": 12,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.base": {
+            "observed": {
+              "n": 13,
+              "pairs": 11,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 5,
+              "pairs": 5,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 31,
+              "pairs": 25,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.seven": {
+            "observed": {
+              "n": 12,
+              "pairs": 11,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 3,
+              "pairs": 3,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 27,
+              "pairs": 23,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.opposed": {
+            "observed": {
+              "n": 5,
+              "pairs": 5,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 18,
+              "pairs": 18,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.full": {
+            "observed": {
+              "n": 3,
+              "pairs": 3,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 8,
+              "pairs": 8,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.base": {
+            "observed": {
+              "n": 12,
+              "pairs": 10,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 5,
+              "pairs": 5,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 14,
+              "pairs": 12,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.seven": {
+            "observed": {
+              "n": 11,
+              "pairs": 10,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 3,
+              "pairs": 3,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 13,
+              "pairs": 12,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.opposed": {
+            "observed": {
+              "n": 5,
+              "pairs": 5,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 7,
+              "pairs": 7,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.full": {
+            "observed": {
+              "n": 3,
+              "pairs": 3,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 4,
+              "pairs": 4,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          }
+        },
+        "exact": {
+          "original.base": {
+            "observed": {
+              "n": 12,
+              "pairs": 12,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 12,
+              "pairs": 12,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 12,
+              "pairs": 12,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "original.seven": {
+            "observed": {
+              "n": 11,
+              "pairs": 11,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 9,
+              "pairs": 9,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 11,
+              "pairs": 11,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.base": {
+            "observed": {
+              "n": 13,
+              "pairs": 13,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 8,
+              "pairs": 8,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 22,
+              "pairs": 20,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.seven": {
+            "observed": {
+              "n": 10,
+              "pairs": 10,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 7,
+              "pairs": 7,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 19,
+              "pairs": 17,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.opposed": {
+            "observed": {
+              "n": 5,
+              "pairs": 5,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 10,
+              "pairs": 9,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.full": {
+            "observed": {
+              "n": 3,
+              "pairs": 3,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 6,
+              "pairs": 6,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.base": {
+            "observed": {
+              "n": 10,
+              "pairs": 10,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 7,
+              "pairs": 7,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 11,
+              "pairs": 11,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.seven": {
+            "observed": {
+              "n": 8,
+              "pairs": 8,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 7,
+              "pairs": 7,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 10,
+              "pairs": 10,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.opposed": {
+            "observed": {
+              "n": 5,
+              "pairs": 5,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 5,
+              "pairs": 5,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.full": {
+            "observed": {
+              "n": 3,
+              "pairs": 3,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 3,
+              "pairs": 3,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          }
+        },
+        "both": {
+          "original.base": {
+            "observed": {
+              "n": 3,
+              "pairs": 3,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 3,
+              "pairs": 3,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "original.seven": {
+            "observed": {
+              "n": 2,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 2,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.base": {
+            "observed": {
+              "n": 4,
+              "pairs": 4,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 3,
+              "pairs": 3,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.seven": {
+            "observed": {
+              "n": 3,
+              "pairs": 3,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 2,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.opposed": {
+            "observed": {
+              "n": 2,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.full": {
+            "observed": {
+              "n": 2,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.base": {
+            "observed": {
+              "n": 3,
+              "pairs": 3,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 3,
+              "pairs": 3,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.seven": {
+            "observed": {
+              "n": 2,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 2,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.opposed": {
+            "observed": {
+              "n": 2,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.full": {
+            "observed": {
+              "n": 2,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          }
+        }
+      },
+      "reverse": {
+        "score": {
+          "original.base": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 1,
+              "pairs": 1,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "original.seven": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 1,
+              "pairs": 1,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.base": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 4,
+              "pairs": 4,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.seven": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 4,
+              "pairs": 4,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.opposed": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 4,
+              "pairs": 4,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.full": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 2,
+              "pairs": 2,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.base": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 1,
+              "pairs": 1,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.seven": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 1,
+              "pairs": 1,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.opposed": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 1,
+              "pairs": 1,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.full": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          }
+        },
+        "exact": {
+          "original.base": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "original.seven": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.base": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 1,
+              "pairs": 1,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.seven": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 1,
+              "pairs": 1,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.opposed": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 1,
+              "pairs": 1,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.full": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 1,
+              "pairs": 1,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.base": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.seven": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.opposed": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.full": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "possible": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          }
+        },
+        "both": {
+          "original.base": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "original.seven": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.base": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.seven": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.opposed": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "repeat.full": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.base": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.seven": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.opposed": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          },
+          "matched.full": {
+            "observed": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            },
+            "forced": {
+              "n": 0,
+              "pairs": 0,
+              "equal_amount": 0,
+              "preview_missed": 0
+            }
+          }
+        }
+      }
+    }
+  }
+}

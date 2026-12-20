@@ -1,0 +1,14 @@
+{
+  "key": "rktrain7",
+  "files": 188,
+  "blocks": 186,
+  "questions": 1488,
+  "anchors": 36,
+  "seconds": 2800.788702353835,
+  "equal_signal": 0,
+  "hits": 1472,
+  "kv_total": 66043772928,
+  "banks": 1488,
+  "generations": 72912,
+  "capped": 0
+}

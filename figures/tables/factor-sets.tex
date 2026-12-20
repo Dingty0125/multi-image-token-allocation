@@ -1,0 +1,18 @@
+\begingroup
+\small
+\setlength{\tabcolsep}{4.2pt}
+\renewcommand{\arraystretch}{1.09}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+& \multicolumn{4}{c}{Requests and pairs} & \multicolumn{4}{c}{Flag ranges in requests} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+Gains & Total & Kept & Lost & Added & Total & Kept & Lost & Added \\
+\midrule
+Ordinary & 226/128 & 226/128 & 0/0 & 0/0 & $[206,242]$ & -- & -- & -- \\
+Balanced & 338/169 & 202/118 & 24/18 & 136/91 & $[316,362]$ & $[182,221]$ & $[17,34]$ & $[127,155]$ \\
+Skewed & 550/193 & 217/125 & 9/9 & 333/161 & $[523,571]$ & $[193,233]$ & $[6,17]$ & $[316,355]$ \\
+Shared & 194/115 & 194/115 & 32/24 & 0/0 & $[172,213]$ & $[172,213]$ & $[22,48]$ & $[0,0]$ \\
+One way & 204/120 & 204/120 & 22/18 & 0/0 & -- & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+\endgroup

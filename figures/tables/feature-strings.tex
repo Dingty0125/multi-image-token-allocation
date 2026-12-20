@@ -1,0 +1,20 @@
+\begingroup
+\small
+\setlength{\tabcolsep}{5.5pt}
+\renewcommand{\arraystretch}{1.04}
+\begin{tabular}{@{}lcrrrrrrr@{}}
+\toprule
+&&\multicolumn{5}{c}{All requests}&\multicolumn{2}{c}{Common gains}\\
+\cmidrule(lr){3-7}\cmidrule(lr){8-9}
+Size & Run & Different & M only & C only & Both right & Both wrong & Amount & Literal \\
+\midrule
+3B & I & 1043/820 & 59/490 & 359/52 & 43/60 & 582/218 & 119/115 & 112/109 \\
+ & II & 1041/814 & 57/483 & 356/52 & 43/62 & 585/217 & 117/112 & 111/105 \\
+ & III & 1047/815 & 55/489 & 364/53 & 43/60 & 585/213 & 116/114 & 109/107 \\
+\midrule
+7B & I & 1149/984 & 71/270 & 390/127 & 130/244 & 558/343 & 54/55 & 58/61 \\
+ & II & 1145/982 & 71/271 & 392/127 & 125/241 & 557/343 & 57/60 & 59/61 \\
+ & III & 1148/989 & 66/269 & 390/125 & 132/246 & 560/349 & 55/58 & 57/60 \\
+\bottomrule
+\end{tabular}
+\endgroup

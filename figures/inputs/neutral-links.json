@@ -1,0 +1,120 @@
+{
+  "npeval7": {
+    "both": {
+      "grades": {
+        "cap": 0,
+        "exact": 0,
+        "first": 0,
+        "flag": 0,
+        "length": 0,
+        "rows": 5838,
+        "score": 0,
+        "tie": 0
+      },
+      "traces": {
+        "capped": 0,
+        "changed_logits": 0,
+        "fingerprints": 2493,
+        "first": 0,
+        "flag": 0,
+        "gaps": 0,
+        "generated": 0,
+        "margin": 0,
+        "pred": 0,
+        "rows": 5817,
+        "tie": 0,
+        "tokens": 0
+      }
+    },
+    "fractions": {
+      "empty": 0,
+      "reserved": 41,
+      "verified": 15012
+    },
+    "selected": {
+      "grades": {
+        "cap": 0,
+        "exact": 0,
+        "first": 0,
+        "flag": 0,
+        "length": 0,
+        "rows": 3336,
+        "score": 0,
+        "tie": 0
+      },
+      "traces": {
+        "capped": 0,
+        "changed_logits": 0,
+        "fingerprints": 1662,
+        "first": 0,
+        "flag": 0,
+        "gaps": 0,
+        "generated": 0,
+        "margin": 0,
+        "pred": 0,
+        "rows": 3324,
+        "tie": 0,
+        "tokens": 0
+      }
+    }
+  },
+  "npevals": {
+    "both": {
+      "grades": {
+        "cap": 0,
+        "exact": 0,
+        "first": 0,
+        "flag": 0,
+        "length": 0,
+        "rows": 5838,
+        "score": 0,
+        "tie": 0
+      },
+      "traces": {
+        "capped": 0,
+        "changed_logits": 0,
+        "fingerprints": 2493,
+        "first": 0,
+        "flag": 0,
+        "gaps": 0,
+        "generated": 0,
+        "margin": 0,
+        "pred": 0,
+        "rows": 5817,
+        "tie": 0,
+        "tokens": 0
+      }
+    },
+    "fractions": {
+      "empty": 0,
+      "reserved": 1,
+      "verified": 15012
+    },
+    "selected": {
+      "grades": {
+        "cap": 0,
+        "exact": 0,
+        "first": 0,
+        "flag": 0,
+        "length": 0,
+        "rows": 3336,
+        "score": 0,
+        "tie": 0
+      },
+      "traces": {
+        "capped": 0,
+        "changed_logits": 0,
+        "fingerprints": 1662,
+        "first": 0,
+        "flag": 0,
+        "gaps": 0,
+        "generated": 0,
+        "margin": 0,
+        "pred": 0,
+        "rows": 3324,
+        "tie": 0,
+        "tokens": 0
+      }
+    }
+  }
+}

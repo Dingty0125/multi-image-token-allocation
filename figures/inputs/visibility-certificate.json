@@ -1,0 +1,233 @@
+{
+  "cuts": [
+    28,
+    23,
+    18,
+    17,
+    35,
+    33,
+    20,
+    17,
+    52,
+    48,
+    73,
+    41,
+    62,
+    38,
+    53
+  ],
+  "edges": [
+    {
+      "lower": 407122624,
+      "pair": [
+        "familiar_PP",
+        "pool_PP"
+      ],
+      "retained": null,
+      "scale": 1000000000000
+    },
+    {
+      "lower": 279710048,
+      "pair": [
+        "familiar_QQ",
+        "pool_QQ"
+      ],
+      "retained": null,
+      "scale": 1000000000000
+    },
+    {
+      "lower": 103800140,
+      "pair": [
+        "single_PP",
+        "pool_PP"
+      ],
+      "retained": null,
+      "scale": 1000000000000
+    },
+    {
+      "lower": 96106921,
+      "pair": [
+        "single_QQ",
+        "pool_QQ"
+      ],
+      "retained": null,
+      "scale": 1000000000000
+    },
+    {
+      "lower": 597652664,
+      "pair": [
+        "two_PP",
+        "pool_PP"
+      ],
+      "retained": null,
+      "scale": 1000000000000
+    },
+    {
+      "lower": 668458982,
+      "pair": [
+        "two_QQ",
+        "pool_QQ"
+      ],
+      "retained": null,
+      "scale": 1000000000000
+    },
+    {
+      "lower": 121656647,
+      "pair": [
+        "U_PP",
+        "pool_PP"
+      ],
+      "retained": null,
+      "scale": 1000000000000
+    },
+    {
+      "lower": 116507520,
+      "pair": [
+        "U_QQ",
+        "pool_QQ"
+      ],
+      "retained": null,
+      "scale": 1000000000000
+    },
+    {
+      "lower": 13361962681113,
+      "pair": [
+        "pool_PP",
+        "pool_MCk"
+      ],
+      "retained": 18014397091430093,
+      "scale": 18014398509481984
+    },
+    {
+      "lower": 6072242373771,
+      "pair": [
+        "pool_QQ",
+        "pool_MCk"
+      ],
+      "retained": 18014397600090828,
+      "scale": 18014398509481984
+    },
+    {
+      "lower": 8055313537073,
+      "pair": [
+        "pool_MC",
+        "pool_MCk"
+      ],
+      "retained": 18014397569344689,
+      "scale": 18014398509481984
+    },
+    {
+      "lower": 15550104823416,
+      "pair": [
+        "pool_MCk",
+        "pool_MRk"
+      ],
+      "retained": 18014395414714674,
+      "scale": 18014398509481984
+    },
+    {
+      "lower": 13677059349739,
+      "pair": [
+        "pool_MR",
+        "pool_MRk"
+      ],
+      "retained": 18014395731594210,
+      "scale": 18014398509481984
+    },
+    {
+      "lower": 1879962725903,
+      "pair": [
+        "pool_RO",
+        "pool_MC"
+      ],
+      "retained": 18014398048889833,
+      "scale": 18014398509481984
+    }
+  ],
+  "independent": [
+    "familiar_QQ",
+    "single_QQ",
+    "two_PP",
+    "U_QQ"
+  ],
+  "names": [
+    "familiar_PP",
+    "familiar_QQ",
+    "single_PP",
+    "single_QQ",
+    "two_PP",
+    "two_QQ",
+    "U_PP",
+    "U_QQ",
+    "pool_PP",
+    "pool_QQ",
+    "pool_MC",
+    "pool_MCk",
+    "pool_MR",
+    "pool_MRk",
+    "pool_RO"
+  ],
+  "strict": {
+    "U_PP": [
+      976696605,
+      998044017
+    ],
+    "U_QQ": [
+      531294343,
+      872404389
+    ],
+    "familiar_PP": [
+      999890292,
+      999975225
+    ],
+    "familiar_QQ": [
+      950743303,
+      995420196
+    ],
+    "pool_MC": [
+      999976769,
+      999993758
+    ],
+    "pool_MCk": [
+      989076190,
+      998971710
+    ],
+    "pool_MR": [
+      999976613,
+      999993758
+    ],
+    "pool_MRk": [
+      999999998,
+      1000000000
+    ],
+    "pool_PP": [
+      999999999,
+      1000000000
+    ],
+    "pool_QQ": [
+      999999982,
+      999999992
+    ],
+    "pool_RO": [
+      999999999,
+      1000000000
+    ],
+    "single_PP": [
+      999943775,
+      999987455
+    ],
+    "single_QQ": [
+      996232069,
+      999573566
+    ],
+    "two_PP": [
+      999999194,
+      999999677
+    ],
+    "two_QQ": [
+      999770257,
+      999965414
+    ]
+  },
+  "units": 1000000000
+}

@@ -1,0 +1,6 @@
+# Additional packages for CPU checks that re-open chart images or Parquet files.
+-r requirements-analysis.txt
+Pillow==11.3.0
+pyarrow==22.0.0
+# Only the optional check against the authors' pinned evaluator needs this extension.
+editdistance==0.8.1

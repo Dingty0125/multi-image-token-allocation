@@ -1,0 +1,5299 @@
+{
+  "rows": {
+    "3": {
+      "score": {
+        "2": {
+          "observed": {
+            "gains": {
+              "f1": {
+                "gain": {
+                  "n": 493,
+                  "pairs": 128
+                },
+                "M": {
+                  "n": 12,
+                  "pairs": 10
+                },
+                "best_M": {
+                  "n": 12,
+                  "pairs": 10
+                },
+                "C": {
+                  "n": 324,
+                  "pairs": 102
+                },
+                "best_C": {
+                  "n": 324,
+                  "pairs": 102
+                },
+                "neither": {
+                  "n": 63,
+                  "pairs": 39
+                },
+                "both": {
+                  "n": 94,
+                  "pairs": 50
+                }
+              },
+              "n1": {
+                "gain": {
+                  "n": 435,
+                  "pairs": 120
+                },
+                "M": {
+                  "n": 18,
+                  "pairs": 12
+                },
+                "best_M": {
+                  "n": 18,
+                  "pairs": 12
+                },
+                "C": {
+                  "n": 261,
+                  "pairs": 89
+                },
+                "best_C": {
+                  "n": 261,
+                  "pairs": 89
+                },
+                "neither": {
+                  "n": 75,
+                  "pairs": 44
+                },
+                "both": {
+                  "n": 81,
+                  "pairs": 45
+                }
+              },
+              "n4": {
+                "gain": {
+                  "n": 379,
+                  "pairs": 150
+                },
+                "M": {
+                  "n": 162,
+                  "pairs": 97
+                },
+                "best_M": {
+                  "n": 162,
+                  "pairs": 97
+                },
+                "C": {
+                  "n": 26,
+                  "pairs": 24
+                },
+                "best_C": {
+                  "n": 26,
+                  "pairs": 24
+                },
+                "neither": {
+                  "n": 60,
+                  "pairs": 43
+                },
+                "both": {
+                  "n": 131,
+                  "pairs": 86
+                }
+              }
+            },
+            "switches": {
+              "fixed": {
+                "double": {
+                  "n": 147,
+                  "pairs": 78
+                },
+                "forward": {
+                  "n": 54,
+                  "pairs": 36
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 54,
+                  "pairs": 36
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 142,
+                  "pairs": 75
+                },
+                "two_double": {
+                  "n": 7,
+                  "pairs": 7
+                },
+                "two_amounts_double": {
+                  "n": 7,
+                  "pairs": 7
+                },
+                "matched_forward": {
+                  "n": 51,
+                  "pairs": 34
+                },
+                "two_forward": {
+                  "n": 4,
+                  "pairs": 4
+                },
+                "two_amounts_forward": {
+                  "n": 4,
+                  "pairs": 4
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              },
+              "native": {
+                "double": {
+                  "n": 124,
+                  "pairs": 67
+                },
+                "forward": {
+                  "n": 36,
+                  "pairs": 27
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 36,
+                  "pairs": 27
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 121,
+                  "pairs": 66
+                },
+                "two_double": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "two_amounts_double": {
+                  "n": 4,
+                  "pairs": 4
+                },
+                "matched_forward": {
+                  "n": 34,
+                  "pairs": 25
+                },
+                "two_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              }
+            }
+          },
+          "forced": {
+            "gains": {
+              "f1": {
+                "gain": {
+                  "n": 438,
+                  "pairs": 124
+                },
+                "M": {
+                  "n": 9,
+                  "pairs": 7
+                },
+                "best_M": {
+                  "n": 9,
+                  "pairs": 7
+                },
+                "C": {
+                  "n": 252,
+                  "pairs": 94
+                },
+                "best_C": {
+                  "n": 252,
+                  "pairs": 94
+                },
+                "neither": {
+                  "n": 35,
+                  "pairs": 26
+                },
+                "both": {
+                  "n": 74,
+                  "pairs": 44
+                }
+              },
+              "n1": {
+                "gain": {
+                  "n": 390,
+                  "pairs": 117
+                },
+                "M": {
+                  "n": 15,
+                  "pairs": 10
+                },
+                "best_M": {
+                  "n": 15,
+                  "pairs": 10
+                },
+                "C": {
+                  "n": 203,
+                  "pairs": 78
+                },
+                "best_C": {
+                  "n": 203,
+                  "pairs": 78
+                },
+                "neither": {
+                  "n": 44,
+                  "pairs": 33
+                },
+                "both": {
+                  "n": 73,
+                  "pairs": 39
+                }
+              },
+              "n4": {
+                "gain": {
+                  "n": 346,
+                  "pairs": 145
+                },
+                "M": {
+                  "n": 137,
+                  "pairs": 89
+                },
+                "best_M": {
+                  "n": 137,
+                  "pairs": 89
+                },
+                "C": {
+                  "n": 21,
+                  "pairs": 20
+                },
+                "best_C": {
+                  "n": 21,
+                  "pairs": 20
+                },
+                "neither": {
+                  "n": 49,
+                  "pairs": 37
+                },
+                "both": {
+                  "n": 117,
+                  "pairs": 79
+                }
+              }
+            },
+            "switches": {
+              "fixed": {
+                "double": {
+                  "n": 123,
+                  "pairs": 76
+                },
+                "forward": {
+                  "n": 40,
+                  "pairs": 30
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 40,
+                  "pairs": 30
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 114,
+                  "pairs": 72
+                },
+                "two_double": {
+                  "n": 7,
+                  "pairs": 7
+                },
+                "two_amounts_double": {
+                  "n": 7,
+                  "pairs": 7
+                },
+                "matched_forward": {
+                  "n": 35,
+                  "pairs": 27
+                },
+                "two_forward": {
+                  "n": 4,
+                  "pairs": 4
+                },
+                "two_amounts_forward": {
+                  "n": 4,
+                  "pairs": 4
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              },
+              "native": {
+                "double": {
+                  "n": 106,
+                  "pairs": 65
+                },
+                "forward": {
+                  "n": 24,
+                  "pairs": 19
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 24,
+                  "pairs": 19
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 101,
+                  "pairs": 61
+                },
+                "two_double": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "two_amounts_double": {
+                  "n": 4,
+                  "pairs": 4
+                },
+                "matched_forward": {
+                  "n": 22,
+                  "pairs": 17
+                },
+                "two_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              }
+            }
+          }
+        },
+        "3": {
+          "observed": {
+            "gains": {
+              "f1": {
+                "gain": {
+                  "n": 493,
+                  "pairs": 128
+                },
+                "M": {
+                  "n": 12,
+                  "pairs": 10
+                },
+                "best_M": {
+                  "n": 12,
+                  "pairs": 10
+                },
+                "C": {
+                  "n": 319,
+                  "pairs": 100
+                },
+                "best_C": {
+                  "n": 319,
+                  "pairs": 100
+                },
+                "neither": {
+                  "n": 63,
+                  "pairs": 39
+                },
+                "both": {
+                  "n": 99,
+                  "pairs": 54
+                }
+              },
+              "n1": {
+                "gain": {
+                  "n": 435,
+                  "pairs": 120
+                },
+                "M": {
+                  "n": 18,
+                  "pairs": 12
+                },
+                "best_M": {
+                  "n": 18,
+                  "pairs": 12
+                },
+                "C": {
+                  "n": 261,
+                  "pairs": 89
+                },
+                "best_C": {
+                  "n": 261,
+                  "pairs": 89
+                },
+                "neither": {
+                  "n": 75,
+                  "pairs": 44
+                },
+                "both": {
+                  "n": 81,
+                  "pairs": 45
+                }
+              },
+              "n4": {
+                "gain": {
+                  "n": 379,
+                  "pairs": 150
+                },
+                "M": {
+                  "n": 117,
+                  "pairs": 74
+                },
+                "best_M": {
+                  "n": 118,
+                  "pairs": 75
+                },
+                "C": {
+                  "n": 24,
+                  "pairs": 22
+                },
+                "best_C": {
+                  "n": 32,
+                  "pairs": 29
+                },
+                "neither": {
+                  "n": 51,
+                  "pairs": 36
+                },
+                "both": {
+                  "n": 178,
+                  "pairs": 115
+                }
+              }
+            },
+            "switches": {
+              "fixed": {
+                "double": {
+                  "n": 147,
+                  "pairs": 78
+                },
+                "forward": {
+                  "n": 52,
+                  "pairs": 35
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 52,
+                  "pairs": 35
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 142,
+                  "pairs": 75
+                },
+                "two_double": {
+                  "n": 7,
+                  "pairs": 7
+                },
+                "two_amounts_double": {
+                  "n": 7,
+                  "pairs": 7
+                },
+                "matched_forward": {
+                  "n": 50,
+                  "pairs": 34
+                },
+                "two_forward": {
+                  "n": 4,
+                  "pairs": 4
+                },
+                "two_amounts_forward": {
+                  "n": 4,
+                  "pairs": 4
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              },
+              "native": {
+                "double": {
+                  "n": 124,
+                  "pairs": 67
+                },
+                "forward": {
+                  "n": 35,
+                  "pairs": 26
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 35,
+                  "pairs": 26
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 121,
+                  "pairs": 66
+                },
+                "two_double": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "two_amounts_double": {
+                  "n": 4,
+                  "pairs": 4
+                },
+                "matched_forward": {
+                  "n": 33,
+                  "pairs": 24
+                },
+                "two_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              }
+            }
+          },
+          "forced": {
+            "gains": {
+              "f1": {
+                "gain": {
+                  "n": 438,
+                  "pairs": 124
+                },
+                "M": {
+                  "n": 9,
+                  "pairs": 7
+                },
+                "best_M": {
+                  "n": 9,
+                  "pairs": 7
+                },
+                "C": {
+                  "n": 219,
+                  "pairs": 87
+                },
+                "best_C": {
+                  "n": 219,
+                  "pairs": 87
+                },
+                "neither": {
+                  "n": 31,
+                  "pairs": 23
+                },
+                "both": {
+                  "n": 78,
+                  "pairs": 47
+                }
+              },
+              "n1": {
+                "gain": {
+                  "n": 390,
+                  "pairs": 117
+                },
+                "M": {
+                  "n": 15,
+                  "pairs": 10
+                },
+                "best_M": {
+                  "n": 15,
+                  "pairs": 10
+                },
+                "C": {
+                  "n": 188,
+                  "pairs": 74
+                },
+                "best_C": {
+                  "n": 188,
+                  "pairs": 74
+                },
+                "neither": {
+                  "n": 39,
+                  "pairs": 29
+                },
+                "both": {
+                  "n": 73,
+                  "pairs": 39
+                }
+              },
+              "n4": {
+                "gain": {
+                  "n": 346,
+                  "pairs": 145
+                },
+                "M": {
+                  "n": 91,
+                  "pairs": 65
+                },
+                "best_M": {
+                  "n": 92,
+                  "pairs": 66
+                },
+                "C": {
+                  "n": 19,
+                  "pairs": 18
+                },
+                "best_C": {
+                  "n": 25,
+                  "pairs": 24
+                },
+                "neither": {
+                  "n": 38,
+                  "pairs": 30
+                },
+                "both": {
+                  "n": 160,
+                  "pairs": 106
+                }
+              }
+            },
+            "switches": {
+              "fixed": {
+                "double": {
+                  "n": 123,
+                  "pairs": 76
+                },
+                "forward": {
+                  "n": 33,
+                  "pairs": 25
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 33,
+                  "pairs": 25
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 114,
+                  "pairs": 72
+                },
+                "two_double": {
+                  "n": 7,
+                  "pairs": 7
+                },
+                "two_amounts_double": {
+                  "n": 7,
+                  "pairs": 7
+                },
+                "matched_forward": {
+                  "n": 30,
+                  "pairs": 24
+                },
+                "two_forward": {
+                  "n": 3,
+                  "pairs": 3
+                },
+                "two_amounts_forward": {
+                  "n": 3,
+                  "pairs": 3
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              },
+              "native": {
+                "double": {
+                  "n": 106,
+                  "pairs": 65
+                },
+                "forward": {
+                  "n": 21,
+                  "pairs": 17
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 21,
+                  "pairs": 17
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 101,
+                  "pairs": 61
+                },
+                "two_double": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "two_amounts_double": {
+                  "n": 4,
+                  "pairs": 4
+                },
+                "matched_forward": {
+                  "n": 20,
+                  "pairs": 16
+                },
+                "two_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              }
+            }
+          }
+        },
+        "9": {
+          "observed": {
+            "gains": {
+              "f1": {
+                "gain": {
+                  "n": 493,
+                  "pairs": 128
+                },
+                "M": {
+                  "n": 3,
+                  "pairs": 3
+                },
+                "best_M": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "C": {
+                  "n": 300,
+                  "pairs": 93
+                },
+                "best_C": {
+                  "n": 330,
+                  "pairs": 98
+                },
+                "neither": {
+                  "n": 27,
+                  "pairs": 16
+                },
+                "both": {
+                  "n": 131,
+                  "pairs": 59
+                }
+              },
+              "n1": {
+                "gain": {
+                  "n": 435,
+                  "pairs": 120
+                },
+                "M": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "best_M": {
+                  "n": 7,
+                  "pairs": 6
+                },
+                "C": {
+                  "n": 242,
+                  "pairs": 81
+                },
+                "best_C": {
+                  "n": 278,
+                  "pairs": 86
+                },
+                "neither": {
+                  "n": 36,
+                  "pairs": 26
+                },
+                "both": {
+                  "n": 114,
+                  "pairs": 54
+                }
+              },
+              "n4": {
+                "gain": {
+                  "n": 379,
+                  "pairs": 150
+                },
+                "M": {
+                  "n": 35,
+                  "pairs": 30
+                },
+                "best_M": {
+                  "n": 40,
+                  "pairs": 34
+                },
+                "C": {
+                  "n": 15,
+                  "pairs": 14
+                },
+                "best_C": {
+                  "n": 41,
+                  "pairs": 32
+                },
+                "neither": {
+                  "n": 17,
+                  "pairs": 13
+                },
+                "both": {
+                  "n": 281,
+                  "pairs": 139
+                }
+              }
+            },
+            "switches": {
+              "fixed": {
+                "double": {
+                  "n": 147,
+                  "pairs": 78
+                },
+                "forward": {
+                  "n": 9,
+                  "pairs": 8
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 11,
+                  "pairs": 10
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 142,
+                  "pairs": 75
+                },
+                "two_double": {
+                  "n": 7,
+                  "pairs": 7
+                },
+                "two_amounts_double": {
+                  "n": 7,
+                  "pairs": 7
+                },
+                "matched_forward": {
+                  "n": 8,
+                  "pairs": 7
+                },
+                "two_forward": {
+                  "n": 2,
+                  "pairs": 2
+                },
+                "two_amounts_forward": {
+                  "n": 2,
+                  "pairs": 2
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              },
+              "native": {
+                "double": {
+                  "n": 124,
+                  "pairs": 67
+                },
+                "forward": {
+                  "n": 3,
+                  "pairs": 3
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 4,
+                  "pairs": 4
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 121,
+                  "pairs": 66
+                },
+                "two_double": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "two_amounts_double": {
+                  "n": 4,
+                  "pairs": 4
+                },
+                "matched_forward": {
+                  "n": 3,
+                  "pairs": 3
+                },
+                "two_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              }
+            }
+          },
+          "forced": {
+            "gains": {
+              "f1": {
+                "gain": {
+                  "n": 438,
+                  "pairs": 124
+                },
+                "M": {
+                  "n": 1,
+                  "pairs": 1
+                },
+                "best_M": {
+                  "n": 2,
+                  "pairs": 2
+                },
+                "C": {
+                  "n": 142,
+                  "pairs": 67
+                },
+                "best_C": {
+                  "n": 161,
+                  "pairs": 71
+                },
+                "neither": {
+                  "n": 3,
+                  "pairs": 3
+                },
+                "both": {
+                  "n": 111,
+                  "pairs": 52
+                }
+              },
+              "n1": {
+                "gain": {
+                  "n": 390,
+                  "pairs": 117
+                },
+                "M": {
+                  "n": 1,
+                  "pairs": 1
+                },
+                "best_M": {
+                  "n": 2,
+                  "pairs": 2
+                },
+                "C": {
+                  "n": 114,
+                  "pairs": 55
+                },
+                "best_C": {
+                  "n": 137,
+                  "pairs": 64
+                },
+                "neither": {
+                  "n": 8,
+                  "pairs": 8
+                },
+                "both": {
+                  "n": 102,
+                  "pairs": 48
+                }
+              },
+              "n4": {
+                "gain": {
+                  "n": 346,
+                  "pairs": 145
+                },
+                "M": {
+                  "n": 22,
+                  "pairs": 19
+                },
+                "best_M": {
+                  "n": 26,
+                  "pairs": 23
+                },
+                "C": {
+                  "n": 4,
+                  "pairs": 4
+                },
+                "best_C": {
+                  "n": 21,
+                  "pairs": 17
+                },
+                "neither": {
+                  "n": 10,
+                  "pairs": 8
+                },
+                "both": {
+                  "n": 254,
+                  "pairs": 130
+                }
+              }
+            },
+            "switches": {
+              "fixed": {
+                "double": {
+                  "n": 123,
+                  "pairs": 76
+                },
+                "forward": {
+                  "n": 3,
+                  "pairs": 3
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 114,
+                  "pairs": 72
+                },
+                "two_double": {
+                  "n": 7,
+                  "pairs": 7
+                },
+                "two_amounts_double": {
+                  "n": 7,
+                  "pairs": 7
+                },
+                "matched_forward": {
+                  "n": 2,
+                  "pairs": 2
+                },
+                "two_forward": {
+                  "n": 1,
+                  "pairs": 1
+                },
+                "two_amounts_forward": {
+                  "n": 1,
+                  "pairs": 1
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              },
+              "native": {
+                "double": {
+                  "n": 106,
+                  "pairs": 65
+                },
+                "forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 101,
+                  "pairs": 61
+                },
+                "two_double": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "two_amounts_double": {
+                  "n": 4,
+                  "pairs": 4
+                },
+                "matched_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              }
+            }
+          }
+        }
+      },
+      "exact": {
+        "2": {
+          "observed": {
+            "gains": {
+              "f1": {
+                "gain": {
+                  "n": 465,
+                  "pairs": 125
+                },
+                "M": {
+                  "n": 21,
+                  "pairs": 16
+                },
+                "best_M": {
+                  "n": 21,
+                  "pairs": 16
+                },
+                "C": {
+                  "n": 292,
+                  "pairs": 96
+                },
+                "best_C": {
+                  "n": 292,
+                  "pairs": 96
+                },
+                "neither": {
+                  "n": 81,
+                  "pairs": 50
+                },
+                "both": {
+                  "n": 71,
+                  "pairs": 42
+                }
+              },
+              "n1": {
+                "gain": {
+                  "n": 418,
+                  "pairs": 119
+                },
+                "M": {
+                  "n": 17,
+                  "pairs": 12
+                },
+                "best_M": {
+                  "n": 17,
+                  "pairs": 12
+                },
+                "C": {
+                  "n": 248,
+                  "pairs": 87
+                },
+                "best_C": {
+                  "n": 248,
+                  "pairs": 87
+                },
+                "neither": {
+                  "n": 85,
+                  "pairs": 44
+                },
+                "both": {
+                  "n": 68,
+                  "pairs": 41
+                }
+              },
+              "n4": {
+                "gain": {
+                  "n": 364,
+                  "pairs": 146
+                },
+                "M": {
+                  "n": 164,
+                  "pairs": 95
+                },
+                "best_M": {
+                  "n": 164,
+                  "pairs": 95
+                },
+                "C": {
+                  "n": 21,
+                  "pairs": 19
+                },
+                "best_C": {
+                  "n": 21,
+                  "pairs": 19
+                },
+                "neither": {
+                  "n": 63,
+                  "pairs": 45
+                },
+                "both": {
+                  "n": 116,
+                  "pairs": 75
+                }
+              }
+            },
+            "switches": {
+              "fixed": {
+                "double": {
+                  "n": 139,
+                  "pairs": 74
+                },
+                "forward": {
+                  "n": 56,
+                  "pairs": 37
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 56,
+                  "pairs": 37
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 133,
+                  "pairs": 71
+                },
+                "two_double": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "two_amounts_double": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "matched_forward": {
+                  "n": 51,
+                  "pairs": 34
+                },
+                "two_forward": {
+                  "n": 3,
+                  "pairs": 3
+                },
+                "two_amounts_forward": {
+                  "n": 3,
+                  "pairs": 3
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              },
+              "native": {
+                "double": {
+                  "n": 117,
+                  "pairs": 65
+                },
+                "forward": {
+                  "n": 37,
+                  "pairs": 25
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 37,
+                  "pairs": 25
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 112,
+                  "pairs": 62
+                },
+                "two_double": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "two_amounts_double": {
+                  "n": 4,
+                  "pairs": 4
+                },
+                "matched_forward": {
+                  "n": 33,
+                  "pairs": 23
+                },
+                "two_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              }
+            }
+          },
+          "forced": {
+            "gains": {
+              "f1": {
+                "gain": {
+                  "n": 413,
+                  "pairs": 121
+                },
+                "M": {
+                  "n": 15,
+                  "pairs": 10
+                },
+                "best_M": {
+                  "n": 15,
+                  "pairs": 10
+                },
+                "C": {
+                  "n": 228,
+                  "pairs": 88
+                },
+                "best_C": {
+                  "n": 228,
+                  "pairs": 88
+                },
+                "neither": {
+                  "n": 51,
+                  "pairs": 36
+                },
+                "both": {
+                  "n": 60,
+                  "pairs": 40
+                }
+              },
+              "n1": {
+                "gain": {
+                  "n": 374,
+                  "pairs": 116
+                },
+                "M": {
+                  "n": 14,
+                  "pairs": 9
+                },
+                "best_M": {
+                  "n": 14,
+                  "pairs": 9
+                },
+                "C": {
+                  "n": 199,
+                  "pairs": 77
+                },
+                "best_C": {
+                  "n": 199,
+                  "pairs": 77
+                },
+                "neither": {
+                  "n": 48,
+                  "pairs": 34
+                },
+                "both": {
+                  "n": 61,
+                  "pairs": 37
+                }
+              },
+              "n4": {
+                "gain": {
+                  "n": 334,
+                  "pairs": 142
+                },
+                "M": {
+                  "n": 137,
+                  "pairs": 89
+                },
+                "best_M": {
+                  "n": 137,
+                  "pairs": 89
+                },
+                "C": {
+                  "n": 15,
+                  "pairs": 14
+                },
+                "best_C": {
+                  "n": 15,
+                  "pairs": 14
+                },
+                "neither": {
+                  "n": 55,
+                  "pairs": 41
+                },
+                "both": {
+                  "n": 105,
+                  "pairs": 71
+                }
+              }
+            },
+            "switches": {
+              "fixed": {
+                "double": {
+                  "n": 115,
+                  "pairs": 71
+                },
+                "forward": {
+                  "n": 38,
+                  "pairs": 29
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 38,
+                  "pairs": 29
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 106,
+                  "pairs": 67
+                },
+                "two_double": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "two_amounts_double": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "matched_forward": {
+                  "n": 32,
+                  "pairs": 25
+                },
+                "two_forward": {
+                  "n": 3,
+                  "pairs": 3
+                },
+                "two_amounts_forward": {
+                  "n": 3,
+                  "pairs": 3
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              },
+              "native": {
+                "double": {
+                  "n": 97,
+                  "pairs": 61
+                },
+                "forward": {
+                  "n": 25,
+                  "pairs": 19
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 25,
+                  "pairs": 19
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 93,
+                  "pairs": 59
+                },
+                "two_double": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "two_amounts_double": {
+                  "n": 4,
+                  "pairs": 4
+                },
+                "matched_forward": {
+                  "n": 22,
+                  "pairs": 18
+                },
+                "two_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              }
+            }
+          }
+        },
+        "3": {
+          "observed": {
+            "gains": {
+              "f1": {
+                "gain": {
+                  "n": 465,
+                  "pairs": 125
+                },
+                "M": {
+                  "n": 21,
+                  "pairs": 16
+                },
+                "best_M": {
+                  "n": 21,
+                  "pairs": 16
+                },
+                "C": {
+                  "n": 284,
+                  "pairs": 95
+                },
+                "best_C": {
+                  "n": 284,
+                  "pairs": 95
+                },
+                "neither": {
+                  "n": 81,
+                  "pairs": 50
+                },
+                "both": {
+                  "n": 79,
+                  "pairs": 46
+                }
+              },
+              "n1": {
+                "gain": {
+                  "n": 418,
+                  "pairs": 119
+                },
+                "M": {
+                  "n": 17,
+                  "pairs": 12
+                },
+                "best_M": {
+                  "n": 17,
+                  "pairs": 12
+                },
+                "C": {
+                  "n": 246,
+                  "pairs": 87
+                },
+                "best_C": {
+                  "n": 246,
+                  "pairs": 87
+                },
+                "neither": {
+                  "n": 85,
+                  "pairs": 44
+                },
+                "both": {
+                  "n": 70,
+                  "pairs": 42
+                }
+              },
+              "n4": {
+                "gain": {
+                  "n": 364,
+                  "pairs": 146
+                },
+                "M": {
+                  "n": 123,
+                  "pairs": 77
+                },
+                "best_M": {
+                  "n": 123,
+                  "pairs": 77
+                },
+                "C": {
+                  "n": 21,
+                  "pairs": 19
+                },
+                "best_C": {
+                  "n": 26,
+                  "pairs": 24
+                },
+                "neither": {
+                  "n": 58,
+                  "pairs": 40
+                },
+                "both": {
+                  "n": 157,
+                  "pairs": 101
+                }
+              }
+            },
+            "switches": {
+              "fixed": {
+                "double": {
+                  "n": 139,
+                  "pairs": 74
+                },
+                "forward": {
+                  "n": 54,
+                  "pairs": 36
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 54,
+                  "pairs": 36
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 133,
+                  "pairs": 71
+                },
+                "two_double": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "two_amounts_double": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "matched_forward": {
+                  "n": 50,
+                  "pairs": 34
+                },
+                "two_forward": {
+                  "n": 3,
+                  "pairs": 3
+                },
+                "two_amounts_forward": {
+                  "n": 3,
+                  "pairs": 3
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              },
+              "native": {
+                "double": {
+                  "n": 117,
+                  "pairs": 65
+                },
+                "forward": {
+                  "n": 36,
+                  "pairs": 24
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 36,
+                  "pairs": 24
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 112,
+                  "pairs": 62
+                },
+                "two_double": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "two_amounts_double": {
+                  "n": 4,
+                  "pairs": 4
+                },
+                "matched_forward": {
+                  "n": 32,
+                  "pairs": 22
+                },
+                "two_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              }
+            }
+          },
+          "forced": {
+            "gains": {
+              "f1": {
+                "gain": {
+                  "n": 413,
+                  "pairs": 121
+                },
+                "M": {
+                  "n": 15,
+                  "pairs": 10
+                },
+                "best_M": {
+                  "n": 15,
+                  "pairs": 10
+                },
+                "C": {
+                  "n": 193,
+                  "pairs": 80
+                },
+                "best_C": {
+                  "n": 193,
+                  "pairs": 80
+                },
+                "neither": {
+                  "n": 48,
+                  "pairs": 33
+                },
+                "both": {
+                  "n": 66,
+                  "pairs": 43
+                }
+              },
+              "n1": {
+                "gain": {
+                  "n": 374,
+                  "pairs": 116
+                },
+                "M": {
+                  "n": 14,
+                  "pairs": 9
+                },
+                "best_M": {
+                  "n": 14,
+                  "pairs": 9
+                },
+                "C": {
+                  "n": 185,
+                  "pairs": 75
+                },
+                "best_C": {
+                  "n": 185,
+                  "pairs": 75
+                },
+                "neither": {
+                  "n": 42,
+                  "pairs": 32
+                },
+                "both": {
+                  "n": 62,
+                  "pairs": 38
+                }
+              },
+              "n4": {
+                "gain": {
+                  "n": 334,
+                  "pairs": 142
+                },
+                "M": {
+                  "n": 96,
+                  "pairs": 68
+                },
+                "best_M": {
+                  "n": 96,
+                  "pairs": 68
+                },
+                "C": {
+                  "n": 15,
+                  "pairs": 14
+                },
+                "best_C": {
+                  "n": 19,
+                  "pairs": 18
+                },
+                "neither": {
+                  "n": 46,
+                  "pairs": 35
+                },
+                "both": {
+                  "n": 143,
+                  "pairs": 96
+                }
+              }
+            },
+            "switches": {
+              "fixed": {
+                "double": {
+                  "n": 115,
+                  "pairs": 71
+                },
+                "forward": {
+                  "n": 32,
+                  "pairs": 24
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 32,
+                  "pairs": 24
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 106,
+                  "pairs": 67
+                },
+                "two_double": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "two_amounts_double": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "matched_forward": {
+                  "n": 28,
+                  "pairs": 22
+                },
+                "two_forward": {
+                  "n": 3,
+                  "pairs": 3
+                },
+                "two_amounts_forward": {
+                  "n": 3,
+                  "pairs": 3
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              },
+              "native": {
+                "double": {
+                  "n": 97,
+                  "pairs": 61
+                },
+                "forward": {
+                  "n": 22,
+                  "pairs": 17
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 22,
+                  "pairs": 17
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 93,
+                  "pairs": 59
+                },
+                "two_double": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "two_amounts_double": {
+                  "n": 4,
+                  "pairs": 4
+                },
+                "matched_forward": {
+                  "n": 20,
+                  "pairs": 17
+                },
+                "two_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              }
+            }
+          }
+        },
+        "9": {
+          "observed": {
+            "gains": {
+              "f1": {
+                "gain": {
+                  "n": 465,
+                  "pairs": 125
+                },
+                "M": {
+                  "n": 6,
+                  "pairs": 6
+                },
+                "best_M": {
+                  "n": 8,
+                  "pairs": 8
+                },
+                "C": {
+                  "n": 263,
+                  "pairs": 86
+                },
+                "best_C": {
+                  "n": 305,
+                  "pairs": 93
+                },
+                "neither": {
+                  "n": 33,
+                  "pairs": 20
+                },
+                "both": {
+                  "n": 119,
+                  "pairs": 52
+                }
+              },
+              "n1": {
+                "gain": {
+                  "n": 418,
+                  "pairs": 119
+                },
+                "M": {
+                  "n": 4,
+                  "pairs": 4
+                },
+                "best_M": {
+                  "n": 6,
+                  "pairs": 5
+                },
+                "C": {
+                  "n": 224,
+                  "pairs": 77
+                },
+                "best_C": {
+                  "n": 270,
+                  "pairs": 86
+                },
+                "neither": {
+                  "n": 36,
+                  "pairs": 24
+                },
+                "both": {
+                  "n": 106,
+                  "pairs": 51
+                }
+              },
+              "n4": {
+                "gain": {
+                  "n": 364,
+                  "pairs": 146
+                },
+                "M": {
+                  "n": 38,
+                  "pairs": 32
+                },
+                "best_M": {
+                  "n": 45,
+                  "pairs": 37
+                },
+                "C": {
+                  "n": 12,
+                  "pairs": 11
+                },
+                "best_C": {
+                  "n": 34,
+                  "pairs": 26
+                },
+                "neither": {
+                  "n": 22,
+                  "pairs": 17
+                },
+                "both": {
+                  "n": 263,
+                  "pairs": 133
+                }
+              }
+            },
+            "switches": {
+              "fixed": {
+                "double": {
+                  "n": 139,
+                  "pairs": 74
+                },
+                "forward": {
+                  "n": 8,
+                  "pairs": 8
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 11,
+                  "pairs": 11
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 133,
+                  "pairs": 71
+                },
+                "two_double": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "two_amounts_double": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "matched_forward": {
+                  "n": 7,
+                  "pairs": 7
+                },
+                "two_forward": {
+                  "n": 1,
+                  "pairs": 1
+                },
+                "two_amounts_forward": {
+                  "n": 1,
+                  "pairs": 1
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              },
+              "native": {
+                "double": {
+                  "n": 117,
+                  "pairs": 65
+                },
+                "forward": {
+                  "n": 3,
+                  "pairs": 3
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 6,
+                  "pairs": 6
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 112,
+                  "pairs": 62
+                },
+                "two_double": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "two_amounts_double": {
+                  "n": 4,
+                  "pairs": 4
+                },
+                "matched_forward": {
+                  "n": 3,
+                  "pairs": 3
+                },
+                "two_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              }
+            }
+          },
+          "forced": {
+            "gains": {
+              "f1": {
+                "gain": {
+                  "n": 413,
+                  "pairs": 121
+                },
+                "M": {
+                  "n": 3,
+                  "pairs": 3
+                },
+                "best_M": {
+                  "n": 4,
+                  "pairs": 4
+                },
+                "C": {
+                  "n": 123,
+                  "pairs": 61
+                },
+                "best_C": {
+                  "n": 145,
+                  "pairs": 68
+                },
+                "neither": {
+                  "n": 7,
+                  "pairs": 6
+                },
+                "both": {
+                  "n": 101,
+                  "pairs": 47
+                }
+              },
+              "n1": {
+                "gain": {
+                  "n": 374,
+                  "pairs": 116
+                },
+                "M": {
+                  "n": 1,
+                  "pairs": 1
+                },
+                "best_M": {
+                  "n": 2,
+                  "pairs": 2
+                },
+                "C": {
+                  "n": 113,
+                  "pairs": 54
+                },
+                "best_C": {
+                  "n": 135,
+                  "pairs": 63
+                },
+                "neither": {
+                  "n": 7,
+                  "pairs": 6
+                },
+                "both": {
+                  "n": 93,
+                  "pairs": 45
+                }
+              },
+              "n4": {
+                "gain": {
+                  "n": 334,
+                  "pairs": 142
+                },
+                "M": {
+                  "n": 26,
+                  "pairs": 23
+                },
+                "best_M": {
+                  "n": 30,
+                  "pairs": 27
+                },
+                "C": {
+                  "n": 3,
+                  "pairs": 3
+                },
+                "best_C": {
+                  "n": 20,
+                  "pairs": 15
+                },
+                "neither": {
+                  "n": 13,
+                  "pairs": 11
+                },
+                "both": {
+                  "n": 230,
+                  "pairs": 124
+                }
+              }
+            },
+            "switches": {
+              "fixed": {
+                "double": {
+                  "n": 115,
+                  "pairs": 71
+                },
+                "forward": {
+                  "n": 4,
+                  "pairs": 4
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 6,
+                  "pairs": 6
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 106,
+                  "pairs": 67
+                },
+                "two_double": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "two_amounts_double": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "matched_forward": {
+                  "n": 3,
+                  "pairs": 3
+                },
+                "two_forward": {
+                  "n": 1,
+                  "pairs": 1
+                },
+                "two_amounts_forward": {
+                  "n": 1,
+                  "pairs": 1
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              },
+              "native": {
+                "double": {
+                  "n": 97,
+                  "pairs": 61
+                },
+                "forward": {
+                  "n": 1,
+                  "pairs": 1
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 1,
+                  "pairs": 1
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 93,
+                  "pairs": 59
+                },
+                "two_double": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "two_amounts_double": {
+                  "n": 4,
+                  "pairs": 4
+                },
+                "matched_forward": {
+                  "n": 1,
+                  "pairs": 1
+                },
+                "two_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "7": {
+      "score": {
+        "2": {
+          "observed": {
+            "gains": {
+              "f1": {
+                "gain": {
+                  "n": 460,
+                  "pairs": 153
+                },
+                "M": {
+                  "n": 15,
+                  "pairs": 15
+                },
+                "best_M": {
+                  "n": 15,
+                  "pairs": 15
+                },
+                "C": {
+                  "n": 330,
+                  "pairs": 125
+                },
+                "best_C": {
+                  "n": 330,
+                  "pairs": 125
+                },
+                "neither": {
+                  "n": 42,
+                  "pairs": 37
+                },
+                "both": {
+                  "n": 73,
+                  "pairs": 54
+                }
+              },
+              "n1": {
+                "gain": {
+                  "n": 515,
+                  "pairs": 154
+                },
+                "M": {
+                  "n": 12,
+                  "pairs": 12
+                },
+                "best_M": {
+                  "n": 12,
+                  "pairs": 12
+                },
+                "C": {
+                  "n": 366,
+                  "pairs": 117
+                },
+                "best_C": {
+                  "n": 366,
+                  "pairs": 117
+                },
+                "neither": {
+                  "n": 47,
+                  "pairs": 42
+                },
+                "both": {
+                  "n": 90,
+                  "pairs": 67
+                }
+              },
+              "n4": {
+                "gain": {
+                  "n": 184,
+                  "pairs": 108
+                },
+                "M": {
+                  "n": 48,
+                  "pairs": 42
+                },
+                "best_M": {
+                  "n": 48,
+                  "pairs": 42
+                },
+                "C": {
+                  "n": 63,
+                  "pairs": 48
+                },
+                "best_C": {
+                  "n": 63,
+                  "pairs": 48
+                },
+                "neither": {
+                  "n": 50,
+                  "pairs": 45
+                },
+                "both": {
+                  "n": 23,
+                  "pairs": 22
+                }
+              }
+            },
+            "switches": {
+              "fixed": {
+                "double": {
+                  "n": 68,
+                  "pairs": 52
+                },
+                "forward": {
+                  "n": 10,
+                  "pairs": 10
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 10,
+                  "pairs": 10
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 64,
+                  "pairs": 48
+                },
+                "two_double": {
+                  "n": 2,
+                  "pairs": 2
+                },
+                "two_amounts_double": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_forward": {
+                  "n": 9,
+                  "pairs": 9
+                },
+                "two_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              },
+              "native": {
+                "double": {
+                  "n": 66,
+                  "pairs": 49
+                },
+                "forward": {
+                  "n": 13,
+                  "pairs": 11
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 13,
+                  "pairs": 11
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 63,
+                  "pairs": 46
+                },
+                "two_double": {
+                  "n": 2,
+                  "pairs": 2
+                },
+                "two_amounts_double": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_forward": {
+                  "n": 12,
+                  "pairs": 10
+                },
+                "two_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              }
+            }
+          },
+          "forced": {
+            "gains": {
+              "f1": {
+                "gain": {
+                  "n": 388,
+                  "pairs": 144
+                },
+                "M": {
+                  "n": 12,
+                  "pairs": 12
+                },
+                "best_M": {
+                  "n": 12,
+                  "pairs": 12
+                },
+                "C": {
+                  "n": 244,
+                  "pairs": 106
+                },
+                "best_C": {
+                  "n": 244,
+                  "pairs": 106
+                },
+                "neither": {
+                  "n": 27,
+                  "pairs": 25
+                },
+                "both": {
+                  "n": 51,
+                  "pairs": 41
+                }
+              },
+              "n1": {
+                "gain": {
+                  "n": 431,
+                  "pairs": 146
+                },
+                "M": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "best_M": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "C": {
+                  "n": 265,
+                  "pairs": 106
+                },
+                "best_C": {
+                  "n": 265,
+                  "pairs": 106
+                },
+                "neither": {
+                  "n": 23,
+                  "pairs": 20
+                },
+                "both": {
+                  "n": 60,
+                  "pairs": 48
+                }
+              },
+              "n4": {
+                "gain": {
+                  "n": 139,
+                  "pairs": 94
+                },
+                "M": {
+                  "n": 35,
+                  "pairs": 31
+                },
+                "best_M": {
+                  "n": 35,
+                  "pairs": 31
+                },
+                "C": {
+                  "n": 42,
+                  "pairs": 33
+                },
+                "best_C": {
+                  "n": 42,
+                  "pairs": 33
+                },
+                "neither": {
+                  "n": 28,
+                  "pairs": 27
+                },
+                "both": {
+                  "n": 13,
+                  "pairs": 13
+                }
+              }
+            },
+            "switches": {
+              "fixed": {
+                "double": {
+                  "n": 31,
+                  "pairs": 27
+                },
+                "forward": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 30,
+                  "pairs": 26
+                },
+                "two_double": {
+                  "n": 2,
+                  "pairs": 2
+                },
+                "two_amounts_double": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_forward": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "two_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              },
+              "native": {
+                "double": {
+                  "n": 45,
+                  "pairs": 36
+                },
+                "forward": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 41,
+                  "pairs": 34
+                },
+                "two_double": {
+                  "n": 2,
+                  "pairs": 2
+                },
+                "two_amounts_double": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_forward": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "two_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              }
+            }
+          }
+        },
+        "3": {
+          "observed": {
+            "gains": {
+              "f1": {
+                "gain": {
+                  "n": 460,
+                  "pairs": 153
+                },
+                "M": {
+                  "n": 14,
+                  "pairs": 14
+                },
+                "best_M": {
+                  "n": 14,
+                  "pairs": 14
+                },
+                "C": {
+                  "n": 323,
+                  "pairs": 125
+                },
+                "best_C": {
+                  "n": 323,
+                  "pairs": 125
+                },
+                "neither": {
+                  "n": 42,
+                  "pairs": 37
+                },
+                "both": {
+                  "n": 81,
+                  "pairs": 60
+                }
+              },
+              "n1": {
+                "gain": {
+                  "n": 515,
+                  "pairs": 154
+                },
+                "M": {
+                  "n": 10,
+                  "pairs": 10
+                },
+                "best_M": {
+                  "n": 10,
+                  "pairs": 10
+                },
+                "C": {
+                  "n": 359,
+                  "pairs": 114
+                },
+                "best_C": {
+                  "n": 359,
+                  "pairs": 114
+                },
+                "neither": {
+                  "n": 47,
+                  "pairs": 42
+                },
+                "both": {
+                  "n": 99,
+                  "pairs": 72
+                }
+              },
+              "n4": {
+                "gain": {
+                  "n": 184,
+                  "pairs": 108
+                },
+                "M": {
+                  "n": 38,
+                  "pairs": 32
+                },
+                "best_M": {
+                  "n": 39,
+                  "pairs": 33
+                },
+                "C": {
+                  "n": 57,
+                  "pairs": 45
+                },
+                "best_C": {
+                  "n": 58,
+                  "pairs": 46
+                },
+                "neither": {
+                  "n": 48,
+                  "pairs": 43
+                },
+                "both": {
+                  "n": 39,
+                  "pairs": 38
+                }
+              }
+            },
+            "switches": {
+              "fixed": {
+                "double": {
+                  "n": 68,
+                  "pairs": 52
+                },
+                "forward": {
+                  "n": 10,
+                  "pairs": 10
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 11,
+                  "pairs": 11
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 64,
+                  "pairs": 48
+                },
+                "two_double": {
+                  "n": 2,
+                  "pairs": 2
+                },
+                "two_amounts_double": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_forward": {
+                  "n": 9,
+                  "pairs": 9
+                },
+                "two_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              },
+              "native": {
+                "double": {
+                  "n": 66,
+                  "pairs": 49
+                },
+                "forward": {
+                  "n": 13,
+                  "pairs": 11
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 14,
+                  "pairs": 12
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 63,
+                  "pairs": 46
+                },
+                "two_double": {
+                  "n": 2,
+                  "pairs": 2
+                },
+                "two_amounts_double": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_forward": {
+                  "n": 12,
+                  "pairs": 10
+                },
+                "two_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              }
+            }
+          },
+          "forced": {
+            "gains": {
+              "f1": {
+                "gain": {
+                  "n": 388,
+                  "pairs": 144
+                },
+                "M": {
+                  "n": 11,
+                  "pairs": 11
+                },
+                "best_M": {
+                  "n": 11,
+                  "pairs": 11
+                },
+                "C": {
+                  "n": 210,
+                  "pairs": 100
+                },
+                "best_C": {
+                  "n": 210,
+                  "pairs": 100
+                },
+                "neither": {
+                  "n": 23,
+                  "pairs": 22
+                },
+                "both": {
+                  "n": 59,
+                  "pairs": 47
+                }
+              },
+              "n1": {
+                "gain": {
+                  "n": 431,
+                  "pairs": 146
+                },
+                "M": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "best_M": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "C": {
+                  "n": 233,
+                  "pairs": 103
+                },
+                "best_C": {
+                  "n": 233,
+                  "pairs": 103
+                },
+                "neither": {
+                  "n": 18,
+                  "pairs": 17
+                },
+                "both": {
+                  "n": 68,
+                  "pairs": 54
+                }
+              },
+              "n4": {
+                "gain": {
+                  "n": 139,
+                  "pairs": 94
+                },
+                "M": {
+                  "n": 26,
+                  "pairs": 22
+                },
+                "best_M": {
+                  "n": 27,
+                  "pairs": 23
+                },
+                "C": {
+                  "n": 31,
+                  "pairs": 25
+                },
+                "best_C": {
+                  "n": 32,
+                  "pairs": 26
+                },
+                "neither": {
+                  "n": 20,
+                  "pairs": 19
+                },
+                "both": {
+                  "n": 27,
+                  "pairs": 27
+                }
+              }
+            },
+            "switches": {
+              "fixed": {
+                "double": {
+                  "n": 31,
+                  "pairs": 27
+                },
+                "forward": {
+                  "n": 4,
+                  "pairs": 4
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 30,
+                  "pairs": 26
+                },
+                "two_double": {
+                  "n": 2,
+                  "pairs": 2
+                },
+                "two_amounts_double": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_forward": {
+                  "n": 4,
+                  "pairs": 4
+                },
+                "two_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              },
+              "native": {
+                "double": {
+                  "n": 45,
+                  "pairs": 36
+                },
+                "forward": {
+                  "n": 4,
+                  "pairs": 4
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 41,
+                  "pairs": 34
+                },
+                "two_double": {
+                  "n": 2,
+                  "pairs": 2
+                },
+                "two_amounts_double": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_forward": {
+                  "n": 4,
+                  "pairs": 4
+                },
+                "two_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              }
+            }
+          }
+        },
+        "9": {
+          "observed": {
+            "gains": {
+              "f1": {
+                "gain": {
+                  "n": 460,
+                  "pairs": 153
+                },
+                "M": {
+                  "n": 2,
+                  "pairs": 2
+                },
+                "best_M": {
+                  "n": 3,
+                  "pairs": 3
+                },
+                "C": {
+                  "n": 299,
+                  "pairs": 114
+                },
+                "best_C": {
+                  "n": 325,
+                  "pairs": 115
+                },
+                "neither": {
+                  "n": 11,
+                  "pairs": 11
+                },
+                "both": {
+                  "n": 121,
+                  "pairs": 81
+                }
+              },
+              "n1": {
+                "gain": {
+                  "n": 515,
+                  "pairs": 154
+                },
+                "M": {
+                  "n": 2,
+                  "pairs": 2
+                },
+                "best_M": {
+                  "n": 4,
+                  "pairs": 4
+                },
+                "C": {
+                  "n": 341,
+                  "pairs": 113
+                },
+                "best_C": {
+                  "n": 370,
+                  "pairs": 117
+                },
+                "neither": {
+                  "n": 13,
+                  "pairs": 12
+                },
+                "both": {
+                  "n": 128,
+                  "pairs": 85
+                }
+              },
+              "n4": {
+                "gain": {
+                  "n": 184,
+                  "pairs": 108
+                },
+                "M": {
+                  "n": 14,
+                  "pairs": 14
+                },
+                "best_M": {
+                  "n": 20,
+                  "pairs": 20
+                },
+                "C": {
+                  "n": 44,
+                  "pairs": 36
+                },
+                "best_C": {
+                  "n": 66,
+                  "pairs": 52
+                },
+                "neither": {
+                  "n": 7,
+                  "pairs": 7
+                },
+                "both": {
+                  "n": 91,
+                  "pairs": 66
+                }
+              }
+            },
+            "switches": {
+              "fixed": {
+                "double": {
+                  "n": 68,
+                  "pairs": 52
+                },
+                "forward": {
+                  "n": 3,
+                  "pairs": 3
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 6,
+                  "pairs": 6
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 64,
+                  "pairs": 48
+                },
+                "two_double": {
+                  "n": 2,
+                  "pairs": 2
+                },
+                "two_amounts_double": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_forward": {
+                  "n": 3,
+                  "pairs": 3
+                },
+                "two_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              },
+              "native": {
+                "double": {
+                  "n": 66,
+                  "pairs": 49
+                },
+                "forward": {
+                  "n": 3,
+                  "pairs": 3
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 63,
+                  "pairs": 46
+                },
+                "two_double": {
+                  "n": 2,
+                  "pairs": 2
+                },
+                "two_amounts_double": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_forward": {
+                  "n": 3,
+                  "pairs": 3
+                },
+                "two_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              }
+            }
+          },
+          "forced": {
+            "gains": {
+              "f1": {
+                "gain": {
+                  "n": 388,
+                  "pairs": 144
+                },
+                "M": {
+                  "n": 1,
+                  "pairs": 1
+                },
+                "best_M": {
+                  "n": 1,
+                  "pairs": 1
+                },
+                "C": {
+                  "n": 117,
+                  "pairs": 72
+                },
+                "best_C": {
+                  "n": 129,
+                  "pairs": 78
+                },
+                "neither": {
+                  "n": 2,
+                  "pairs": 2
+                },
+                "both": {
+                  "n": 95,
+                  "pairs": 66
+                }
+              },
+              "n1": {
+                "gain": {
+                  "n": 431,
+                  "pairs": 146
+                },
+                "M": {
+                  "n": 1,
+                  "pairs": 1
+                },
+                "best_M": {
+                  "n": 2,
+                  "pairs": 2
+                },
+                "C": {
+                  "n": 129,
+                  "pairs": 72
+                },
+                "best_C": {
+                  "n": 141,
+                  "pairs": 77
+                },
+                "neither": {
+                  "n": 1,
+                  "pairs": 1
+                },
+                "both": {
+                  "n": 97,
+                  "pairs": 70
+                }
+              },
+              "n4": {
+                "gain": {
+                  "n": 139,
+                  "pairs": 94
+                },
+                "M": {
+                  "n": 4,
+                  "pairs": 4
+                },
+                "best_M": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "C": {
+                  "n": 18,
+                  "pairs": 17
+                },
+                "best_C": {
+                  "n": 25,
+                  "pairs": 24
+                },
+                "neither": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "both": {
+                  "n": 60,
+                  "pairs": 48
+                }
+              }
+            },
+            "switches": {
+              "fixed": {
+                "double": {
+                  "n": 31,
+                  "pairs": 27
+                },
+                "forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 30,
+                  "pairs": 26
+                },
+                "two_double": {
+                  "n": 2,
+                  "pairs": 2
+                },
+                "two_amounts_double": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              },
+              "native": {
+                "double": {
+                  "n": 45,
+                  "pairs": 36
+                },
+                "forward": {
+                  "n": 1,
+                  "pairs": 1
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 1,
+                  "pairs": 1
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 41,
+                  "pairs": 34
+                },
+                "two_double": {
+                  "n": 2,
+                  "pairs": 2
+                },
+                "two_amounts_double": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_forward": {
+                  "n": 1,
+                  "pairs": 1
+                },
+                "two_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              }
+            }
+          }
+        }
+      },
+      "exact": {
+        "2": {
+          "observed": {
+            "gains": {
+              "f1": {
+                "gain": {
+                  "n": 425,
+                  "pairs": 144
+                },
+                "M": {
+                  "n": 32,
+                  "pairs": 25
+                },
+                "best_M": {
+                  "n": 32,
+                  "pairs": 25
+                },
+                "C": {
+                  "n": 257,
+                  "pairs": 113
+                },
+                "best_C": {
+                  "n": 257,
+                  "pairs": 113
+                },
+                "neither": {
+                  "n": 91,
+                  "pairs": 63
+                },
+                "both": {
+                  "n": 45,
+                  "pairs": 36
+                }
+              },
+              "n1": {
+                "gain": {
+                  "n": 430,
+                  "pairs": 138
+                },
+                "M": {
+                  "n": 30,
+                  "pairs": 25
+                },
+                "best_M": {
+                  "n": 30,
+                  "pairs": 25
+                },
+                "C": {
+                  "n": 240,
+                  "pairs": 98
+                },
+                "best_C": {
+                  "n": 240,
+                  "pairs": 98
+                },
+                "neither": {
+                  "n": 115,
+                  "pairs": 77
+                },
+                "both": {
+                  "n": 45,
+                  "pairs": 37
+                }
+              },
+              "n4": {
+                "gain": {
+                  "n": 185,
+                  "pairs": 117
+                },
+                "M": {
+                  "n": 48,
+                  "pairs": 46
+                },
+                "best_M": {
+                  "n": 48,
+                  "pairs": 46
+                },
+                "C": {
+                  "n": 61,
+                  "pairs": 50
+                },
+                "best_C": {
+                  "n": 61,
+                  "pairs": 50
+                },
+                "neither": {
+                  "n": 56,
+                  "pairs": 50
+                },
+                "both": {
+                  "n": 20,
+                  "pairs": 20
+                }
+              }
+            },
+            "switches": {
+              "fixed": {
+                "double": {
+                  "n": 74,
+                  "pairs": 55
+                },
+                "forward": {
+                  "n": 10,
+                  "pairs": 10
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 10,
+                  "pairs": 10
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 68,
+                  "pairs": 51
+                },
+                "two_double": {
+                  "n": 7,
+                  "pairs": 7
+                },
+                "two_amounts_double": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_forward": {
+                  "n": 8,
+                  "pairs": 8
+                },
+                "two_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              },
+              "native": {
+                "double": {
+                  "n": 69,
+                  "pairs": 54
+                },
+                "forward": {
+                  "n": 13,
+                  "pairs": 13
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 13,
+                  "pairs": 13
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 63,
+                  "pairs": 50
+                },
+                "two_double": {
+                  "n": 2,
+                  "pairs": 2
+                },
+                "two_amounts_double": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_forward": {
+                  "n": 10,
+                  "pairs": 10
+                },
+                "two_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              }
+            }
+          },
+          "forced": {
+            "gains": {
+              "f1": {
+                "gain": {
+                  "n": 363,
+                  "pairs": 136
+                },
+                "M": {
+                  "n": 23,
+                  "pairs": 19
+                },
+                "best_M": {
+                  "n": 23,
+                  "pairs": 19
+                },
+                "C": {
+                  "n": 197,
+                  "pairs": 95
+                },
+                "best_C": {
+                  "n": 197,
+                  "pairs": 95
+                },
+                "neither": {
+                  "n": 57,
+                  "pairs": 46
+                },
+                "both": {
+                  "n": 36,
+                  "pairs": 29
+                }
+              },
+              "n1": {
+                "gain": {
+                  "n": 364,
+                  "pairs": 134
+                },
+                "M": {
+                  "n": 16,
+                  "pairs": 12
+                },
+                "best_M": {
+                  "n": 16,
+                  "pairs": 12
+                },
+                "C": {
+                  "n": 183,
+                  "pairs": 87
+                },
+                "best_C": {
+                  "n": 183,
+                  "pairs": 87
+                },
+                "neither": {
+                  "n": 70,
+                  "pairs": 46
+                },
+                "both": {
+                  "n": 28,
+                  "pairs": 23
+                }
+              },
+              "n4": {
+                "gain": {
+                  "n": 140,
+                  "pairs": 96
+                },
+                "M": {
+                  "n": 31,
+                  "pairs": 29
+                },
+                "best_M": {
+                  "n": 31,
+                  "pairs": 29
+                },
+                "C": {
+                  "n": 44,
+                  "pairs": 37
+                },
+                "best_C": {
+                  "n": 44,
+                  "pairs": 37
+                },
+                "neither": {
+                  "n": 31,
+                  "pairs": 28
+                },
+                "both": {
+                  "n": 11,
+                  "pairs": 11
+                }
+              }
+            },
+            "switches": {
+              "fixed": {
+                "double": {
+                  "n": 44,
+                  "pairs": 36
+                },
+                "forward": {
+                  "n": 4,
+                  "pairs": 4
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 4,
+                  "pairs": 4
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 42,
+                  "pairs": 34
+                },
+                "two_double": {
+                  "n": 7,
+                  "pairs": 7
+                },
+                "two_amounts_double": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_forward": {
+                  "n": 4,
+                  "pairs": 4
+                },
+                "two_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              },
+              "native": {
+                "double": {
+                  "n": 51,
+                  "pairs": 39
+                },
+                "forward": {
+                  "n": 8,
+                  "pairs": 8
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 8,
+                  "pairs": 8
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 44,
+                  "pairs": 35
+                },
+                "two_double": {
+                  "n": 2,
+                  "pairs": 2
+                },
+                "two_amounts_double": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_forward": {
+                  "n": 7,
+                  "pairs": 7
+                },
+                "two_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              }
+            }
+          }
+        },
+        "3": {
+          "observed": {
+            "gains": {
+              "f1": {
+                "gain": {
+                  "n": 425,
+                  "pairs": 144
+                },
+                "M": {
+                  "n": 29,
+                  "pairs": 23
+                },
+                "best_M": {
+                  "n": 30,
+                  "pairs": 24
+                },
+                "C": {
+                  "n": 254,
+                  "pairs": 113
+                },
+                "best_C": {
+                  "n": 255,
+                  "pairs": 113
+                },
+                "neither": {
+                  "n": 89,
+                  "pairs": 63
+                },
+                "both": {
+                  "n": 51,
+                  "pairs": 40
+                }
+              },
+              "n1": {
+                "gain": {
+                  "n": 430,
+                  "pairs": 138
+                },
+                "M": {
+                  "n": 27,
+                  "pairs": 22
+                },
+                "best_M": {
+                  "n": 29,
+                  "pairs": 22
+                },
+                "C": {
+                  "n": 239,
+                  "pairs": 98
+                },
+                "best_C": {
+                  "n": 240,
+                  "pairs": 98
+                },
+                "neither": {
+                  "n": 112,
+                  "pairs": 74
+                },
+                "both": {
+                  "n": 49,
+                  "pairs": 41
+                }
+              },
+              "n4": {
+                "gain": {
+                  "n": 185,
+                  "pairs": 117
+                },
+                "M": {
+                  "n": 32,
+                  "pairs": 31
+                },
+                "best_M": {
+                  "n": 34,
+                  "pairs": 31
+                },
+                "C": {
+                  "n": 56,
+                  "pairs": 45
+                },
+                "best_C": {
+                  "n": 58,
+                  "pairs": 47
+                },
+                "neither": {
+                  "n": 52,
+                  "pairs": 47
+                },
+                "both": {
+                  "n": 41,
+                  "pairs": 39
+                }
+              }
+            },
+            "switches": {
+              "fixed": {
+                "double": {
+                  "n": 74,
+                  "pairs": 55
+                },
+                "forward": {
+                  "n": 9,
+                  "pairs": 9
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 9,
+                  "pairs": 9
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 68,
+                  "pairs": 51
+                },
+                "two_double": {
+                  "n": 7,
+                  "pairs": 7
+                },
+                "two_amounts_double": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_forward": {
+                  "n": 7,
+                  "pairs": 7
+                },
+                "two_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              },
+              "native": {
+                "double": {
+                  "n": 69,
+                  "pairs": 54
+                },
+                "forward": {
+                  "n": 10,
+                  "pairs": 10
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 10,
+                  "pairs": 10
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 63,
+                  "pairs": 50
+                },
+                "two_double": {
+                  "n": 2,
+                  "pairs": 2
+                },
+                "two_amounts_double": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_forward": {
+                  "n": 8,
+                  "pairs": 8
+                },
+                "two_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              }
+            }
+          },
+          "forced": {
+            "gains": {
+              "f1": {
+                "gain": {
+                  "n": 363,
+                  "pairs": 136
+                },
+                "M": {
+                  "n": 20,
+                  "pairs": 16
+                },
+                "best_M": {
+                  "n": 20,
+                  "pairs": 16
+                },
+                "C": {
+                  "n": 178,
+                  "pairs": 93
+                },
+                "best_C": {
+                  "n": 178,
+                  "pairs": 93
+                },
+                "neither": {
+                  "n": 47,
+                  "pairs": 40
+                },
+                "both": {
+                  "n": 42,
+                  "pairs": 34
+                }
+              },
+              "n1": {
+                "gain": {
+                  "n": 364,
+                  "pairs": 134
+                },
+                "M": {
+                  "n": 13,
+                  "pairs": 11
+                },
+                "best_M": {
+                  "n": 13,
+                  "pairs": 11
+                },
+                "C": {
+                  "n": 162,
+                  "pairs": 81
+                },
+                "best_C": {
+                  "n": 163,
+                  "pairs": 81
+                },
+                "neither": {
+                  "n": 58,
+                  "pairs": 40
+                },
+                "both": {
+                  "n": 29,
+                  "pairs": 24
+                }
+              },
+              "n4": {
+                "gain": {
+                  "n": 140,
+                  "pairs": 96
+                },
+                "M": {
+                  "n": 19,
+                  "pairs": 19
+                },
+                "best_M": {
+                  "n": 21,
+                  "pairs": 21
+                },
+                "C": {
+                  "n": 35,
+                  "pairs": 28
+                },
+                "best_C": {
+                  "n": 35,
+                  "pairs": 28
+                },
+                "neither": {
+                  "n": 19,
+                  "pairs": 17
+                },
+                "both": {
+                  "n": 27,
+                  "pairs": 26
+                }
+              }
+            },
+            "switches": {
+              "fixed": {
+                "double": {
+                  "n": 44,
+                  "pairs": 36
+                },
+                "forward": {
+                  "n": 4,
+                  "pairs": 4
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 4,
+                  "pairs": 4
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 42,
+                  "pairs": 34
+                },
+                "two_double": {
+                  "n": 7,
+                  "pairs": 7
+                },
+                "two_amounts_double": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_forward": {
+                  "n": 4,
+                  "pairs": 4
+                },
+                "two_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              },
+              "native": {
+                "double": {
+                  "n": 51,
+                  "pairs": 39
+                },
+                "forward": {
+                  "n": 7,
+                  "pairs": 7
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 7,
+                  "pairs": 7
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 44,
+                  "pairs": 35
+                },
+                "two_double": {
+                  "n": 2,
+                  "pairs": 2
+                },
+                "two_amounts_double": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_forward": {
+                  "n": 7,
+                  "pairs": 7
+                },
+                "two_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              }
+            }
+          }
+        },
+        "9": {
+          "observed": {
+            "gains": {
+              "f1": {
+                "gain": {
+                  "n": 425,
+                  "pairs": 144
+                },
+                "M": {
+                  "n": 13,
+                  "pairs": 12
+                },
+                "best_M": {
+                  "n": 16,
+                  "pairs": 15
+                },
+                "C": {
+                  "n": 242,
+                  "pairs": 105
+                },
+                "best_C": {
+                  "n": 296,
+                  "pairs": 122
+                },
+                "neither": {
+                  "n": 27,
+                  "pairs": 24
+                },
+                "both": {
+                  "n": 86,
+                  "pairs": 62
+                }
+              },
+              "n1": {
+                "gain": {
+                  "n": 430,
+                  "pairs": 138
+                },
+                "M": {
+                  "n": 9,
+                  "pairs": 7
+                },
+                "best_M": {
+                  "n": 10,
+                  "pairs": 8
+                },
+                "C": {
+                  "n": 232,
+                  "pairs": 96
+                },
+                "best_C": {
+                  "n": 291,
+                  "pairs": 110
+                },
+                "neither": {
+                  "n": 48,
+                  "pairs": 37
+                },
+                "both": {
+                  "n": 81,
+                  "pairs": 57
+                }
+              },
+              "n4": {
+                "gain": {
+                  "n": 185,
+                  "pairs": 117
+                },
+                "M": {
+                  "n": 9,
+                  "pairs": 8
+                },
+                "best_M": {
+                  "n": 12,
+                  "pairs": 11
+                },
+                "C": {
+                  "n": 53,
+                  "pairs": 43
+                },
+                "best_C": {
+                  "n": 81,
+                  "pairs": 60
+                },
+                "neither": {
+                  "n": 15,
+                  "pairs": 15
+                },
+                "both": {
+                  "n": 77,
+                  "pairs": 66
+                }
+              }
+            },
+            "switches": {
+              "fixed": {
+                "double": {
+                  "n": 74,
+                  "pairs": 55
+                },
+                "forward": {
+                  "n": 2,
+                  "pairs": 2
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 6,
+                  "pairs": 6
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 68,
+                  "pairs": 51
+                },
+                "two_double": {
+                  "n": 7,
+                  "pairs": 7
+                },
+                "two_amounts_double": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_forward": {
+                  "n": 2,
+                  "pairs": 2
+                },
+                "two_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              },
+              "native": {
+                "double": {
+                  "n": 69,
+                  "pairs": 54
+                },
+                "forward": {
+                  "n": 3,
+                  "pairs": 3
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 63,
+                  "pairs": 50
+                },
+                "two_double": {
+                  "n": 2,
+                  "pairs": 2
+                },
+                "two_amounts_double": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_forward": {
+                  "n": 3,
+                  "pairs": 3
+                },
+                "two_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              }
+            }
+          },
+          "forced": {
+            "gains": {
+              "f1": {
+                "gain": {
+                  "n": 363,
+                  "pairs": 136
+                },
+                "M": {
+                  "n": 6,
+                  "pairs": 6
+                },
+                "best_M": {
+                  "n": 7,
+                  "pairs": 7
+                },
+                "C": {
+                  "n": 108,
+                  "pairs": 68
+                },
+                "best_C": {
+                  "n": 139,
+                  "pairs": 86
+                },
+                "neither": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "both": {
+                  "n": 68,
+                  "pairs": 51
+                }
+              },
+              "n1": {
+                "gain": {
+                  "n": 364,
+                  "pairs": 134
+                },
+                "M": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "best_M": {
+                  "n": 5,
+                  "pairs": 5
+                },
+                "C": {
+                  "n": 104,
+                  "pairs": 61
+                },
+                "best_C": {
+                  "n": 130,
+                  "pairs": 73
+                },
+                "neither": {
+                  "n": 9,
+                  "pairs": 9
+                },
+                "both": {
+                  "n": 52,
+                  "pairs": 42
+                }
+              },
+              "n4": {
+                "gain": {
+                  "n": 140,
+                  "pairs": 96
+                },
+                "M": {
+                  "n": 3,
+                  "pairs": 3
+                },
+                "best_M": {
+                  "n": 3,
+                  "pairs": 3
+                },
+                "C": {
+                  "n": 26,
+                  "pairs": 25
+                },
+                "best_C": {
+                  "n": 40,
+                  "pairs": 36
+                },
+                "neither": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "both": {
+                  "n": 50,
+                  "pairs": 45
+                }
+              }
+            },
+            "switches": {
+              "fixed": {
+                "double": {
+                  "n": 44,
+                  "pairs": 36
+                },
+                "forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 1,
+                  "pairs": 1
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 42,
+                  "pairs": 34
+                },
+                "two_double": {
+                  "n": 7,
+                  "pairs": 7
+                },
+                "two_amounts_double": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              },
+              "native": {
+                "double": {
+                  "n": 51,
+                  "pairs": 39
+                },
+                "forward": {
+                  "n": 1,
+                  "pairs": 1
+                },
+                "backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "best_forward": {
+                  "n": 1,
+                  "pairs": 1
+                },
+                "best_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_double": {
+                  "n": 44,
+                  "pairs": 35
+                },
+                "two_double": {
+                  "n": 2,
+                  "pairs": 2
+                },
+                "two_amounts_double": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_forward": {
+                  "n": 1,
+                  "pairs": 1
+                },
+                "two_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_forward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "matched_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_backward": {
+                  "n": 0,
+                  "pairs": 0
+                },
+                "two_amounts_backward": {
+                  "n": 0,
+                  "pairs": 0
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "example": {
+    "views": {
+      "3": {
+        "fixed": {
+          "forward": {
+            "amounts": 1,
+            "strings": 1,
+            "joint": 1,
+            "pairs": 1,
+            "rows": [
+              1257
+            ],
+            "misroutes": 0,
+            "equal": 0
+          },
+          "backward": {
+            "amounts": 0,
+            "strings": 0,
+            "joint": 0,
+            "pairs": 0,
+            "rows": [],
+            "misroutes": 0,
+            "equal": 0
+          }
+        },
+        "native": {
+          "forward": {
+            "amounts": 0,
+            "strings": 0,
+            "joint": 0,
+            "pairs": 0,
+            "rows": [],
+            "misroutes": 0,
+            "equal": 0
+          },
+          "backward": {
+            "amounts": 0,
+            "strings": 0,
+            "joint": 0,
+            "pairs": 0,
+            "rows": [],
+            "misroutes": 0,
+            "equal": 0
+          }
+        }
+      },
+      "7": {
+        "fixed": {
+          "forward": {
+            "amounts": 0,
+            "strings": 0,
+            "joint": 0,
+            "pairs": 0,
+            "rows": [],
+            "misroutes": 0,
+            "equal": 0
+          },
+          "backward": {
+            "amounts": 0,
+            "strings": 0,
+            "joint": 0,
+            "pairs": 0,
+            "rows": [],
+            "misroutes": 0,
+            "equal": 0
+          }
+        },
+        "native": {
+          "forward": {
+            "amounts": 0,
+            "strings": 0,
+            "joint": 0,
+            "pairs": 0,
+            "rows": [],
+            "misroutes": 0,
+            "equal": 0
+          },
+          "backward": {
+            "amounts": 0,
+            "strings": 0,
+            "joint": 0,
+            "pairs": 0,
+            "rows": [],
+            "misroutes": 0,
+            "equal": 0
+          }
+        }
+      }
+    },
+    "actions": 36,
+    "ids": 3,
+    "lower_gap": 0.25,
+    "sets": {
+      "96M": {
+        "actions": 9,
+        "sequence": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "other_id": 9,
+        "target_id": 0,
+        "numeric": 0,
+        "exact": 0,
+        "gap": 1.25
+      },
+      "96C": {
+        "actions": 9,
+        "sequence": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "other_id": 7,
+        "target_id": 1,
+        "numeric": 2,
+        "exact": 1,
+        "gap": 0.25
+      },
+      "384M": {
+        "actions": 9,
+        "sequence": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "other_id": 6,
+        "target_id": 3,
+        "numeric": 3,
+        "exact": 3,
+        "gap": 0.625
+      },
+      "384C": {
+        "actions": 9,
+        "sequence": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "other_id": 9,
+        "target_id": 0,
+        "numeric": 0,
+        "exact": 0,
+        "gap": 0.375
+      }
+    }
+  }
+}

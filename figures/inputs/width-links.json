@@ -1,0 +1,2478 @@
+{
+  "score": {
+    "kheval3.fixed": {
+      "forward": {
+        "totals": {
+          "n": 1088,
+          "a": 277,
+          "b": 238,
+          "k": 96,
+          "x": 88,
+          "y": 120,
+          "u": 25,
+          "v": 71,
+          "observed": 16
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            88
+          ],
+          "group": [
+            0,
+            26
+          ],
+          "endpoints": [
+            11,
+            23
+          ],
+          "common": [
+            16,
+            17
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 5,
+          "common": 7
+        },
+        "with_switch": 7
+      },
+      "reverse": {
+        "totals": {
+          "n": 1088,
+          "a": 277,
+          "b": 238,
+          "k": 96,
+          "x": 56,
+          "y": 28,
+          "u": 24,
+          "v": 2,
+          "observed": 0
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            28
+          ],
+          "group": [
+            0,
+            1
+          ],
+          "endpoints": [
+            0,
+            0
+          ],
+          "common": [
+            0,
+            0
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 0,
+          "common": 0
+        },
+        "with_switch": 0
+      },
+      "separation": {
+        "pooled": "no separation",
+        "group": "no separation",
+        "endpoints": "forward",
+        "common": "forward"
+      },
+      "signed": {
+        "observed": 16,
+        "ranges": {
+          "pooled": [
+            -28,
+            88
+          ],
+          "group": [
+            -1,
+            26
+          ],
+          "endpoints": [
+            11,
+            23
+          ],
+          "common": [
+            16,
+            17
+          ]
+        }
+      }
+    },
+    "kheval3.native": {
+      "forward": {
+        "totals": {
+          "n": 1088,
+          "a": 282,
+          "b": 238,
+          "k": 102,
+          "x": 80,
+          "y": 120,
+          "u": 23,
+          "v": 77,
+          "observed": 15
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            80
+          ],
+          "group": [
+            0,
+            19
+          ],
+          "endpoints": [
+            9,
+            18
+          ],
+          "common": [
+            15,
+            16
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 5,
+          "common": 7
+        },
+        "with_switch": 7
+      },
+      "reverse": {
+        "totals": {
+          "n": 1088,
+          "a": 282,
+          "b": 238,
+          "k": 102,
+          "x": 66,
+          "y": 28,
+          "u": 29,
+          "v": 3,
+          "observed": 1
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            28
+          ],
+          "group": [
+            0,
+            2
+          ],
+          "endpoints": [
+            0,
+            1
+          ],
+          "common": [
+            1,
+            1
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 0,
+          "common": 1
+        },
+        "with_switch": 1
+      },
+      "separation": {
+        "pooled": "no separation",
+        "group": "no separation",
+        "endpoints": "forward",
+        "common": "forward"
+      },
+      "signed": {
+        "observed": 14,
+        "ranges": {
+          "pooled": [
+            -28,
+            80
+          ],
+          "group": [
+            -2,
+            19
+          ],
+          "endpoints": [
+            8,
+            18
+          ],
+          "common": [
+            14,
+            15
+          ]
+        }
+      }
+    },
+    "kheval7.fixed": {
+      "forward": {
+        "totals": {
+          "n": 1088,
+          "a": 218,
+          "b": 114,
+          "k": 43,
+          "x": 77,
+          "y": 58,
+          "u": 9,
+          "v": 32,
+          "observed": 5
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            58
+          ],
+          "group": [
+            0,
+            14
+          ],
+          "endpoints": [
+            0,
+            11
+          ],
+          "common": [
+            5,
+            5
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 0,
+          "common": 5
+        },
+        "with_switch": 5
+      },
+      "reverse": {
+        "totals": {
+          "n": 1088,
+          "a": 218,
+          "b": 114,
+          "k": 43,
+          "x": 53,
+          "y": 12,
+          "u": 8,
+          "v": 1,
+          "observed": 1
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            12
+          ],
+          "group": [
+            0,
+            2
+          ],
+          "endpoints": [
+            0,
+            2
+          ],
+          "common": [
+            1,
+            1
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 0,
+          "common": 1
+        },
+        "with_switch": 1
+      },
+      "separation": {
+        "pooled": "no separation",
+        "group": "no separation",
+        "endpoints": "no separation",
+        "common": "forward"
+      },
+      "signed": {
+        "observed": 4,
+        "ranges": {
+          "pooled": [
+            -12,
+            58
+          ],
+          "group": [
+            -2,
+            14
+          ],
+          "endpoints": [
+            -2,
+            11
+          ],
+          "common": [
+            4,
+            4
+          ]
+        }
+      }
+    },
+    "kheval7.native": {
+      "forward": {
+        "totals": {
+          "n": 1088,
+          "a": 206,
+          "b": 114,
+          "k": 36,
+          "x": 75,
+          "y": 58,
+          "u": 6,
+          "v": 27,
+          "observed": 2
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            58
+          ],
+          "group": [
+            0,
+            12
+          ],
+          "endpoints": [
+            1,
+            10
+          ],
+          "common": [
+            2,
+            2
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 1,
+          "common": 2
+        },
+        "with_switch": 2
+      },
+      "reverse": {
+        "totals": {
+          "n": 1088,
+          "a": 206,
+          "b": 114,
+          "k": 36,
+          "x": 46,
+          "y": 12,
+          "u": 10,
+          "v": 0,
+          "observed": 0
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            12
+          ],
+          "group": [
+            0,
+            0
+          ],
+          "endpoints": [
+            0,
+            0
+          ],
+          "common": [
+            0,
+            0
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 0,
+          "common": 0
+        },
+        "with_switch": 0
+      },
+      "separation": {
+        "pooled": "no separation",
+        "group": "no separation",
+        "endpoints": "forward",
+        "common": "forward"
+      },
+      "signed": {
+        "observed": 2,
+        "ranges": {
+          "pooled": [
+            -12,
+            58
+          ],
+          "group": [
+            0,
+            12
+          ],
+          "endpoints": [
+            1,
+            10
+          ],
+          "common": [
+            2,
+            2
+          ]
+        }
+      }
+    },
+    "kceval3.fixed": {
+      "forward": {
+        "totals": {
+          "n": 288,
+          "a": 93,
+          "b": 89,
+          "k": 31,
+          "x": 45,
+          "y": 36,
+          "u": 17,
+          "v": 18,
+          "observed": 8
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            36
+          ],
+          "group": [
+            0,
+            21
+          ],
+          "endpoints": [
+            5,
+            16
+          ],
+          "common": [
+            8,
+            8
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 3,
+          "common": 5
+        },
+        "with_switch": 5
+      },
+      "reverse": {
+        "totals": {
+          "n": 288,
+          "a": 93,
+          "b": 89,
+          "k": 31,
+          "x": 7,
+          "y": 13,
+          "u": 2,
+          "v": 1,
+          "observed": 0
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            7
+          ],
+          "group": [
+            0,
+            0
+          ],
+          "endpoints": [
+            0,
+            0
+          ],
+          "common": [
+            0,
+            0
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 0,
+          "common": 0
+        },
+        "with_switch": 0
+      },
+      "separation": {
+        "pooled": "no separation",
+        "group": "no separation",
+        "endpoints": "forward",
+        "common": "forward"
+      },
+      "signed": {
+        "observed": 8,
+        "ranges": {
+          "pooled": [
+            -7,
+            36
+          ],
+          "group": [
+            0,
+            21
+          ],
+          "endpoints": [
+            5,
+            16
+          ],
+          "common": [
+            8,
+            8
+          ]
+        }
+      }
+    },
+    "kceval3.native": {
+      "forward": {
+        "totals": {
+          "n": 288,
+          "a": 80,
+          "b": 89,
+          "k": 27,
+          "x": 41,
+          "y": 36,
+          "u": 15,
+          "v": 17,
+          "observed": 9
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            36
+          ],
+          "group": [
+            0,
+            18
+          ],
+          "endpoints": [
+            5,
+            16
+          ],
+          "common": [
+            9,
+            9
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 3,
+          "common": 5
+        },
+        "with_switch": 5
+      },
+      "reverse": {
+        "totals": {
+          "n": 288,
+          "a": 80,
+          "b": 89,
+          "k": 27,
+          "x": 7,
+          "y": 13,
+          "u": 1,
+          "v": 1,
+          "observed": 0
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            7
+          ],
+          "group": [
+            0,
+            0
+          ],
+          "endpoints": [
+            0,
+            0
+          ],
+          "common": [
+            0,
+            0
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 0,
+          "common": 0
+        },
+        "with_switch": 0
+      },
+      "separation": {
+        "pooled": "no separation",
+        "group": "no separation",
+        "endpoints": "forward",
+        "common": "forward"
+      },
+      "signed": {
+        "observed": 9,
+        "ranges": {
+          "pooled": [
+            -7,
+            36
+          ],
+          "group": [
+            0,
+            18
+          ],
+          "endpoints": [
+            5,
+            16
+          ],
+          "common": [
+            9,
+            9
+          ]
+        }
+      }
+    },
+    "kceval7.fixed": {
+      "forward": {
+        "totals": {
+          "n": 288,
+          "a": 83,
+          "b": 22,
+          "k": 8,
+          "x": 51,
+          "y": 8,
+          "u": 6,
+          "v": 4,
+          "observed": 3
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            8
+          ],
+          "group": [
+            0,
+            6
+          ],
+          "endpoints": [
+            1,
+            3
+          ],
+          "common": [
+            3,
+            3
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 1,
+          "common": 3
+        },
+        "with_switch": 3
+      },
+      "reverse": {
+        "totals": {
+          "n": 288,
+          "a": 83,
+          "b": 22,
+          "k": 8,
+          "x": 3,
+          "y": 1,
+          "u": 0,
+          "v": 0,
+          "observed": 0
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            1
+          ],
+          "group": [
+            0,
+            0
+          ],
+          "endpoints": [
+            0,
+            0
+          ],
+          "common": [
+            0,
+            0
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 0,
+          "common": 0
+        },
+        "with_switch": 0
+      },
+      "separation": {
+        "pooled": "no separation",
+        "group": "no separation",
+        "endpoints": "forward",
+        "common": "forward"
+      },
+      "signed": {
+        "observed": 3,
+        "ranges": {
+          "pooled": [
+            -1,
+            8
+          ],
+          "group": [
+            0,
+            6
+          ],
+          "endpoints": [
+            1,
+            3
+          ],
+          "common": [
+            3,
+            3
+          ]
+        }
+      }
+    },
+    "kceval7.native": {
+      "forward": {
+        "totals": {
+          "n": 288,
+          "a": 94,
+          "b": 22,
+          "k": 8,
+          "x": 59,
+          "y": 8,
+          "u": 8,
+          "v": 3,
+          "observed": 3
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            8
+          ],
+          "group": [
+            1,
+            6
+          ],
+          "endpoints": [
+            1,
+            3
+          ],
+          "common": [
+            3,
+            3
+          ]
+        },
+        "forcing_pairs": {
+          "group": 1,
+          "endpoints": 1,
+          "common": 3
+        },
+        "with_switch": 3
+      },
+      "reverse": {
+        "totals": {
+          "n": 288,
+          "a": 94,
+          "b": 22,
+          "k": 8,
+          "x": 4,
+          "y": 1,
+          "u": 0,
+          "v": 0,
+          "observed": 0
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            1
+          ],
+          "group": [
+            0,
+            0
+          ],
+          "endpoints": [
+            0,
+            0
+          ],
+          "common": [
+            0,
+            0
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 0,
+          "common": 0
+        },
+        "with_switch": 0
+      },
+      "separation": {
+        "pooled": "no separation",
+        "group": "forward",
+        "endpoints": "forward",
+        "common": "forward"
+      },
+      "signed": {
+        "observed": 3,
+        "ranges": {
+          "pooled": [
+            -1,
+            8
+          ],
+          "group": [
+            1,
+            6
+          ],
+          "endpoints": [
+            1,
+            3
+          ],
+          "common": [
+            3,
+            3
+          ]
+        }
+      }
+    },
+    "rktrain3.fixed": {
+      "forward": {
+        "totals": {
+          "n": 1488,
+          "a": 487,
+          "b": 380,
+          "k": 149,
+          "x": 321,
+          "y": 166,
+          "u": 102,
+          "v": 89,
+          "observed": 55
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            166
+          ],
+          "group": [
+            8,
+            100
+          ],
+          "endpoints": [
+            22,
+            83
+          ],
+          "common": [
+            53,
+            61
+          ]
+        },
+        "forcing_pairs": {
+          "group": 5,
+          "endpoints": 15,
+          "common": 36
+        },
+        "with_switch": 37
+      },
+      "reverse": {
+        "totals": {
+          "n": 1488,
+          "a": 487,
+          "b": 380,
+          "k": 149,
+          "x": 13,
+          "y": 26,
+          "u": 3,
+          "v": 5,
+          "observed": 0
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            13
+          ],
+          "group": [
+            0,
+            1
+          ],
+          "endpoints": [
+            0,
+            1
+          ],
+          "common": [
+            0,
+            0
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 0,
+          "common": 0
+        },
+        "with_switch": 0
+      },
+      "separation": {
+        "pooled": "no separation",
+        "group": "forward",
+        "endpoints": "forward",
+        "common": "forward"
+      },
+      "signed": {
+        "observed": 55,
+        "ranges": {
+          "pooled": [
+            -13,
+            166
+          ],
+          "group": [
+            7,
+            100
+          ],
+          "endpoints": [
+            21,
+            83
+          ],
+          "common": [
+            53,
+            61
+          ]
+        }
+      }
+    },
+    "rktrain3.native": {
+      "forward": {
+        "totals": {
+          "n": 1488,
+          "a": 431,
+          "b": 380,
+          "k": 127,
+          "x": 256,
+          "y": 166,
+          "u": 72,
+          "v": 74,
+          "observed": 37
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            166
+          ],
+          "group": [
+            3,
+            87
+          ],
+          "endpoints": [
+            14,
+            64
+          ],
+          "common": [
+            35,
+            41
+          ]
+        },
+        "forcing_pairs": {
+          "group": 2,
+          "endpoints": 11,
+          "common": 25
+        },
+        "with_switch": 27
+      },
+      "reverse": {
+        "totals": {
+          "n": 1488,
+          "a": 431,
+          "b": 380,
+          "k": 127,
+          "x": 22,
+          "y": 26,
+          "u": 6,
+          "v": 5,
+          "observed": 0
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            22
+          ],
+          "group": [
+            0,
+            1
+          ],
+          "endpoints": [
+            0,
+            0
+          ],
+          "common": [
+            0,
+            0
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 0,
+          "common": 0
+        },
+        "with_switch": 0
+      },
+      "separation": {
+        "pooled": "no separation",
+        "group": "forward",
+        "endpoints": "forward",
+        "common": "forward"
+      },
+      "signed": {
+        "observed": 37,
+        "ranges": {
+          "pooled": [
+            -22,
+            166
+          ],
+          "group": [
+            2,
+            87
+          ],
+          "endpoints": [
+            14,
+            64
+          ],
+          "common": [
+            35,
+            41
+          ]
+        }
+      }
+    },
+    "rktrain7.fixed": {
+      "forward": {
+        "totals": {
+          "n": 1488,
+          "a": 456,
+          "b": 183,
+          "k": 64,
+          "x": 328,
+          "y": 47,
+          "u": 45,
+          "v": 20,
+          "observed": 10
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            47
+          ],
+          "group": [
+            0,
+            32
+          ],
+          "endpoints": [
+            6,
+            22
+          ],
+          "common": [
+            10,
+            11
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 6,
+          "common": 10
+        },
+        "with_switch": 10
+      },
+      "reverse": {
+        "totals": {
+          "n": 1488,
+          "a": 456,
+          "b": 183,
+          "k": 64,
+          "x": 14,
+          "y": 67,
+          "u": 2,
+          "v": 14,
+          "observed": 0
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            14
+          ],
+          "group": [
+            0,
+            4
+          ],
+          "endpoints": [
+            0,
+            3
+          ],
+          "common": [
+            0,
+            0
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 0,
+          "common": 0
+        },
+        "with_switch": 0
+      },
+      "separation": {
+        "pooled": "no separation",
+        "group": "no separation",
+        "endpoints": "forward",
+        "common": "forward"
+      },
+      "signed": {
+        "observed": 10,
+        "ranges": {
+          "pooled": [
+            -14,
+            47
+          ],
+          "group": [
+            -4,
+            32
+          ],
+          "endpoints": [
+            3,
+            22
+          ],
+          "common": [
+            10,
+            11
+          ]
+        }
+      }
+    },
+    "rktrain7.native": {
+      "forward": {
+        "totals": {
+          "n": 1488,
+          "a": 517,
+          "b": 183,
+          "k": 65,
+          "x": 366,
+          "y": 47,
+          "u": 48,
+          "v": 19,
+          "observed": 12
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            47
+          ],
+          "group": [
+            1,
+            29
+          ],
+          "endpoints": [
+            8,
+            21
+          ],
+          "common": [
+            12,
+            13
+          ]
+        },
+        "forcing_pairs": {
+          "group": 1,
+          "endpoints": 6,
+          "common": 10
+        },
+        "with_switch": 10
+      },
+      "reverse": {
+        "totals": {
+          "n": 1488,
+          "a": 517,
+          "b": 183,
+          "k": 65,
+          "x": 12,
+          "y": 67,
+          "u": 0,
+          "v": 17,
+          "observed": 0
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            12
+          ],
+          "group": [
+            0,
+            1
+          ],
+          "endpoints": [
+            0,
+            1
+          ],
+          "common": [
+            0,
+            0
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 0,
+          "common": 0
+        },
+        "with_switch": 0
+      },
+      "separation": {
+        "pooled": "no separation",
+        "group": "no separation",
+        "endpoints": "forward",
+        "common": "forward"
+      },
+      "signed": {
+        "observed": 12,
+        "ranges": {
+          "pooled": [
+            -12,
+            47
+          ],
+          "group": [
+            0,
+            29
+          ],
+          "endpoints": [
+            7,
+            21
+          ],
+          "common": [
+            12,
+            13
+          ]
+        }
+      }
+    }
+  },
+  "exact": {
+    "kheval3.fixed": {
+      "forward": {
+        "totals": {
+          "n": 1088,
+          "a": 277,
+          "b": 238,
+          "k": 96,
+          "x": 88,
+          "y": 120,
+          "u": 25,
+          "v": 71,
+          "observed": 16
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            88
+          ],
+          "group": [
+            0,
+            26
+          ],
+          "endpoints": [
+            11,
+            23
+          ],
+          "common": [
+            16,
+            17
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 5,
+          "common": 7
+        },
+        "with_switch": 7
+      },
+      "reverse": {
+        "totals": {
+          "n": 1088,
+          "a": 277,
+          "b": 238,
+          "k": 96,
+          "x": 56,
+          "y": 28,
+          "u": 24,
+          "v": 2,
+          "observed": 0
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            28
+          ],
+          "group": [
+            0,
+            1
+          ],
+          "endpoints": [
+            0,
+            0
+          ],
+          "common": [
+            0,
+            0
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 0,
+          "common": 0
+        },
+        "with_switch": 0
+      },
+      "separation": {
+        "pooled": "no separation",
+        "group": "no separation",
+        "endpoints": "forward",
+        "common": "forward"
+      },
+      "signed": {
+        "observed": 16,
+        "ranges": {
+          "pooled": [
+            -28,
+            88
+          ],
+          "group": [
+            -1,
+            26
+          ],
+          "endpoints": [
+            11,
+            23
+          ],
+          "common": [
+            16,
+            17
+          ]
+        }
+      }
+    },
+    "kheval3.native": {
+      "forward": {
+        "totals": {
+          "n": 1088,
+          "a": 282,
+          "b": 238,
+          "k": 102,
+          "x": 80,
+          "y": 120,
+          "u": 23,
+          "v": 77,
+          "observed": 15
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            80
+          ],
+          "group": [
+            0,
+            19
+          ],
+          "endpoints": [
+            9,
+            18
+          ],
+          "common": [
+            15,
+            16
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 5,
+          "common": 7
+        },
+        "with_switch": 7
+      },
+      "reverse": {
+        "totals": {
+          "n": 1088,
+          "a": 282,
+          "b": 238,
+          "k": 102,
+          "x": 66,
+          "y": 28,
+          "u": 29,
+          "v": 3,
+          "observed": 1
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            28
+          ],
+          "group": [
+            0,
+            2
+          ],
+          "endpoints": [
+            0,
+            1
+          ],
+          "common": [
+            1,
+            1
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 0,
+          "common": 1
+        },
+        "with_switch": 1
+      },
+      "separation": {
+        "pooled": "no separation",
+        "group": "no separation",
+        "endpoints": "forward",
+        "common": "forward"
+      },
+      "signed": {
+        "observed": 14,
+        "ranges": {
+          "pooled": [
+            -28,
+            80
+          ],
+          "group": [
+            -2,
+            19
+          ],
+          "endpoints": [
+            8,
+            18
+          ],
+          "common": [
+            14,
+            15
+          ]
+        }
+      }
+    },
+    "kheval7.fixed": {
+      "forward": {
+        "totals": {
+          "n": 1088,
+          "a": 218,
+          "b": 114,
+          "k": 43,
+          "x": 77,
+          "y": 58,
+          "u": 9,
+          "v": 32,
+          "observed": 5
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            58
+          ],
+          "group": [
+            0,
+            14
+          ],
+          "endpoints": [
+            0,
+            11
+          ],
+          "common": [
+            5,
+            5
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 0,
+          "common": 5
+        },
+        "with_switch": 5
+      },
+      "reverse": {
+        "totals": {
+          "n": 1088,
+          "a": 218,
+          "b": 114,
+          "k": 43,
+          "x": 53,
+          "y": 12,
+          "u": 8,
+          "v": 1,
+          "observed": 1
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            12
+          ],
+          "group": [
+            0,
+            2
+          ],
+          "endpoints": [
+            0,
+            2
+          ],
+          "common": [
+            1,
+            1
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 0,
+          "common": 1
+        },
+        "with_switch": 1
+      },
+      "separation": {
+        "pooled": "no separation",
+        "group": "no separation",
+        "endpoints": "no separation",
+        "common": "forward"
+      },
+      "signed": {
+        "observed": 4,
+        "ranges": {
+          "pooled": [
+            -12,
+            58
+          ],
+          "group": [
+            -2,
+            14
+          ],
+          "endpoints": [
+            -2,
+            11
+          ],
+          "common": [
+            4,
+            4
+          ]
+        }
+      }
+    },
+    "kheval7.native": {
+      "forward": {
+        "totals": {
+          "n": 1088,
+          "a": 206,
+          "b": 114,
+          "k": 36,
+          "x": 75,
+          "y": 58,
+          "u": 6,
+          "v": 27,
+          "observed": 2
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            58
+          ],
+          "group": [
+            0,
+            12
+          ],
+          "endpoints": [
+            1,
+            10
+          ],
+          "common": [
+            2,
+            2
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 1,
+          "common": 2
+        },
+        "with_switch": 2
+      },
+      "reverse": {
+        "totals": {
+          "n": 1088,
+          "a": 206,
+          "b": 114,
+          "k": 36,
+          "x": 46,
+          "y": 12,
+          "u": 10,
+          "v": 0,
+          "observed": 0
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            12
+          ],
+          "group": [
+            0,
+            0
+          ],
+          "endpoints": [
+            0,
+            0
+          ],
+          "common": [
+            0,
+            0
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 0,
+          "common": 0
+        },
+        "with_switch": 0
+      },
+      "separation": {
+        "pooled": "no separation",
+        "group": "no separation",
+        "endpoints": "forward",
+        "common": "forward"
+      },
+      "signed": {
+        "observed": 2,
+        "ranges": {
+          "pooled": [
+            -12,
+            58
+          ],
+          "group": [
+            0,
+            12
+          ],
+          "endpoints": [
+            1,
+            10
+          ],
+          "common": [
+            2,
+            2
+          ]
+        }
+      }
+    },
+    "kceval3.fixed": {
+      "forward": {
+        "totals": {
+          "n": 288,
+          "a": 92,
+          "b": 89,
+          "k": 32,
+          "x": 43,
+          "y": 39,
+          "u": 18,
+          "v": 19,
+          "observed": 9
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            39
+          ],
+          "group": [
+            0,
+            19
+          ],
+          "endpoints": [
+            5,
+            15
+          ],
+          "common": [
+            9,
+            9
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 3,
+          "common": 6
+        },
+        "with_switch": 6
+      },
+      "reverse": {
+        "totals": {
+          "n": 288,
+          "a": 92,
+          "b": 89,
+          "k": 32,
+          "x": 7,
+          "y": 12,
+          "u": 2,
+          "v": 1,
+          "observed": 0
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            7
+          ],
+          "group": [
+            0,
+            0
+          ],
+          "endpoints": [
+            0,
+            0
+          ],
+          "common": [
+            0,
+            0
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 0,
+          "common": 0
+        },
+        "with_switch": 0
+      },
+      "separation": {
+        "pooled": "no separation",
+        "group": "no separation",
+        "endpoints": "forward",
+        "common": "forward"
+      },
+      "signed": {
+        "observed": 9,
+        "ranges": {
+          "pooled": [
+            -7,
+            39
+          ],
+          "group": [
+            0,
+            19
+          ],
+          "endpoints": [
+            5,
+            15
+          ],
+          "common": [
+            9,
+            9
+          ]
+        }
+      }
+    },
+    "kceval3.native": {
+      "forward": {
+        "totals": {
+          "n": 288,
+          "a": 81,
+          "b": 89,
+          "k": 28,
+          "x": 37,
+          "y": 39,
+          "u": 14,
+          "v": 18,
+          "observed": 9
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            37
+          ],
+          "group": [
+            0,
+            18
+          ],
+          "endpoints": [
+            5,
+            17
+          ],
+          "common": [
+            9,
+            9
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 3,
+          "common": 5
+        },
+        "with_switch": 5
+      },
+      "reverse": {
+        "totals": {
+          "n": 288,
+          "a": 81,
+          "b": 89,
+          "k": 28,
+          "x": 9,
+          "y": 12,
+          "u": 1,
+          "v": 1,
+          "observed": 0
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            9
+          ],
+          "group": [
+            0,
+            0
+          ],
+          "endpoints": [
+            0,
+            0
+          ],
+          "common": [
+            0,
+            0
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 0,
+          "common": 0
+        },
+        "with_switch": 0
+      },
+      "separation": {
+        "pooled": "no separation",
+        "group": "no separation",
+        "endpoints": "forward",
+        "common": "forward"
+      },
+      "signed": {
+        "observed": 9,
+        "ranges": {
+          "pooled": [
+            -9,
+            37
+          ],
+          "group": [
+            0,
+            18
+          ],
+          "endpoints": [
+            5,
+            17
+          ],
+          "common": [
+            9,
+            9
+          ]
+        }
+      }
+    },
+    "kceval7.fixed": {
+      "forward": {
+        "totals": {
+          "n": 288,
+          "a": 67,
+          "b": 24,
+          "k": 10,
+          "x": 38,
+          "y": 7,
+          "u": 5,
+          "v": 4,
+          "observed": 3
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            7
+          ],
+          "group": [
+            0,
+            6
+          ],
+          "endpoints": [
+            1,
+            5
+          ],
+          "common": [
+            3,
+            3
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 1,
+          "common": 3
+        },
+        "with_switch": 3
+      },
+      "reverse": {
+        "totals": {
+          "n": 288,
+          "a": 67,
+          "b": 24,
+          "k": 10,
+          "x": 4,
+          "y": 8,
+          "u": 0,
+          "v": 4,
+          "observed": 0
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            4
+          ],
+          "group": [
+            0,
+            1
+          ],
+          "endpoints": [
+            0,
+            1
+          ],
+          "common": [
+            0,
+            0
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 0,
+          "common": 0
+        },
+        "with_switch": 0
+      },
+      "separation": {
+        "pooled": "no separation",
+        "group": "no separation",
+        "endpoints": "no separation",
+        "common": "forward"
+      },
+      "signed": {
+        "observed": 3,
+        "ranges": {
+          "pooled": [
+            -4,
+            7
+          ],
+          "group": [
+            -1,
+            6
+          ],
+          "endpoints": [
+            0,
+            5
+          ],
+          "common": [
+            3,
+            3
+          ]
+        }
+      }
+    },
+    "kceval7.native": {
+      "forward": {
+        "totals": {
+          "n": 288,
+          "a": 70,
+          "b": 24,
+          "k": 8,
+          "x": 39,
+          "y": 7,
+          "u": 5,
+          "v": 3,
+          "observed": 3
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            7
+          ],
+          "group": [
+            0,
+            6
+          ],
+          "endpoints": [
+            1,
+            4
+          ],
+          "common": [
+            3,
+            3
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 1,
+          "common": 3
+        },
+        "with_switch": 3
+      },
+      "reverse": {
+        "totals": {
+          "n": 288,
+          "a": 70,
+          "b": 24,
+          "k": 8,
+          "x": 6,
+          "y": 8,
+          "u": 0,
+          "v": 3,
+          "observed": 0
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            6
+          ],
+          "group": [
+            0,
+            2
+          ],
+          "endpoints": [
+            0,
+            2
+          ],
+          "common": [
+            0,
+            0
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 0,
+          "common": 0
+        },
+        "with_switch": 0
+      },
+      "separation": {
+        "pooled": "no separation",
+        "group": "no separation",
+        "endpoints": "no separation",
+        "common": "forward"
+      },
+      "signed": {
+        "observed": 3,
+        "ranges": {
+          "pooled": [
+            -6,
+            7
+          ],
+          "group": [
+            -2,
+            6
+          ],
+          "endpoints": [
+            -1,
+            4
+          ],
+          "common": [
+            3,
+            3
+          ]
+        }
+      }
+    },
+    "rktrain3.fixed": {
+      "forward": {
+        "totals": {
+          "n": 1488,
+          "a": 463,
+          "b": 366,
+          "k": 141,
+          "x": 291,
+          "y": 166,
+          "u": 89,
+          "v": 88,
+          "observed": 55
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            166
+          ],
+          "group": [
+            8,
+            97
+          ],
+          "endpoints": [
+            26,
+            80
+          ],
+          "common": [
+            51,
+            61
+          ]
+        },
+        "forcing_pairs": {
+          "group": 5,
+          "endpoints": 17,
+          "common": 34
+        },
+        "with_switch": 36
+      },
+      "reverse": {
+        "totals": {
+          "n": 1488,
+          "a": 463,
+          "b": 366,
+          "k": 141,
+          "x": 20,
+          "y": 21,
+          "u": 7,
+          "v": 3,
+          "observed": 0
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            20
+          ],
+          "group": [
+            0,
+            0
+          ],
+          "endpoints": [
+            0,
+            0
+          ],
+          "common": [
+            0,
+            0
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 0,
+          "common": 0
+        },
+        "with_switch": 0
+      },
+      "separation": {
+        "pooled": "no separation",
+        "group": "forward",
+        "endpoints": "forward",
+        "common": "forward"
+      },
+      "signed": {
+        "observed": 55,
+        "ranges": {
+          "pooled": [
+            -20,
+            166
+          ],
+          "group": [
+            8,
+            97
+          ],
+          "endpoints": [
+            26,
+            80
+          ],
+          "common": [
+            51,
+            61
+          ]
+        }
+      }
+    },
+    "rktrain3.native": {
+      "forward": {
+        "totals": {
+          "n": 1488,
+          "a": 415,
+          "b": 366,
+          "k": 117,
+          "x": 242,
+          "y": 166,
+          "u": 63,
+          "v": 74,
+          "observed": 37
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            166
+          ],
+          "group": [
+            4,
+            81
+          ],
+          "endpoints": [
+            20,
+            58
+          ],
+          "common": [
+            35,
+            39
+          ]
+        },
+        "forcing_pairs": {
+          "group": 2,
+          "endpoints": 14,
+          "common": 24
+        },
+        "with_switch": 26
+      },
+      "reverse": {
+        "totals": {
+          "n": 1488,
+          "a": 415,
+          "b": 366,
+          "k": 117,
+          "x": 19,
+          "y": 21,
+          "u": 4,
+          "v": 3,
+          "observed": 0
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            19
+          ],
+          "group": [
+            0,
+            0
+          ],
+          "endpoints": [
+            0,
+            0
+          ],
+          "common": [
+            0,
+            0
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 0,
+          "common": 0
+        },
+        "with_switch": 0
+      },
+      "separation": {
+        "pooled": "no separation",
+        "group": "forward",
+        "endpoints": "forward",
+        "common": "forward"
+      },
+      "signed": {
+        "observed": 37,
+        "ranges": {
+          "pooled": [
+            -19,
+            166
+          ],
+          "group": [
+            4,
+            81
+          ],
+          "endpoints": [
+            20,
+            58
+          ],
+          "common": [
+            35,
+            39
+          ]
+        }
+      }
+    },
+    "rktrain7.fixed": {
+      "forward": {
+        "totals": {
+          "n": 1488,
+          "a": 422,
+          "b": 178,
+          "k": 72,
+          "x": 257,
+          "y": 46,
+          "u": 46,
+          "v": 25,
+          "observed": 9
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            46
+          ],
+          "group": [
+            0,
+            33
+          ],
+          "endpoints": [
+            4,
+            23
+          ],
+          "common": [
+            6,
+            12
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 4,
+          "common": 6
+        },
+        "with_switch": 9
+      },
+      "reverse": {
+        "totals": {
+          "n": 1488,
+          "a": 422,
+          "b": 178,
+          "k": 72,
+          "x": 30,
+          "y": 65,
+          "u": 5,
+          "v": 15,
+          "observed": 0
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            30
+          ],
+          "group": [
+            0,
+            3
+          ],
+          "endpoints": [
+            0,
+            1
+          ],
+          "common": [
+            0,
+            0
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 0,
+          "common": 0
+        },
+        "with_switch": 0
+      },
+      "separation": {
+        "pooled": "no separation",
+        "group": "no separation",
+        "endpoints": "forward",
+        "common": "forward"
+      },
+      "signed": {
+        "observed": 9,
+        "ranges": {
+          "pooled": [
+            -30,
+            46
+          ],
+          "group": [
+            -3,
+            33
+          ],
+          "endpoints": [
+            3,
+            23
+          ],
+          "common": [
+            6,
+            12
+          ]
+        }
+      }
+    },
+    "rktrain7.native": {
+      "forward": {
+        "totals": {
+          "n": 1488,
+          "a": 443,
+          "b": 178,
+          "k": 69,
+          "x": 248,
+          "y": 46,
+          "u": 47,
+          "v": 25,
+          "observed": 12
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            46
+          ],
+          "group": [
+            0,
+            29
+          ],
+          "endpoints": [
+            5,
+            23
+          ],
+          "common": [
+            10,
+            13
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 5,
+          "common": 10
+        },
+        "with_switch": 12
+      },
+      "reverse": {
+        "totals": {
+          "n": 1488,
+          "a": 443,
+          "b": 178,
+          "k": 69,
+          "x": 35,
+          "y": 65,
+          "u": 4,
+          "v": 14,
+          "observed": 0
+        },
+        "ranges": {
+          "pooled": [
+            0,
+            35
+          ],
+          "group": [
+            0,
+            4
+          ],
+          "endpoints": [
+            0,
+            1
+          ],
+          "common": [
+            0,
+            0
+          ]
+        },
+        "forcing_pairs": {
+          "group": 0,
+          "endpoints": 0,
+          "common": 0
+        },
+        "with_switch": 0
+      },
+      "separation": {
+        "pooled": "no separation",
+        "group": "no separation",
+        "endpoints": "forward",
+        "common": "forward"
+      },
+      "signed": {
+        "observed": 12,
+        "ranges": {
+          "pooled": [
+            -35,
+            46
+          ],
+          "group": [
+            -4,
+            29
+          ],
+          "endpoints": [
+            4,
+            23
+          ],
+          "common": [
+            10,
+            13
+          ]
+        }
+      }
+    }
+  }
+}

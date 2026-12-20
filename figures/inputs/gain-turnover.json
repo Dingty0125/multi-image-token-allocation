@@ -1,0 +1,3794 @@
+{
+  "3.RR.fixed.score": {
+    "low": {
+      "g": 98,
+      "h": -80,
+      "minus": 81,
+      "plus": 1
+    },
+    "high": {
+      "g": 776,
+      "h": -370,
+      "minus": 419,
+      "plus": 49
+    },
+    "common": 37,
+    "forced": -272,
+    "net": -290,
+    "shared": 34,
+    "membership": -324,
+    "bounds": {
+      "quick": {
+        "shared": [
+          -18,
+          178
+        ],
+        "membership": [
+          -468,
+          -272
+        ],
+        "required": 1,
+        "guaranteed": 272,
+        "direction": 0
+      },
+      "pool_totals": {
+        "shared": [
+          -18,
+          178
+        ],
+        "membership": [
+          -468,
+          -272
+        ],
+        "required": 1,
+        "guaranteed": 272,
+        "direction": 0
+      },
+      "group_totals": {
+        "shared": [
+          -12,
+          89
+        ],
+        "membership": [
+          -379,
+          -278
+        ],
+        "required": 1,
+        "guaranteed": 278,
+        "direction": 0
+      },
+      "pool_totals_k": {
+        "shared": [
+          -18,
+          74
+        ],
+        "membership": [
+          -364,
+          -272
+        ],
+        "required": 1,
+        "guaranteed": 272,
+        "direction": 0
+      },
+      "group_totals_k": {
+        "shared": [
+          1,
+          52
+        ],
+        "membership": [
+          -342,
+          -291
+        ],
+        "required": 1,
+        "guaranteed": 291,
+        "direction": 1
+      },
+      "pool_table": {
+        "shared": [
+          -18,
+          130
+        ],
+        "membership": [
+          -420,
+          -272
+        ],
+        "required": 1,
+        "guaranteed": 272,
+        "direction": 0
+      },
+      "group_table": {
+        "shared": [
+          -7,
+          73
+        ],
+        "membership": [
+          -363,
+          -283
+        ],
+        "required": 1,
+        "guaranteed": 283,
+        "direction": 0
+      },
+      "pool_table_k": {
+        "shared": [
+          -18,
+          74
+        ],
+        "membership": [
+          -364,
+          -272
+        ],
+        "required": 1,
+        "guaranteed": 272,
+        "direction": 0
+      },
+      "group_table_k": {
+        "shared": [
+          12,
+          42
+        ],
+        "membership": [
+          -332,
+          -302
+        ],
+        "required": 1,
+        "guaranteed": 302,
+        "direction": 1
+      }
+    },
+    "uncertain": {
+      "low": {
+        "g_min": 80,
+        "g_max": 286,
+        "h_min": -126,
+        "h_max": -10,
+        "flags": 910
+      },
+      "high": {
+        "g_min": 712,
+        "g_max": 814,
+        "h_min": -411,
+        "h_max": -298,
+        "flags": 244
+      },
+      "released": 1154,
+      "forced": -12,
+      "distance": 12
+    },
+    "distance": 272
+  },
+  "3.RR.native.score": {
+    "low": {
+      "g": 90,
+      "h": -58,
+      "minus": 59,
+      "plus": 1
+    },
+    "high": {
+      "g": 776,
+      "h": -370,
+      "minus": 419,
+      "plus": 49
+    },
+    "common": 34,
+    "forced": -280,
+    "net": -312,
+    "shared": 24,
+    "membership": -336,
+    "bounds": {
+      "quick": {
+        "shared": [
+          -32,
+          148
+        ],
+        "membership": [
+          -460,
+          -280
+        ],
+        "required": 1,
+        "guaranteed": 280,
+        "direction": 0
+      },
+      "pool_totals": {
+        "shared": [
+          -32,
+          148
+        ],
+        "membership": [
+          -460,
+          -280
+        ],
+        "required": 1,
+        "guaranteed": 280,
+        "direction": 0
+      },
+      "group_totals": {
+        "shared": [
+          -25,
+          84
+        ],
+        "membership": [
+          -396,
+          -287
+        ],
+        "required": 1,
+        "guaranteed": 287,
+        "direction": 0
+      },
+      "pool_totals_k": {
+        "shared": [
+          -32,
+          68
+        ],
+        "membership": [
+          -380,
+          -280
+        ],
+        "required": 1,
+        "guaranteed": 280,
+        "direction": 0
+      },
+      "group_totals_k": {
+        "shared": [
+          -12,
+          50
+        ],
+        "membership": [
+          -362,
+          -300
+        ],
+        "required": 1,
+        "guaranteed": 300,
+        "direction": 0
+      },
+      "pool_table": {
+        "shared": [
+          -32,
+          108
+        ],
+        "membership": [
+          -420,
+          -280
+        ],
+        "required": 1,
+        "guaranteed": 280,
+        "direction": 0
+      },
+      "group_table": {
+        "shared": [
+          -14,
+          63
+        ],
+        "membership": [
+          -375,
+          -298
+        ],
+        "required": 1,
+        "guaranteed": 298,
+        "direction": 0
+      },
+      "pool_table_k": {
+        "shared": [
+          -32,
+          68
+        ],
+        "membership": [
+          -380,
+          -280
+        ],
+        "required": 1,
+        "guaranteed": 280,
+        "direction": 0
+      },
+      "group_table_k": {
+        "shared": [
+          0,
+          34
+        ],
+        "membership": [
+          -346,
+          -312
+        ],
+        "required": 1,
+        "guaranteed": 312,
+        "direction": 0
+      }
+    },
+    "uncertain": {
+      "low": {
+        "g_min": 69,
+        "g_max": 286,
+        "h_min": -114,
+        "h_max": 18,
+        "flags": 1021
+      },
+      "high": {
+        "g_min": 712,
+        "g_max": 814,
+        "h_min": -411,
+        "h_max": -298,
+        "flags": 244
+      },
+      "released": 1265,
+      "forced": -12,
+      "distance": 12
+    },
+    "distance": 280
+  },
+  "3.SS.fixed.score": {
+    "low": {
+      "g": 489,
+      "h": -311,
+      "minus": 321,
+      "plus": 10
+    },
+    "high": {
+      "g": 382,
+      "h": 134,
+      "minus": 29,
+      "plus": 163
+    },
+    "common": 152,
+    "forced": 0,
+    "net": 445,
+    "shared": 177,
+    "membership": 268,
+    "bounds": {
+      "quick": {
+        "shared": [
+          -178,
+          516
+        ],
+        "membership": [
+          -71,
+          623
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "pool_totals": {
+        "shared": [
+          -178,
+          516
+        ],
+        "membership": [
+          -71,
+          623
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_totals": {
+        "shared": [
+          -2,
+          327
+        ],
+        "membership": [
+          118,
+          447
+        ],
+        "required": 1,
+        "guaranteed": 118,
+        "direction": 0
+      },
+      "pool_totals_k": {
+        "shared": [
+          -122,
+          304
+        ],
+        "membership": [
+          141,
+          567
+        ],
+        "required": 1,
+        "guaranteed": 141,
+        "direction": 0
+      },
+      "group_totals_k": {
+        "shared": [
+          94,
+          252
+        ],
+        "membership": [
+          193,
+          351
+        ],
+        "required": 1,
+        "guaranteed": 193,
+        "direction": 1
+      },
+      "pool_table": {
+        "shared": [
+          -39,
+          484
+        ],
+        "membership": [
+          -39,
+          484
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_table": {
+        "shared": [
+          30,
+          299
+        ],
+        "membership": [
+          146,
+          415
+        ],
+        "required": 1,
+        "guaranteed": 146,
+        "direction": 1
+      },
+      "pool_table_k": {
+        "shared": [
+          -39,
+          304
+        ],
+        "membership": [
+          141,
+          484
+        ],
+        "required": 1,
+        "guaranteed": 141,
+        "direction": 0
+      },
+      "group_table_k": {
+        "shared": [
+          119,
+          224
+        ],
+        "membership": [
+          221,
+          326
+        ],
+        "required": 1,
+        "guaranteed": 221,
+        "direction": 1
+      }
+    },
+    "uncertain": {
+      "low": {
+        "g_min": 430,
+        "g_max": 575,
+        "h_min": -356,
+        "h_max": -201,
+        "flags": 534
+      },
+      "high": {
+        "g_min": 355,
+        "g_max": 426,
+        "h_min": 89,
+        "h_max": 168,
+        "flags": 248
+      },
+      "released": 782,
+      "forced": 0,
+      "distance": 0
+    },
+    "distance": 0
+  },
+  "3.SS.native.score": {
+    "low": {
+      "g": 442,
+      "h": -237,
+      "minus": 258,
+      "plus": 21
+    },
+    "high": {
+      "g": 382,
+      "h": 134,
+      "minus": 29,
+      "plus": 163
+    },
+    "common": 135,
+    "forced": 0,
+    "net": 371,
+    "shared": 145,
+    "membership": 226,
+    "bounds": {
+      "quick": {
+        "shared": [
+          -205,
+          516
+        ],
+        "membership": [
+          -145,
+          576
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "pool_totals": {
+        "shared": [
+          -205,
+          516
+        ],
+        "membership": [
+          -145,
+          576
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_totals": {
+        "shared": [
+          -31,
+          311
+        ],
+        "membership": [
+          60,
+          402
+        ],
+        "required": 1,
+        "guaranteed": 60,
+        "direction": 0
+      },
+      "pool_totals_k": {
+        "shared": [
+          -183,
+          270
+        ],
+        "membership": [
+          101,
+          554
+        ],
+        "required": 1,
+        "guaranteed": 101,
+        "direction": 0
+      },
+      "group_totals_k": {
+        "shared": [
+          47,
+          222
+        ],
+        "membership": [
+          149,
+          324
+        ],
+        "required": 1,
+        "guaranteed": 149,
+        "direction": 1
+      },
+      "pool_table": {
+        "shared": [
+          -50,
+          421
+        ],
+        "membership": [
+          -50,
+          421
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_table": {
+        "shared": [
+          6,
+          270
+        ],
+        "membership": [
+          101,
+          365
+        ],
+        "required": 1,
+        "guaranteed": 101,
+        "direction": 1
+      },
+      "pool_table_k": {
+        "shared": [
+          -50,
+          270
+        ],
+        "membership": [
+          101,
+          421
+        ],
+        "required": 1,
+        "guaranteed": 101,
+        "direction": 0
+      },
+      "group_table_k": {
+        "shared": [
+          83,
+          188
+        ],
+        "membership": [
+          183,
+          288
+        ],
+        "required": 1,
+        "guaranteed": 183,
+        "direction": 1
+      }
+    },
+    "uncertain": {
+      "low": {
+        "g_min": 407,
+        "g_max": 503,
+        "h_min": -273,
+        "h_max": -152,
+        "flags": 450
+      },
+      "high": {
+        "g_min": 355,
+        "g_max": 426,
+        "h_min": 89,
+        "h_max": 168,
+        "flags": 248
+      },
+      "released": 698,
+      "forced": 0,
+      "distance": 0
+    },
+    "distance": 0
+  },
+  "3.GG.fixed.score": {
+    "low": {
+      "g": 292,
+      "h": -136,
+      "minus": 151,
+      "plus": 15
+    },
+    "high": {
+      "g": 632,
+      "h": -150,
+      "minus": 249,
+      "plus": 99
+    },
+    "common": 131,
+    "forced": 0,
+    "net": -14,
+    "shared": 77,
+    "membership": -91,
+    "bounds": {
+      "quick": {
+        "shared": [
+          -156,
+          428
+        ],
+        "membership": [
+          -442,
+          142
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "pool_totals": {
+        "shared": [
+          -156,
+          428
+        ],
+        "membership": [
+          -442,
+          142
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_totals": {
+        "shared": [
+          -98,
+          197
+        ],
+        "membership": [
+          -211,
+          84
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "pool_totals_k": {
+        "shared": [
+          -156,
+          262
+        ],
+        "membership": [
+          -276,
+          142
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_totals_k": {
+        "shared": [
+          -36,
+          133
+        ],
+        "membership": [
+          -147,
+          22
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "pool_table": {
+        "shared": [
+          -156,
+          250
+        ],
+        "membership": [
+          -264,
+          142
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_table": {
+        "shared": [
+          -49,
+          143
+        ],
+        "membership": [
+          -157,
+          35
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "pool_table_k": {
+        "shared": [
+          -146,
+          230
+        ],
+        "membership": [
+          -244,
+          132
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_table_k": {
+        "shared": [
+          -3,
+          98
+        ],
+        "membership": [
+          -112,
+          -11
+        ],
+        "required": 1,
+        "guaranteed": 11,
+        "direction": 0
+      }
+    },
+    "uncertain": {
+      "low": {
+        "g_min": 262,
+        "g_max": 387,
+        "h_min": -165,
+        "h_max": -67,
+        "flags": 509
+      },
+      "high": {
+        "g_min": 562,
+        "g_max": 677,
+        "h_min": -205,
+        "h_max": -84,
+        "flags": 334
+      },
+      "released": 843,
+      "forced": 0,
+      "distance": 0
+    },
+    "distance": 0
+  },
+  "3.GG.native.score": {
+    "low": {
+      "g": 275,
+      "h": -100,
+      "minus": 125,
+      "plus": 25
+    },
+    "high": {
+      "g": 632,
+      "h": -150,
+      "minus": 249,
+      "plus": 99
+    },
+    "common": 116,
+    "forced": 0,
+    "net": -50,
+    "shared": 62,
+    "membership": -112,
+    "bounds": {
+      "quick": {
+        "shared": [
+          -175,
+          375
+        ],
+        "membership": [
+          -425,
+          125
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "pool_totals": {
+        "shared": [
+          -175,
+          375
+        ],
+        "membership": [
+          -425,
+          125
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_totals": {
+        "shared": [
+          -101,
+          185
+        ],
+        "membership": [
+          -235,
+          51
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "pool_totals_k": {
+        "shared": [
+          -175,
+          232
+        ],
+        "membership": [
+          -282,
+          125
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_totals_k": {
+        "shared": [
+          -36,
+          125
+        ],
+        "membership": [
+          -175,
+          -14
+        ],
+        "required": 1,
+        "guaranteed": 14,
+        "direction": 0
+      },
+      "pool_table": {
+        "shared": [
+          -175,
+          224
+        ],
+        "membership": [
+          -274,
+          125
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_table": {
+        "shared": [
+          -55,
+          135
+        ],
+        "membership": [
+          -185,
+          5
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "pool_table_k": {
+        "shared": [
+          -141,
+          215
+        ],
+        "membership": [
+          -265,
+          91
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_table_k": {
+        "shared": [
+          -11,
+          93
+        ],
+        "membership": [
+          -143,
+          -39
+        ],
+        "required": 1,
+        "guaranteed": 39,
+        "direction": 0
+      }
+    },
+    "uncertain": {
+      "low": {
+        "g_min": 242,
+        "g_max": 371,
+        "h_min": -139,
+        "h_max": -38,
+        "flags": 525
+      },
+      "high": {
+        "g_min": 562,
+        "g_max": 677,
+        "h_min": -205,
+        "h_max": -84,
+        "flags": 334
+      },
+      "released": 859,
+      "forced": 0,
+      "distance": 0
+    },
+    "distance": 0
+  },
+  "3.RR.fixed.exact": {
+    "low": {
+      "g": 88,
+      "h": -68,
+      "minus": 69,
+      "plus": 1
+    },
+    "high": {
+      "g": 745,
+      "h": -370,
+      "minus": 413,
+      "plus": 43
+    },
+    "common": 31,
+    "forced": -282,
+    "net": -302,
+    "shared": 26,
+    "membership": -328,
+    "bounds": {
+      "quick": {
+        "shared": [
+          -20,
+          156
+        ],
+        "membership": [
+          -458,
+          -282
+        ],
+        "required": 1,
+        "guaranteed": 282,
+        "direction": 0
+      },
+      "pool_totals": {
+        "shared": [
+          -20,
+          156
+        ],
+        "membership": [
+          -458,
+          -282
+        ],
+        "required": 1,
+        "guaranteed": 282,
+        "direction": 0
+      },
+      "group_totals": {
+        "shared": [
+          -11,
+          71
+        ],
+        "membership": [
+          -373,
+          -291
+        ],
+        "required": 1,
+        "guaranteed": 291,
+        "direction": 0
+      },
+      "pool_totals_k": {
+        "shared": [
+          -20,
+          62
+        ],
+        "membership": [
+          -364,
+          -282
+        ],
+        "required": 1,
+        "guaranteed": 282,
+        "direction": 0
+      },
+      "group_totals_k": {
+        "shared": [
+          0,
+          39
+        ],
+        "membership": [
+          -341,
+          -302
+        ],
+        "required": 1,
+        "guaranteed": 302,
+        "direction": 0
+      },
+      "pool_table": {
+        "shared": [
+          -20,
+          112
+        ],
+        "membership": [
+          -414,
+          -282
+        ],
+        "required": 1,
+        "guaranteed": 282,
+        "direction": 0
+      },
+      "group_table": {
+        "shared": [
+          -6,
+          60
+        ],
+        "membership": [
+          -362,
+          -296
+        ],
+        "required": 1,
+        "guaranteed": 296,
+        "direction": 0
+      },
+      "pool_table_k": {
+        "shared": [
+          -20,
+          62
+        ],
+        "membership": [
+          -364,
+          -282
+        ],
+        "required": 1,
+        "guaranteed": 282,
+        "direction": 0
+      },
+      "group_table_k": {
+        "shared": [
+          7,
+          32
+        ],
+        "membership": [
+          -334,
+          -309
+        ],
+        "required": 1,
+        "guaranteed": 309,
+        "direction": 1
+      }
+    },
+    "uncertain": {
+      "low": {
+        "g_min": 73,
+        "g_max": 276,
+        "h_min": -115,
+        "h_max": -2,
+        "flags": 910
+      },
+      "high": {
+        "g_min": 684,
+        "g_max": 781,
+        "h_min": -406,
+        "h_max": -300,
+        "flags": 244
+      },
+      "released": 1154,
+      "forced": -24,
+      "distance": 24
+    },
+    "distance": 282
+  },
+  "3.RR.native.exact": {
+    "low": {
+      "g": 83,
+      "h": -56,
+      "minus": 56,
+      "plus": 0
+    },
+    "high": {
+      "g": 745,
+      "h": -370,
+      "minus": 413,
+      "plus": 43
+    },
+    "common": 29,
+    "forced": -287,
+    "net": -314,
+    "shared": 23,
+    "membership": -337,
+    "bounds": {
+      "quick": {
+        "shared": [
+          -27,
+          139
+        ],
+        "membership": [
+          -453,
+          -287
+        ],
+        "required": 1,
+        "guaranteed": 287,
+        "direction": 0
+      },
+      "pool_totals": {
+        "shared": [
+          -27,
+          139
+        ],
+        "membership": [
+          -453,
+          -287
+        ],
+        "required": 1,
+        "guaranteed": 287,
+        "direction": 0
+      },
+      "group_totals": {
+        "shared": [
+          -20,
+          73
+        ],
+        "membership": [
+          -387,
+          -294
+        ],
+        "required": 1,
+        "guaranteed": 294,
+        "direction": 0
+      },
+      "pool_totals_k": {
+        "shared": [
+          -27,
+          58
+        ],
+        "membership": [
+          -372,
+          -287
+        ],
+        "required": 1,
+        "guaranteed": 287,
+        "direction": 0
+      },
+      "group_totals_k": {
+        "shared": [
+          -6,
+          40
+        ],
+        "membership": [
+          -354,
+          -308
+        ],
+        "required": 1,
+        "guaranteed": 308,
+        "direction": 0
+      },
+      "pool_table": {
+        "shared": [
+          -27,
+          99
+        ],
+        "membership": [
+          -413,
+          -287
+        ],
+        "required": 1,
+        "guaranteed": 287,
+        "direction": 0
+      },
+      "group_table": {
+        "shared": [
+          -12,
+          58
+        ],
+        "membership": [
+          -372,
+          -302
+        ],
+        "required": 1,
+        "guaranteed": 302,
+        "direction": 0
+      },
+      "pool_table_k": {
+        "shared": [
+          -27,
+          58
+        ],
+        "membership": [
+          -372,
+          -287
+        ],
+        "required": 1,
+        "guaranteed": 287,
+        "direction": 0
+      },
+      "group_table_k": {
+        "shared": [
+          1,
+          31
+        ],
+        "membership": [
+          -345,
+          -315
+        ],
+        "required": 1,
+        "guaranteed": 315,
+        "direction": 1
+      }
+    },
+    "uncertain": {
+      "low": {
+        "g_min": 64,
+        "g_max": 280,
+        "h_min": -111,
+        "h_max": 17,
+        "flags": 1021
+      },
+      "high": {
+        "g_min": 684,
+        "g_max": 781,
+        "h_min": -406,
+        "h_max": -300,
+        "flags": 244
+      },
+      "released": 1265,
+      "forced": -20,
+      "distance": 20
+    },
+    "distance": 287
+  },
+  "3.SS.fixed.exact": {
+    "low": {
+      "g": 462,
+      "h": -271,
+      "minus": 291,
+      "plus": 20
+    },
+    "high": {
+      "g": 365,
+      "h": 140,
+      "minus": 25,
+      "plus": 165
+    },
+    "common": 147,
+    "forced": 0,
+    "net": 411,
+    "shared": 164,
+    "membership": 247,
+    "bounds": {
+      "quick": {
+        "shared": [
+          -191,
+          505
+        ],
+        "membership": [
+          -94,
+          602
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "pool_totals": {
+        "shared": [
+          -191,
+          505
+        ],
+        "membership": [
+          -94,
+          602
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_totals": {
+        "shared": [
+          -7,
+          302
+        ],
+        "membership": [
+          109,
+          418
+        ],
+        "required": 1,
+        "guaranteed": 109,
+        "direction": 0
+      },
+      "pool_totals_k": {
+        "shared": [
+          -122,
+          294
+        ],
+        "membership": [
+          117,
+          533
+        ],
+        "required": 1,
+        "guaranteed": 117,
+        "direction": 0
+      },
+      "group_totals_k": {
+        "shared": [
+          88,
+          242
+        ],
+        "membership": [
+          169,
+          323
+        ],
+        "required": 1,
+        "guaranteed": 169,
+        "direction": 1
+      },
+      "pool_table": {
+        "shared": [
+          -45,
+          456
+        ],
+        "membership": [
+          -45,
+          456
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_table": {
+        "shared": [
+          24,
+          271
+        ],
+        "membership": [
+          140,
+          387
+        ],
+        "required": 1,
+        "guaranteed": 140,
+        "direction": 1
+      },
+      "pool_table_k": {
+        "shared": [
+          -45,
+          294
+        ],
+        "membership": [
+          117,
+          456
+        ],
+        "required": 1,
+        "guaranteed": 117,
+        "direction": 0
+      },
+      "group_table_k": {
+        "shared": [
+          116,
+          214
+        ],
+        "membership": [
+          197,
+          295
+        ],
+        "required": 1,
+        "guaranteed": 197,
+        "direction": 1
+      }
+    },
+    "uncertain": {
+      "low": {
+        "g_min": 408,
+        "g_max": 547,
+        "h_min": -321,
+        "h_max": -176,
+        "flags": 534
+      },
+      "high": {
+        "g_min": 336,
+        "g_max": 408,
+        "h_min": 92,
+        "h_max": 170,
+        "flags": 248
+      },
+      "released": 782,
+      "forced": 0,
+      "distance": 0
+    },
+    "distance": 0
+  },
+  "3.SS.native.exact": {
+    "low": {
+      "g": 421,
+      "h": -228,
+      "minus": 246,
+      "plus": 18
+    },
+    "high": {
+      "g": 365,
+      "h": 140,
+      "minus": 25,
+      "plus": 165
+    },
+    "common": 127,
+    "forced": 0,
+    "net": 368,
+    "shared": 138,
+    "membership": 230,
+    "bounds": {
+      "quick": {
+        "shared": [
+          -193,
+          505
+        ],
+        "membership": [
+          -137,
+          561
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "pool_totals": {
+        "shared": [
+          -193,
+          505
+        ],
+        "membership": [
+          -137,
+          561
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_totals": {
+        "shared": [
+          -20,
+          283
+        ],
+        "membership": [
+          85,
+          388
+        ],
+        "required": 1,
+        "guaranteed": 85,
+        "direction": 0
+      },
+      "pool_totals_k": {
+        "shared": [
+          -164,
+          254
+        ],
+        "membership": [
+          114,
+          532
+        ],
+        "required": 1,
+        "guaranteed": 114,
+        "direction": 0
+      },
+      "group_totals_k": {
+        "shared": [
+          56,
+          209
+        ],
+        "membership": [
+          159,
+          312
+        ],
+        "required": 1,
+        "guaranteed": 159,
+        "direction": 1
+      },
+      "pool_table": {
+        "shared": [
+          -43,
+          411
+        ],
+        "membership": [
+          -43,
+          411
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_table": {
+        "shared": [
+          11,
+          248
+        ],
+        "membership": [
+          120,
+          357
+        ],
+        "required": 1,
+        "guaranteed": 120,
+        "direction": 1
+      },
+      "pool_table_k": {
+        "shared": [
+          -43,
+          254
+        ],
+        "membership": [
+          114,
+          411
+        ],
+        "required": 1,
+        "guaranteed": 114,
+        "direction": 0
+      },
+      "group_table_k": {
+        "shared": [
+          94,
+          176
+        ],
+        "membership": [
+          192,
+          274
+        ],
+        "required": 1,
+        "guaranteed": 192,
+        "direction": 1
+      }
+    },
+    "uncertain": {
+      "low": {
+        "g_min": 388,
+        "g_max": 480,
+        "h_min": -267,
+        "h_max": -150,
+        "flags": 450
+      },
+      "high": {
+        "g_min": 336,
+        "g_max": 408,
+        "h_min": 92,
+        "h_max": 170,
+        "flags": 248
+      },
+      "released": 698,
+      "forced": 0,
+      "distance": 0
+    },
+    "distance": 0
+  },
+  "3.GG.fixed.exact": {
+    "low": {
+      "g": 261,
+      "h": -106,
+      "minus": 125,
+      "plus": 19
+    },
+    "high": {
+      "g": 608,
+      "h": -105,
+      "minus": 215,
+      "plus": 110
+    },
+    "common": 117,
+    "forced": 0,
+    "net": 1,
+    "shared": 68,
+    "membership": -67,
+    "bounds": {
+      "quick": {
+        "shared": [
+          -155,
+          367
+        ],
+        "membership": [
+          -366,
+          156
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "pool_totals": {
+        "shared": [
+          -155,
+          367
+        ],
+        "membership": [
+          -366,
+          156
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_totals": {
+        "shared": [
+          -78,
+          171
+        ],
+        "membership": [
+          -170,
+          79
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "pool_totals_k": {
+        "shared": [
+          -155,
+          234
+        ],
+        "membership": [
+          -233,
+          156
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_totals_k": {
+        "shared": [
+          -27,
+          118
+        ],
+        "membership": [
+          -117,
+          28
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "pool_table": {
+        "shared": [
+          -155,
+          235
+        ],
+        "membership": [
+          -234,
+          156
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_table": {
+        "shared": [
+          -36,
+          125
+        ],
+        "membership": [
+          -124,
+          37
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "pool_table_k": {
+        "shared": [
+          -136,
+          227
+        ],
+        "membership": [
+          -226,
+          137
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_table_k": {
+        "shared": [
+          2,
+          88
+        ],
+        "membership": [
+          -87,
+          -1
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 1
+      }
+    },
+    "uncertain": {
+      "low": {
+        "g_min": 234,
+        "g_max": 357,
+        "h_min": -134,
+        "h_max": -44,
+        "flags": 509
+      },
+      "high": {
+        "g_min": 547,
+        "g_max": 658,
+        "h_min": -162,
+        "h_max": -45,
+        "flags": 334
+      },
+      "released": 843,
+      "forced": 0,
+      "distance": 0
+    },
+    "distance": 0
+  },
+  "3.GG.native.exact": {
+    "low": {
+      "g": 261,
+      "h": -86,
+      "minus": 110,
+      "plus": 24
+    },
+    "high": {
+      "g": 608,
+      "h": -105,
+      "minus": 215,
+      "plus": 110
+    },
+    "common": 112,
+    "forced": 0,
+    "net": -19,
+    "shared": 59,
+    "membership": -78,
+    "bounds": {
+      "quick": {
+        "shared": [
+          -175,
+          347
+        ],
+        "membership": [
+          -366,
+          156
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "pool_totals": {
+        "shared": [
+          -175,
+          347
+        ],
+        "membership": [
+          -366,
+          156
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_totals": {
+        "shared": [
+          -92,
+          179
+        ],
+        "membership": [
+          -198,
+          73
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "pool_totals_k": {
+        "shared": [
+          -175,
+          224
+        ],
+        "membership": [
+          -243,
+          156
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_totals_k": {
+        "shared": [
+          -39,
+          121
+        ],
+        "membership": [
+          -140,
+          20
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "pool_table": {
+        "shared": [
+          -175,
+          220
+        ],
+        "membership": [
+          -239,
+          156
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_table": {
+        "shared": [
+          -41,
+          126
+        ],
+        "membership": [
+          -145,
+          22
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "pool_table_k": {
+        "shared": [
+          -136,
+          220
+        ],
+        "membership": [
+          -239,
+          117
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_table_k": {
+        "shared": [
+          -5,
+          87
+        ],
+        "membership": [
+          -106,
+          -14
+        ],
+        "required": 1,
+        "guaranteed": 14,
+        "direction": 0
+      }
+    },
+    "uncertain": {
+      "low": {
+        "g_min": 226,
+        "g_max": 356,
+        "h_min": -125,
+        "h_max": -29,
+        "flags": 525
+      },
+      "high": {
+        "g_min": 547,
+        "g_max": 658,
+        "h_min": -162,
+        "h_max": -45,
+        "flags": 334
+      },
+      "released": 859,
+      "forced": 0,
+      "distance": 0
+    },
+    "distance": 0
+  },
+  "7.RR.fixed.score": {
+    "low": {
+      "g": 231,
+      "h": -156,
+      "minus": 159,
+      "plus": 3
+    },
+    "high": {
+      "g": 664,
+      "h": -290,
+      "minus": 360,
+      "plus": 70
+    },
+    "common": 56,
+    "forced": -59,
+    "net": -134,
+    "shared": 44,
+    "membership": -178,
+    "bounds": {
+      "quick": {
+        "shared": [
+          -75,
+          374
+        ],
+        "membership": [
+          -508,
+          -59
+        ],
+        "required": 1,
+        "guaranteed": 59,
+        "direction": 0
+      },
+      "pool_totals": {
+        "shared": [
+          -75,
+          374
+        ],
+        "membership": [
+          -508,
+          -59
+        ],
+        "required": 1,
+        "guaranteed": 59,
+        "direction": 0
+      },
+      "group_totals": {
+        "shared": [
+          -52,
+          129
+        ],
+        "membership": [
+          -263,
+          -82
+        ],
+        "required": 1,
+        "guaranteed": 82,
+        "direction": 0
+      },
+      "pool_totals_k": {
+        "shared": [
+          -75,
+          112
+        ],
+        "membership": [
+          -246,
+          -59
+        ],
+        "required": 1,
+        "guaranteed": 59,
+        "direction": 0
+      },
+      "group_totals_k": {
+        "shared": [
+          -19,
+          80
+        ],
+        "membership": [
+          -214,
+          -115
+        ],
+        "required": 1,
+        "guaranteed": 115,
+        "direction": 0
+      },
+      "pool_table": {
+        "shared": [
+          -75,
+          229
+        ],
+        "membership": [
+          -363,
+          -59
+        ],
+        "required": 1,
+        "guaranteed": 59,
+        "direction": 0
+      },
+      "group_table": {
+        "shared": [
+          -38,
+          107
+        ],
+        "membership": [
+          -241,
+          -96
+        ],
+        "required": 1,
+        "guaranteed": 96,
+        "direction": 0
+      },
+      "pool_table_k": {
+        "shared": [
+          -59,
+          112
+        ],
+        "membership": [
+          -246,
+          -75
+        ],
+        "required": 1,
+        "guaranteed": 75,
+        "direction": 0
+      },
+      "group_table_k": {
+        "shared": [
+          -4,
+          66
+        ],
+        "membership": [
+          -200,
+          -130
+        ],
+        "required": 1,
+        "guaranteed": 130,
+        "direction": 0
+      }
+    },
+    "uncertain": {
+      "low": {
+        "g_min": 196,
+        "g_max": 394,
+        "h_min": -202,
+        "h_max": -86,
+        "flags": 664
+      },
+      "high": {
+        "g_min": 548,
+        "g_max": 737,
+        "h_min": -348,
+        "h_max": -136,
+        "flags": 510
+      },
+      "released": 1174,
+      "forced": 0,
+      "distance": 0
+    },
+    "distance": 59
+  },
+  "7.RR.native.score": {
+    "low": {
+      "g": 215,
+      "h": -128,
+      "minus": 133,
+      "plus": 5
+    },
+    "high": {
+      "g": 664,
+      "h": -290,
+      "minus": 360,
+      "plus": 70
+    },
+    "common": 55,
+    "forced": -75,
+    "net": -162,
+    "shared": 39,
+    "membership": -201,
+    "bounds": {
+      "quick": {
+        "shared": [
+          -87,
+          343
+        ],
+        "membership": [
+          -505,
+          -75
+        ],
+        "required": 1,
+        "guaranteed": 75,
+        "direction": 0
+      },
+      "pool_totals": {
+        "shared": [
+          -87,
+          343
+        ],
+        "membership": [
+          -505,
+          -75
+        ],
+        "required": 1,
+        "guaranteed": 75,
+        "direction": 0
+      },
+      "group_totals": {
+        "shared": [
+          -56,
+          119
+        ],
+        "membership": [
+          -281,
+          -106
+        ],
+        "required": 1,
+        "guaranteed": 106,
+        "direction": 0
+      },
+      "pool_totals_k": {
+        "shared": [
+          -87,
+          110
+        ],
+        "membership": [
+          -272,
+          -75
+        ],
+        "required": 1,
+        "guaranteed": 75,
+        "direction": 0
+      },
+      "group_totals_k": {
+        "shared": [
+          -18,
+          71
+        ],
+        "membership": [
+          -233,
+          -144
+        ],
+        "required": 1,
+        "guaranteed": 144,
+        "direction": 0
+      },
+      "pool_table": {
+        "shared": [
+          -87,
+          203
+        ],
+        "membership": [
+          -365,
+          -75
+        ],
+        "required": 1,
+        "guaranteed": 75,
+        "direction": 0
+      },
+      "group_table": {
+        "shared": [
+          -43,
+          96
+        ],
+        "membership": [
+          -258,
+          -119
+        ],
+        "required": 1,
+        "guaranteed": 119,
+        "direction": 0
+      },
+      "pool_table_k": {
+        "shared": [
+          -60,
+          110
+        ],
+        "membership": [
+          -272,
+          -102
+        ],
+        "required": 1,
+        "guaranteed": 102,
+        "direction": 0
+      },
+      "group_table_k": {
+        "shared": [
+          -5,
+          56
+        ],
+        "membership": [
+          -218,
+          -157
+        ],
+        "required": 1,
+        "guaranteed": 157,
+        "direction": 0
+      }
+    },
+    "uncertain": {
+      "low": {
+        "g_min": 184,
+        "g_max": 360,
+        "h_min": -163,
+        "h_max": -73,
+        "flags": 625
+      },
+      "high": {
+        "g_min": 548,
+        "g_max": 737,
+        "h_min": -348,
+        "h_max": -136,
+        "flags": 510
+      },
+      "released": 1135,
+      "forced": 0,
+      "distance": 0
+    },
+    "distance": 75
+  },
+  "7.SS.fixed.score": {
+    "low": {
+      "g": 461,
+      "h": -316,
+      "minus": 330,
+      "plus": 14
+    },
+    "high": {
+      "g": 181,
+      "h": -13,
+      "minus": 61,
+      "plus": 48
+    },
+    "common": 67,
+    "forced": 135,
+    "net": 303,
+    "shared": 45,
+    "membership": 258,
+    "bounds": {
+      "quick": {
+        "shared": [
+          -145,
+          168
+        ],
+        "membership": [
+          135,
+          448
+        ],
+        "required": 1,
+        "guaranteed": 135,
+        "direction": 0
+      },
+      "pool_totals": {
+        "shared": [
+          -145,
+          168
+        ],
+        "membership": [
+          135,
+          448
+        ],
+        "required": 1,
+        "guaranteed": 135,
+        "direction": 0
+      },
+      "group_totals": {
+        "shared": [
+          -30,
+          122
+        ],
+        "membership": [
+          181,
+          333
+        ],
+        "required": 1,
+        "guaranteed": 181,
+        "direction": 0
+      },
+      "pool_totals_k": {
+        "shared": [
+          -134,
+          134
+        ],
+        "membership": [
+          169,
+          437
+        ],
+        "required": 1,
+        "guaranteed": 169,
+        "direction": 0
+      },
+      "group_totals_k": {
+        "shared": [
+          11,
+          78
+        ],
+        "membership": [
+          225,
+          292
+        ],
+        "required": 1,
+        "guaranteed": 225,
+        "direction": 1
+      },
+      "pool_table": {
+        "shared": [
+          -75,
+          168
+        ],
+        "membership": [
+          135,
+          378
+        ],
+        "required": 1,
+        "guaranteed": 135,
+        "direction": 0
+      },
+      "group_table": {
+        "shared": [
+          -18,
+          114
+        ],
+        "membership": [
+          189,
+          321
+        ],
+        "required": 1,
+        "guaranteed": 189,
+        "direction": 0
+      },
+      "pool_table_k": {
+        "shared": [
+          -75,
+          115
+        ],
+        "membership": [
+          188,
+          378
+        ],
+        "required": 1,
+        "guaranteed": 188,
+        "direction": 0
+      },
+      "group_table_k": {
+        "shared": [
+          20,
+          72
+        ],
+        "membership": [
+          231,
+          283
+        ],
+        "required": 1,
+        "guaranteed": 231,
+        "direction": 1
+      }
+    },
+    "uncertain": {
+      "low": {
+        "g_min": 391,
+        "g_max": 552,
+        "h_min": -360,
+        "h_max": -200,
+        "flags": 564
+      },
+      "high": {
+        "g_min": 150,
+        "g_max": 283,
+        "h_min": -58,
+        "h_max": 42,
+        "flags": 521
+      },
+      "released": 1085,
+      "forced": 0,
+      "distance": 0
+    },
+    "distance": 135
+  },
+  "7.SS.native.score": {
+    "low": {
+      "g": 514,
+      "h": -350,
+      "minus": 361,
+      "plus": 11
+    },
+    "high": {
+      "g": 181,
+      "h": -13,
+      "minus": 61,
+      "plus": 48
+    },
+    "common": 66,
+    "forced": 169,
+    "net": 337,
+    "shared": 49,
+    "membership": 288,
+    "bounds": {
+      "quick": {
+        "shared": [
+          -164,
+          168
+        ],
+        "membership": [
+          169,
+          501
+        ],
+        "required": 1,
+        "guaranteed": 169,
+        "direction": 0
+      },
+      "pool_totals": {
+        "shared": [
+          -164,
+          168
+        ],
+        "membership": [
+          169,
+          501
+        ],
+        "required": 1,
+        "guaranteed": 169,
+        "direction": 0
+      },
+      "group_totals": {
+        "shared": [
+          -37,
+          114
+        ],
+        "membership": [
+          223,
+          374
+        ],
+        "required": 1,
+        "guaranteed": 223,
+        "direction": 0
+      },
+      "pool_totals_k": {
+        "shared": [
+          -132,
+          132
+        ],
+        "membership": [
+          205,
+          469
+        ],
+        "required": 1,
+        "guaranteed": 205,
+        "direction": 0
+      },
+      "group_totals_k": {
+        "shared": [
+          7,
+          78
+        ],
+        "membership": [
+          259,
+          330
+        ],
+        "required": 1,
+        "guaranteed": 259,
+        "direction": 1
+      },
+      "pool_table": {
+        "shared": [
+          -72,
+          168
+        ],
+        "membership": [
+          169,
+          409
+        ],
+        "required": 1,
+        "guaranteed": 169,
+        "direction": 0
+      },
+      "group_table": {
+        "shared": [
+          -20,
+          107
+        ],
+        "membership": [
+          230,
+          357
+        ],
+        "required": 1,
+        "guaranteed": 230,
+        "direction": 0
+      },
+      "pool_table_k": {
+        "shared": [
+          -72,
+          114
+        ],
+        "membership": [
+          223,
+          409
+        ],
+        "required": 1,
+        "guaranteed": 223,
+        "direction": 0
+      },
+      "group_table_k": {
+        "shared": [
+          21,
+          70
+        ],
+        "membership": [
+          267,
+          316
+        ],
+        "required": 1,
+        "guaranteed": 267,
+        "direction": 1
+      }
+    },
+    "uncertain": {
+      "low": {
+        "g_min": 432,
+        "g_max": 609,
+        "h_min": -403,
+        "h_max": -234,
+        "flags": 561
+      },
+      "high": {
+        "g_min": 150,
+        "g_max": 283,
+        "h_min": -58,
+        "h_max": 42,
+        "flags": 521
+      },
+      "released": 1082,
+      "forced": 0,
+      "distance": 0
+    },
+    "distance": 169
+  },
+  "7.GG.fixed.score": {
+    "low": {
+      "g": 351,
+      "h": -211,
+      "minus": 226,
+      "plus": 15
+    },
+    "high": {
+      "g": 471,
+      "h": -116,
+      "minus": 216,
+      "plus": 100
+    },
+    "common": 99,
+    "forced": 0,
+    "net": 95,
+    "shared": 78,
+    "membership": 17,
+    "bounds": {
+      "quick": {
+        "shared": [
+          -140,
+          355
+        ],
+        "membership": [
+          -260,
+          235
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "pool_totals": {
+        "shared": [
+          -140,
+          355
+        ],
+        "membership": [
+          -260,
+          235
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_totals": {
+        "shared": [
+          -72,
+          190
+        ],
+        "membership": [
+          -95,
+          167
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "pool_totals_k": {
+        "shared": [
+          -140,
+          198
+        ],
+        "membership": [
+          -103,
+          235
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_totals_k": {
+        "shared": [
+          -13,
+          131
+        ],
+        "membership": [
+          -36,
+          108
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "pool_table": {
+        "shared": [
+          -140,
+          326
+        ],
+        "membership": [
+          -231,
+          235
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_table": {
+        "shared": [
+          -54,
+          169
+        ],
+        "membership": [
+          -74,
+          149
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "pool_table_k": {
+        "shared": [
+          -114,
+          198
+        ],
+        "membership": [
+          -103,
+          209
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_table_k": {
+        "shared": [
+          0,
+          116
+        ],
+        "membership": [
+          -21,
+          95
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      }
+    },
+    "uncertain": {
+      "low": {
+        "g_min": 265,
+        "g_max": 460,
+        "h_min": -254,
+        "h_max": -101,
+        "flags": 716
+      },
+      "high": {
+        "g_min": 371,
+        "g_max": 558,
+        "h_min": -197,
+        "h_max": -8,
+        "flags": 528
+      },
+      "released": 1244,
+      "forced": 0,
+      "distance": 0
+    },
+    "distance": 0
+  },
+  "7.GG.native.score": {
+    "low": {
+      "g": 326,
+      "h": -182,
+      "minus": 191,
+      "plus": 9
+    },
+    "high": {
+      "g": 471,
+      "h": -116,
+      "minus": 216,
+      "plus": 100
+    },
+    "common": 79,
+    "forced": 0,
+    "net": 66,
+    "shared": 60,
+    "membership": 6,
+    "bounds": {
+      "quick": {
+        "shared": [
+          -144,
+          355
+        ],
+        "membership": [
+          -289,
+          210
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "pool_totals": {
+        "shared": [
+          -144,
+          355
+        ],
+        "membership": [
+          -289,
+          210
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_totals": {
+        "shared": [
+          -74,
+          169
+        ],
+        "membership": [
+          -103,
+          140
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "pool_totals_k": {
+        "shared": [
+          -144,
+          158
+        ],
+        "membership": [
+          -92,
+          210
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_totals_k": {
+        "shared": [
+          -26,
+          107
+        ],
+        "membership": [
+          -41,
+          92
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "pool_table": {
+        "shared": [
+          -144,
+          291
+        ],
+        "membership": [
+          -225,
+          210
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_table": {
+        "shared": [
+          -49,
+          148
+        ],
+        "membership": [
+          -82,
+          115
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "pool_table_k": {
+        "shared": [
+          -88,
+          158
+        ],
+        "membership": [
+          -92,
+          154
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_table_k": {
+        "shared": [
+          -5,
+          96
+        ],
+        "membership": [
+          -30,
+          71
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      }
+    },
+    "uncertain": {
+      "low": {
+        "g_min": 260,
+        "g_max": 450,
+        "h_min": -226,
+        "h_max": -81,
+        "flags": 703
+      },
+      "high": {
+        "g_min": 371,
+        "g_max": 558,
+        "h_min": -197,
+        "h_max": -8,
+        "flags": 528
+      },
+      "released": 1231,
+      "forced": 0,
+      "distance": 0
+    },
+    "distance": 0
+  },
+  "7.RR.fixed.exact": {
+    "low": {
+      "g": 124,
+      "h": -65,
+      "minus": 69,
+      "plus": 4
+    },
+    "high": {
+      "g": 487,
+      "h": -196,
+      "minus": 242,
+      "plus": 46
+    },
+    "common": 41,
+    "forced": -72,
+    "net": -131,
+    "shared": 26,
+    "membership": -157,
+    "bounds": {
+      "quick": {
+        "shared": [
+          -59,
+          189
+        ],
+        "membership": [
+          -320,
+          -72
+        ],
+        "required": 1,
+        "guaranteed": 72,
+        "direction": 0
+      },
+      "pool_totals": {
+        "shared": [
+          -59,
+          189
+        ],
+        "membership": [
+          -320,
+          -72
+        ],
+        "required": 1,
+        "guaranteed": 72,
+        "direction": 0
+      },
+      "group_totals": {
+        "shared": [
+          -37,
+          78
+        ],
+        "membership": [
+          -209,
+          -94
+        ],
+        "required": 1,
+        "guaranteed": 94,
+        "direction": 0
+      },
+      "pool_totals_k": {
+        "shared": [
+          -59,
+          82
+        ],
+        "membership": [
+          -213,
+          -72
+        ],
+        "required": 1,
+        "guaranteed": 72,
+        "direction": 0
+      },
+      "group_totals_k": {
+        "shared": [
+          -8,
+          58
+        ],
+        "membership": [
+          -189,
+          -123
+        ],
+        "required": 1,
+        "guaranteed": 123,
+        "direction": 0
+      },
+      "pool_table": {
+        "shared": [
+          -59,
+          115
+        ],
+        "membership": [
+          -246,
+          -72
+        ],
+        "required": 1,
+        "guaranteed": 72,
+        "direction": 0
+      },
+      "group_table": {
+        "shared": [
+          -21,
+          65
+        ],
+        "membership": [
+          -196,
+          -110
+        ],
+        "required": 1,
+        "guaranteed": 110,
+        "direction": 0
+      },
+      "pool_table_k": {
+        "shared": [
+          -45,
+          82
+        ],
+        "membership": [
+          -213,
+          -86
+        ],
+        "required": 1,
+        "guaranteed": 86,
+        "direction": 0
+      },
+      "group_table_k": {
+        "shared": [
+          3,
+          48
+        ],
+        "membership": [
+          -179,
+          -134
+        ],
+        "required": 1,
+        "guaranteed": 134,
+        "direction": 1
+      }
+    },
+    "uncertain": {
+      "low": {
+        "g_min": 103,
+        "g_max": 291,
+        "h_min": -107,
+        "h_max": -21,
+        "flags": 664
+      },
+      "high": {
+        "g_min": 399,
+        "g_max": 568,
+        "h_min": -239,
+        "h_max": -91,
+        "flags": 510
+      },
+      "released": 1174,
+      "forced": 0,
+      "distance": 0
+    },
+    "distance": 72
+  },
+  "7.RR.native.exact": {
+    "low": {
+      "g": 99,
+      "h": -39,
+      "minus": 42,
+      "plus": 3
+    },
+    "high": {
+      "g": 487,
+      "h": -196,
+      "minus": 242,
+      "plus": 46
+    },
+    "common": 33,
+    "forced": -97,
+    "net": -157,
+    "shared": 16,
+    "membership": -173,
+    "bounds": {
+      "quick": {
+        "shared": [
+          -60,
+          138
+        ],
+        "membership": [
+          -295,
+          -97
+        ],
+        "required": 1,
+        "guaranteed": 97,
+        "direction": 0
+      },
+      "pool_totals": {
+        "shared": [
+          -60,
+          138
+        ],
+        "membership": [
+          -295,
+          -97
+        ],
+        "required": 1,
+        "guaranteed": 97,
+        "direction": 0
+      },
+      "group_totals": {
+        "shared": [
+          -38,
+          60
+        ],
+        "membership": [
+          -217,
+          -119
+        ],
+        "required": 1,
+        "guaranteed": 119,
+        "direction": 0
+      },
+      "pool_totals_k": {
+        "shared": [
+          -60,
+          66
+        ],
+        "membership": [
+          -223,
+          -97
+        ],
+        "required": 1,
+        "guaranteed": 97,
+        "direction": 0
+      },
+      "group_totals_k": {
+        "shared": [
+          -17,
+          40
+        ],
+        "membership": [
+          -197,
+          -140
+        ],
+        "required": 1,
+        "guaranteed": 140,
+        "direction": 0
+      },
+      "pool_table": {
+        "shared": [
+          -60,
+          88
+        ],
+        "membership": [
+          -245,
+          -97
+        ],
+        "required": 1,
+        "guaranteed": 97,
+        "direction": 0
+      },
+      "group_table": {
+        "shared": [
+          -25,
+          44
+        ],
+        "membership": [
+          -201,
+          -132
+        ],
+        "required": 1,
+        "guaranteed": 132,
+        "direction": 0
+      },
+      "pool_table_k": {
+        "shared": [
+          -36,
+          66
+        ],
+        "membership": [
+          -223,
+          -121
+        ],
+        "required": 1,
+        "guaranteed": 121,
+        "direction": 0
+      },
+      "group_table_k": {
+        "shared": [
+          -6,
+          32
+        ],
+        "membership": [
+          -189,
+          -151
+        ],
+        "required": 1,
+        "guaranteed": 151,
+        "direction": 0
+      }
+    },
+    "uncertain": {
+      "low": {
+        "g_min": 79,
+        "g_max": 247,
+        "h_min": -68,
+        "h_max": -11,
+        "flags": 625
+      },
+      "high": {
+        "g_min": 399,
+        "g_max": 568,
+        "h_min": -239,
+        "h_max": -91,
+        "flags": 510
+      },
+      "released": 1135,
+      "forced": 0,
+      "distance": 0
+    },
+    "distance": 97
+  },
+  "7.SS.fixed.exact": {
+    "low": {
+      "g": 425,
+      "h": -236,
+      "minus": 262,
+      "plus": 26
+    },
+    "high": {
+      "g": 186,
+      "h": -16,
+      "minus": 61,
+      "plus": 45
+    },
+    "common": 77,
+    "forced": 50,
+    "net": 220,
+    "shared": 51,
+    "membership": 169,
+    "bounds": {
+      "quick": {
+        "shared": [
+          -189,
+          170
+        ],
+        "membership": [
+          50,
+          409
+        ],
+        "required": 1,
+        "guaranteed": 50,
+        "direction": 0
+      },
+      "pool_totals": {
+        "shared": [
+          -189,
+          170
+        ],
+        "membership": [
+          50,
+          409
+        ],
+        "required": 1,
+        "guaranteed": 50,
+        "direction": 0
+      },
+      "group_totals": {
+        "shared": [
+          -43,
+          127
+        ],
+        "membership": [
+          93,
+          263
+        ],
+        "required": 1,
+        "guaranteed": 93,
+        "direction": 0
+      },
+      "pool_totals_k": {
+        "shared": [
+          -154,
+          154
+        ],
+        "membership": [
+          66,
+          374
+        ],
+        "required": 1,
+        "guaranteed": 66,
+        "direction": 0
+      },
+      "group_totals_k": {
+        "shared": [
+          -2,
+          82
+        ],
+        "membership": [
+          138,
+          222
+        ],
+        "required": 1,
+        "guaranteed": 138,
+        "direction": 0
+      },
+      "pool_table": {
+        "shared": [
+          -87,
+          170
+        ],
+        "membership": [
+          50,
+          307
+        ],
+        "required": 1,
+        "guaranteed": 50,
+        "direction": 0
+      },
+      "group_table": {
+        "shared": [
+          -26,
+          116
+        ],
+        "membership": [
+          104,
+          246
+        ],
+        "required": 1,
+        "guaranteed": 104,
+        "direction": 0
+      },
+      "pool_table_k": {
+        "shared": [
+          -87,
+          122
+        ],
+        "membership": [
+          98,
+          307
+        ],
+        "required": 1,
+        "guaranteed": 98,
+        "direction": 0
+      },
+      "group_table_k": {
+        "shared": [
+          16,
+          76
+        ],
+        "membership": [
+          144,
+          204
+        ],
+        "required": 1,
+        "guaranteed": 144,
+        "direction": 1
+      }
+    },
+    "uncertain": {
+      "low": {
+        "g_min": 363,
+        "g_max": 518,
+        "h_min": -283,
+        "h_max": -132,
+        "flags": 564
+      },
+      "high": {
+        "g_min": 149,
+        "g_max": 286,
+        "h_min": -62,
+        "h_max": 37,
+        "flags": 521
+      },
+      "released": 1085,
+      "forced": 0,
+      "distance": 0
+    },
+    "distance": 50
+  },
+  "7.SS.native.exact": {
+    "low": {
+      "g": 434,
+      "h": -220,
+      "minus": 250,
+      "plus": 30
+    },
+    "high": {
+      "g": 186,
+      "h": -16,
+      "minus": 61,
+      "plus": 45
+    },
+    "common": 68,
+    "forced": 34,
+    "net": 204,
+    "shared": 46,
+    "membership": 158,
+    "bounds": {
+      "quick": {
+        "shared": [
+          -202,
+          170
+        ],
+        "membership": [
+          34,
+          406
+        ],
+        "required": 1,
+        "guaranteed": 34,
+        "direction": 0
+      },
+      "pool_totals": {
+        "shared": [
+          -202,
+          170
+        ],
+        "membership": [
+          34,
+          406
+        ],
+        "required": 1,
+        "guaranteed": 34,
+        "direction": 0
+      },
+      "group_totals": {
+        "shared": [
+          -49,
+          120
+        ],
+        "membership": [
+          84,
+          253
+        ],
+        "required": 1,
+        "guaranteed": 84,
+        "direction": 0
+      },
+      "pool_totals_k": {
+        "shared": [
+          -136,
+          136
+        ],
+        "membership": [
+          68,
+          340
+        ],
+        "required": 1,
+        "guaranteed": 68,
+        "direction": 0
+      },
+      "group_totals_k": {
+        "shared": [
+          -9,
+          79
+        ],
+        "membership": [
+          125,
+          213
+        ],
+        "required": 1,
+        "guaranteed": 125,
+        "direction": 0
+      },
+      "pool_table": {
+        "shared": [
+          -91,
+          170
+        ],
+        "membership": [
+          34,
+          295
+        ],
+        "required": 1,
+        "guaranteed": 34,
+        "direction": 0
+      },
+      "group_table": {
+        "shared": [
+          -27,
+          114
+        ],
+        "membership": [
+          90,
+          231
+        ],
+        "required": 1,
+        "guaranteed": 90,
+        "direction": 0
+      },
+      "pool_table_k": {
+        "shared": [
+          -91,
+          113
+        ],
+        "membership": [
+          91,
+          295
+        ],
+        "required": 1,
+        "guaranteed": 91,
+        "direction": 0
+      },
+      "group_table_k": {
+        "shared": [
+          8,
+          71
+        ],
+        "membership": [
+          133,
+          196
+        ],
+        "required": 1,
+        "guaranteed": 133,
+        "direction": 1
+      }
+    },
+    "uncertain": {
+      "low": {
+        "g_min": 369,
+        "g_max": 530,
+        "h_min": -274,
+        "h_max": -125,
+        "flags": 561
+      },
+      "high": {
+        "g_min": 149,
+        "g_max": 286,
+        "h_min": -62,
+        "h_max": 37,
+        "flags": 521
+      },
+      "released": 1082,
+      "forced": 0,
+      "distance": 0
+    },
+    "distance": 34
+  },
+  "7.GG.fixed.exact": {
+    "low": {
+      "g": 252,
+      "h": -134,
+      "minus": 147,
+      "plus": 13
+    },
+    "high": {
+      "g": 364,
+      "h": -81,
+      "minus": 146,
+      "plus": 65
+    },
+    "common": 63,
+    "forced": 0,
+    "net": 53,
+    "shared": 37,
+    "membership": 16,
+    "bounds": {
+      "quick": {
+        "shared": [
+          -118,
+          283
+        ],
+        "membership": [
+          -230,
+          171
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "pool_totals": {
+        "shared": [
+          -118,
+          283
+        ],
+        "membership": [
+          -230,
+          171
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_totals": {
+        "shared": [
+          -61,
+          118
+        ],
+        "membership": [
+          -65,
+          114
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "pool_totals_k": {
+        "shared": [
+          -118,
+          126
+        ],
+        "membership": [
+          -73,
+          171
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_totals_k": {
+        "shared": [
+          -19,
+          73
+        ],
+        "membership": [
+          -20,
+          72
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "pool_table": {
+        "shared": [
+          -118,
+          212
+        ],
+        "membership": [
+          -159,
+          171
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_table": {
+        "shared": [
+          -38,
+          93
+        ],
+        "membership": [
+          -40,
+          91
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "pool_table_k": {
+        "shared": [
+          -76,
+          126
+        ],
+        "membership": [
+          -73,
+          129
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_table_k": {
+        "shared": [
+          -4,
+          64
+        ],
+        "membership": [
+          -11,
+          57
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      }
+    },
+    "uncertain": {
+      "low": {
+        "g_min": 191,
+        "g_max": 361,
+        "h_min": -173,
+        "h_max": -51,
+        "flags": 716
+      },
+      "high": {
+        "g_min": 289,
+        "g_max": 454,
+        "h_min": -138,
+        "h_max": -9,
+        "flags": 528
+      },
+      "released": 1244,
+      "forced": 0,
+      "distance": 0
+    },
+    "distance": 0
+  },
+  "7.GG.native.exact": {
+    "low": {
+      "g": 176,
+      "h": -82,
+      "minus": 93,
+      "plus": 11
+    },
+    "high": {
+      "g": 364,
+      "h": -81,
+      "minus": 146,
+      "plus": 65
+    },
+    "common": 43,
+    "forced": 0,
+    "net": 1,
+    "shared": 19,
+    "membership": -18,
+    "bounds": {
+      "quick": {
+        "shared": [
+          -94,
+          258
+        ],
+        "membership": [
+          -257,
+          95
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "pool_totals": {
+        "shared": [
+          -94,
+          258
+        ],
+        "membership": [
+          -257,
+          95
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_totals": {
+        "shared": [
+          -43,
+          81
+        ],
+        "membership": [
+          -80,
+          44
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "pool_totals_k": {
+        "shared": [
+          -86,
+          86
+        ],
+        "membership": [
+          -85,
+          87
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_totals_k": {
+        "shared": [
+          -25,
+          52
+        ],
+        "membership": [
+          -51,
+          26
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "pool_table": {
+        "shared": [
+          -94,
+          158
+        ],
+        "membership": [
+          -157,
+          95
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_table": {
+        "shared": [
+          -31,
+          71
+        ],
+        "membership": [
+          -70,
+          32
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "pool_table_k": {
+        "shared": [
+          -54,
+          86
+        ],
+        "membership": [
+          -85,
+          55
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      },
+      "group_table_k": {
+        "shared": [
+          -11,
+          43
+        ],
+        "membership": [
+          -42,
+          12
+        ],
+        "required": 0,
+        "guaranteed": 0,
+        "direction": 0
+      }
+    },
+    "uncertain": {
+      "low": {
+        "g_min": 136,
+        "g_max": 300,
+        "h_min": -120,
+        "h_max": -18,
+        "flags": 703
+      },
+      "high": {
+        "g_min": 289,
+        "g_max": 454,
+        "h_min": -138,
+        "h_max": -9,
+        "flags": 528
+      },
+      "released": 1231,
+      "forced": 0,
+      "distance": 0
+    },
+    "distance": 0
+  }
+}

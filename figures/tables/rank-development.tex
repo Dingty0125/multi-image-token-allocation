@@ -1,0 +1,21 @@
+\begingroup
+\small
+\setlength{\tabcolsep}{4.1pt}
+\renewcommand{\arraystretch}{1.045}
+\begin{tabular}{@{}lllrrrrrrr@{}}
+\toprule
+Study & Size & Direct layout & Calls & Min.\ cosine & First & Text & Length & D & L \\
+\midrule
+Repeat & 3B & Default & 144 & 0.999956 & 0 & 5 & 1 & 0 & 1 \\
+Repeat & 7B & Default & 144 & 0.989187 & 1 & 8 & 3 & 0 & 1 \\
+Repeat & 7B & Math & 144 & 0.994712 & 0 & 10 & 4 & 1 & 1 \\
+\addlinespace[2pt]
+Rankings & 3B & Three default & 192 & 0.999957 & 0 & 6 & 3 & 1 & 0 \\
+Rankings & 3B & Combined default & 192 & 0.999956 & 0 & 11 & 6 & 2 & 0 \\
+Rankings & 7B & Three default & 192 & 0.984540 & 2 & 9 & 6 & 1 & 1 \\
+Rankings & 7B & Combined default & 192 & 0.979882 & 1 & 7 & 3 & 0 & 0 \\
+Rankings & 7B & Three math & 192 & 0.993322 & 0 & 7 & 4 & 0 & 0 \\
+Rankings & 7B & Combined math & 192 & 0.997654 & 3 & 11 & 4 & 1 & 1 \\
+\bottomrule
+\end{tabular}
+\endgroup

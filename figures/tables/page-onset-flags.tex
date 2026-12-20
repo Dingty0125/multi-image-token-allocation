@@ -1,0 +1,24 @@
+\begingroup
+\footnotesize
+\setlength{\tabcolsep}{5.6pt}
+\renewcommand{\arraystretch}{1.08}
+\begin{tabular}{@{}llrrrrrrrr@{}}
+\toprule
+ & & \multicolumn{4}{c}{Both grids} & \multicolumn{4}{c}{Shared anchors and four controls} \\
+\cmidrule(lr){3-6}\cmidrule(lr){7-10}
+Reader & Flag & Calls & Inputs & Rows & Groups & Calls & Inputs & Rows & Groups \\
+\midrule
+7B & Cap & 20 & 10 & 10 & 8 & 7 & 4 & 4 & 3 \\
+7B & Tie 1 & 445 & 238 & 238 & 117 & 137 & 97 & 97 & 67 \\
+7B & Tie any & 1031 & 437 & 437 & 151 & 290 & 192 & 192 & 96 \\
+7B & First & 465 & 246 & 246 & 117 & 144 & 101 & 101 & 67 \\
+7B & Any & 1043 & 439 & 439 & 151 & 295 & 193 & 193 & 96 \\
+\midrule
+Smol & Cap & 154 & 68 & 68 & 45 & 37 & 19 & 19 & 17 \\
+Smol & Tie 1 & 249 & 171 & 172 & 98 & 77 & 71 & 72 & 52 \\
+Smol & Tie any & 1544 & 599 & 601 & 166 & 410 & 285 & 286 & 132 \\
+Smol & First & 393 & 219 & 220 & 109 & 110 & 86 & 87 & 61 \\
+Smol & Any & 1669 & 609 & 611 & 166 & 442 & 293 & 294 & 134 \\
+\bottomrule
+\end{tabular}
+\endgroup

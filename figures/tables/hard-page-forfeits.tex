@@ -1,0 +1,17 @@
+\begingroup
+\small
+\setlength{\tabcolsep}{6.25pt}
+\renewcommand{\arraystretch}{1.045}
+\begin{tabular}{@{}llrrrrrrr@{}}
+\toprule
+& & \multicolumn{4}{c}{ANLS} & \multicolumn{3}{c}{Exact match} \\
+\cmidrule(lr){3-6}\cmidrule(lr){7-9}
+Reader & Rule & Gains & Kept & Missed & Range & Gains & Kept & Missed \\
+\midrule
+7B & Hard & $18.22$ & $17.63$ & $0.59$ & $[0.37,3.19]$ & $21.02$ & $19.93$ & $1.08$ \\
+7B & Z & $18.22$ & $17.93$ & $0.29$ & $[0.17,3.03]$ & $21.02$ & $20.98$ & $0.03$ \\
+Smol & Hard & $19.33$ & $17.79$ & $1.53$ & $[1.20,8.85]$ & $0.74$ & $0.40$ & $0.34$ \\
+Smol & Z & $19.33$ & $18.19$ & $1.14$ & $[0.92,8.25]$ & $0.74$ & $0.40$ & $0.34$ \\
+\bottomrule
+\end{tabular}
+\endgroup

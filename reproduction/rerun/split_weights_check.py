@@ -1,0 +1,227 @@
+"""Reconstruct the matched treatment masks and references without the GPU measurement code."""
+from pathlib import Path
+import sys, math
+import numpy as np
+HERE=Path(__file__).resolve().parent
+if (HERE/"programs").is_dir():sys.path.insert(0,str(HERE/"programs"))
+else:sys.path.insert(0,str(HERE/"gpu"))
+from .factor_check import (read, file_digest, item, check_sha, check_log, check_signal, direction,
+                          verify_replay, sha, positions, grades, parse, request, cue_side as text_side)
+from split_weights_design import ROWS, LIMIT, digest, panels, prompts, orders, stopped
+from fill_inputs import build as fill, encode
+from text_factor_inputs import build as text_pairs
+from hint_inputs import build as hint
+
+NAMES=("twsm7","tweval7")
+PANELS=("dev","menu")
+
+
+def expected(scores):
+    assert len(scores)==2 and all(len(x)==384 and all(math.isfinite(v) for v in x) for x in scores)
+    ranks=[np.argsort(-np.array(x),kind="stable")+i*384 for i,x in enumerate(scores)]
+    ids=np.r_[15:399,401:785]
+    length=786
+    n=384
+    rest=np.setdiff1d(np.arange(length),ids)
+    tag=np.full(length,-1,dtype="<i8")
+    tag[ids]=np.arange(2*n)
+    template=positions(length)
+    index=[];tags=[];before=[];after=[];order=[]
+    tables=[None]*18
+    for left,right,k,h,v,w in ((8,0,252,252,252,36),(17,9,252,252,252,36),
+                               (4,13,144,144,144,144),(14,12,252,144,252,0),
+                               (7,1,144,144,288,0),(16,10,288,288,288,0),
+                               (15,11,252,144,252,36),(6,2,252,144,288,0),
+                               (5,3,252,144,288,36)):
+        tables[left]=(k,h,v,w)
+        tables[right]=(288-k,288-h,w,v)
+    assert tuple(tables)==ROWS
+    for k,h,v,w in tables:
+        row=np.sort(np.r_[ranks[0][:k],ranks[1][:288-k]]).tolist()
+        a=np.sort(np.r_[ids[row],rest])
+        z=tag[a]
+        assert np.array_equal(z[z>=0],row)
+        assert int(((z>=0)&(z<n)).sum())==k and int((z>=n).sum())==288-k
+        bias=np.where(z<0,0.,np.where(z<n,math.log(v/k) if v else -math.inf,
+                                     math.log(w/(288-k)) if w else -math.inf))
+        index.append(a)
+        tags.append(z)
+        order.append(row)
+        before.append(np.where(z<0,0.,np.where(z<n,math.log(h/k) if h else -math.inf,math.log((288-h)/(288-k)) if h<288 else -math.inf)))
+        after.append(bias)
+        if k in (0,288):assert h==v==k and w==288-k and not np.any(before[-1]) and not bias.any()
+    p=template[:,np.asarray(index)]
+    u=np.asarray(before,dtype="<f4")
+    t=np.asarray(after,dtype="<f4")
+    description=dict(twins=11,layers=28,cut=u.shape[1],tags=sha(np.asarray(tags)),
+                     position=sha(p),prefix=sha(u),suffix=sha(t))
+    return description,digest(order),p,(u,t)
+
+
+def verify_paths(r,eos,stress=False):
+    q=r["pack"]
+    p=positions(q["full_len"])
+    assert sha(p)==q["pos_sha"] and int(p[0,-1])==q["end"]
+    assert q["start"]==15 and len(r["user"])+5==r["suffix"]
+    assert p.shape[-1]==r["suffix"]+786
+    check_sha(q["text_sha"]);assert all(type(y) is int and y>=0 for y in r["user"])
+    cut,layers=306,28
+    return paths(r,eos,cut,layers,stress,r["suffix"])
+
+
+def paths(r,eos,cut,layers,stress,suffix):
+    ans=r["answers"]
+    assert len(ans)==18
+    steps=max(v["generated"] for v in ans)
+    assert r["check"]==dict(cut=cut,layers=layers,seq=cut+suffix,verified=layers*2,
+        hooks=steps*layers,steps=steps,active=[[k,288-k] for k,_,_,_ in ROWS])
+    for v in ans:
+        assert set(v)=={"generated","tokens","gaps","margin","pred","capped"}
+        assert type(v["pred"]) is str and v["pred"].strip()==v["pred"]
+        assert type(v["capped"]) is bool and type(v["generated"]) is int
+        assert len(v["tokens"])==len(v["gaps"])==v["generated"] and v["margin"]==v["gaps"][0]
+        if stress:
+            assert v["capped"] and v["generated"]==LIMIT
+            assert all(math.isfinite(t) and t>=0 for t in v["gaps"])
+        else:
+            cap,_,_=stopped(v["tokens"],v["gaps"],eos)
+            assert cap==int(v["capped"])
+    assert len(r["anchors"])==3
+    for i,j in enumerate((0,4,8)):
+        assert ans[j]==ans[j+9]
+        check_sha(r["anchors"][i])
+    assert len(r["first"])==18 and r["anchors"]==r["first"][:9:4]==r["first"][9::4]
+    for h in r["first"]:check_sha(h)
+    return steps
+
+
+def check_pass(record,eos,development,first,swapped,expected_grid,width):
+    details,plan,p,bias=expected_grid
+    assert record["swapped"] is swapped and record["plan"]==plan
+    assert record["details"]==dict(details,cache_bytes=2*28*18*306*2*512)
+    rows=record["rows"]
+    assert len(rows)==width+int(development)
+    count=sum(verify_paths(r,eos) for r in rows)
+    replay=record["replays"]
+    assert len(replay)==(len(rows) if development and first else 0)
+    evaluations=0
+    quality=[]
+    if development:
+        if first:
+            for q,proof in zip(rows,replay,strict=True):
+                evaluations+=verify_replay(q,proof,p,bias)
+                quality+=proof["drift"]
+        count+=paths(record["stress"],eos,306,28,True,rows[-1]["suffix"])
+        assert 0<record["full"]<record["elapsed"] and count>=LIMIT+len(rows)
+    else:
+        assert record["full"]==0 and record["stress"] is None
+        assert all("trail" not in x for x in rows)
+    assert record["reader"]==1+count and record["calls"]==1+count+evaluations
+    assert 0<record["prepare"]<record["elapsed"]
+    m=record["memory"]
+    assert 0<m["allocated"]<=m["reserved"]<.9*m["total"] and m["free"]>=.1*m["total"]
+    return quality
+
+
+def cue_side(text,ref,j,flip):
+    src,_,negative=parse(text)
+    assert src=="photo" and j%2==negative
+    owners=[k for k in (0,1) if "query" in ref["ref"][k]]
+    sides=[k for k in owners if request("photo",ref["ref"],k,negative)==text]
+    assert sides==[owners[j//2]]
+    if "positions" in ref:assert ref["positions"][j]==2*sides[0]+negative
+    selected=sides[0]^flip^negative
+    assert selected==ref["slots"][flip][j]
+    return selected
+
+
+def recover(root,name):
+    assert __debug__ and name in NAMES
+    panel=PANELS[NAMES.index(name)]
+    dev=panel=="dev"
+    groups,proof=panels(root)
+    cohort=groups[panel]
+    spec=read(root/name/"spec.json")
+    base=read(root/"pheval7/spec.json")
+    assert spec["inputs"]==proof and spec["model"]=="7b" and spec["panel"]==panel
+    assert spec["blocks"]==len(cohort) and spec["smoke"] is dev and spec["exchange"]==("all" if dev else "dev")
+    assert spec["treatment"]=="split-weights" and spec["split"]==("dev" if dev else "eval")
+    assert spec["requests"]==dict(dev=8,menu=4220)[panel]
+    assert spec["cap"]==LIMIT and spec["sites"]==384 and spec["width"]==288
+    assert not spec["reader_reduced"] and spec["initial"] and not spec["tf32"] and spec["backend"]=="math"
+    assert spec["settings"]==[list(v) for v in ROWS] and spec["dataset"]=="photo"
+    assert spec["revisions"]==base["revisions"] and base["sources"].items()<=spec["sources"].items()
+    assert spec["origin"]==file_digest(root/"pheval7/spec.json") and spec["versions"]==base["versions"]
+    eos=spec["eos"]
+    assert eos and eos==sorted(set(eos))
+    rule=orders(cohort,panel)
+    assert digest(rule)==spec["orders"]
+    # Predictions need neither previous readings nor grades. Join annotations
+    # only in the scoring path, on a directory containing all 693 complete blocks.
+    references=None
+    if not dev:
+        assert all(item(root,name,i).is_file() and item(root,name,i).with_suffix(".log").is_file()
+                   for i in range(len(cohort)))
+        references=[]
+        for creator,stem,subset in ((fill,"fill","fill"),(text_pairs,"factor","text"),(hint,"hint","hint")):
+            inference,local=creator(root)
+            assert encode(inference)==(root/(stem+"-requests.json")).read_bytes()
+            assert encode(local)==(root/(stem+"-references.json")).read_bytes()
+            references.extend(local["groups"][subset])
+        assert len(references)==len(cohort)==693
+    parsed=[]
+    resources=[];drift=[];lengths=[]
+    for i,((uid,items),(swap,subset)) in enumerate(zip(cohort,rule,strict=True)):
+        exchange=subset
+        assert exchange is dev
+        path=item(root,name,i)
+        block=read(path)
+        assert uid==block["key"] and len(block["displays"])==2 and block["encoded"]>0
+        pics=[q["uid"] for q in items["images"]]
+        images=block["images"]
+        texts=prompts(items)
+        if not dev:
+            ref=references[i]
+            if i<293:assert (ref["panel"],ref["index"])==(("familiar",i) if i<136 else ("single",i-136))
+            assert ref["key"]==uid and [r["uid"] for r in ref["ref"]]==pics
+            assert min(ref["votes"])>=5
+            assert sum(ref["votes"])<=20
+            assert ref["ref"][0]["q"]==ref["ref"][1]["q"]
+        assert len(images["vision"])==len(images["visual"])==2
+        for h in images["visual"]:check_sha(h)
+        check_log(path,block,texts,swap,exchange)
+        for flip,display in enumerate(block["displays"]):
+            assert display["flip"]==flip and display["preview"]>0
+            expected_grid=expected(images["weights"][::1-2*flip])
+            assert len(display["signal"])==len(texts)//2 and len(display["passes"])==1+int(exchange)
+            for t,b in enumerate(display["passes"]):
+                drift+=check_pass(b,eos,dev,t==0,bool(swap^t),expected_grid,len(texts))
+                resources.append(dict(**b["memory"],calls=b["calls"],prepare=b["prepare"],
+                    stress=b["full"],encoded=block["encoded"],preview=display["preview"]))
+            first=display["passes"][0]["rows"]
+            if dev:
+                assert first==display["passes"][1]["rows"]
+                assert display["passes"][0]["stress"]==display["passes"][1]["stress"]
+                assert first[-1]["suffix"]==spec["suffix"]["auxiliary"]
+            if not flip:lengths.extend([r["suffix"] for r in first[:len(texts)]])
+            for j,text in enumerate(texts):
+                current=first[j]
+                src,term,negative=parse(text)
+                assert src=="photo" and negative==j%2
+                signal=display["signal"][j//2]
+                assert digest(term)==signal["term"]
+                fresh=check_signal(signal)
+                slot=direction(fresh,negative)
+                record=dict(group=i,display=flip,iteration=j,slot=slot,swapped=int(swap),preview=fresh)
+                if not dev:
+                    actual=(text_side if 293<=i<519 else cue_side)(text,ref,j,flip)
+                    label=ref["ref"][actual^flip]
+                    record.update(annotated=actual,consensus=ref["votes"][actual^flip],
+                                  minimum=min(ref["votes"]),primary=grades(current["answers"],label))
+                parsed.append(record)
+    assert spec["suffix"]["real"][panel]==[len(lengths),min(lengths),max(lengths),digest(lengths)]
+    assert len(parsed)==spec["requests"] and all("primary" in v for v in parsed)==(not dev)
+    assert max(z[2] for z in spec["suffix"]["real"].values())<=spec["suffix"]["auxiliary"]<=112
+    assert len(drift)==(180 if dev else 0)
+    out=dict(name=name,panel=panel,blocks=len(cohort),exchange=spec["exchange"],examples=parsed)
+    return out,resources,drift

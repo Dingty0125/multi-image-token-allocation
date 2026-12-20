@@ -1,0 +1,16 @@
+# Overall performance and success on the same gains
+
+From the code root with the analysis requirements installed, run
+
+```sh
+python -m analysis.overall_recovery
+python -m unittest discover -s tests -p test_overall_recovery.py
+```
+
+This is a retrospective comparison of all distinct [measured widths](RATES.md) with frozen saliency lists. It uses four panels, two readers and seven settings per reader. The largest width is shared. Keep it once. All questions, including preview mistakes, are retained. Group means give equal weight to requests within the group and equal total weight to each group. The score definitions, units and selection rule are those of the [four-reading audit](PORTABLE.md). No cases are removed for ties or length.
+
+The comparison A is M minus C over the full panel. H is the contribution on gains of O over B, with the same full denominator. U is the remaining contribution A minus H. At a common threshold, U counts M minus C only where B passes or O fails. Integrate over thresholds on the original grades. A disagreement means A and H have opposite strict signs. The sign of U alone does not settle that question. A contribution outside gains can be positive even when the signs of A and H agree. Counting configurations carries no implication that they were sampled independently or with a natural frequency.
+
+For each metric convention the program draws 100,000 whole-group resamples. One independent PCG64 stream per panel is obtained in the order photos, test receipts, documents and training receipts by spawning four seed sequences from 261323. All 42 comparisons in each panel share its group draws. At each draw take the maximum absolute normalized deviation over all 168 comparisons. For n equally weighted group means this standard deviation is the square root of the sum of their squared deviations from their mean divided outside the root by n. The 95,000th smallest maximum supplies nominal simultaneous limits. A strict disagreement is separated only when both intervals exclude zero on opposite sides. This is a separate family from the width changes and omits selection of the analysis itself. The point counts were inspected before calibrating these intervals.
+
+On a fixed table separately, let any recorded first-token tie or actual cap take a grade in [0,1]. Each released call has one replacement in any term. To maximize A, H or U, raise a free M to 1 and lower a free C to 0. At each cutoff, the gain and its complement partition the contribution of M minus C, hence both contributions are monotone in these directions. When M is now at least C, maximize H by expanding the gain interval (B,O] wherever possible and maximize U by shrinking it. Reverse those last choices if M is smaller. For minima exchange the roles of M and C. The resulting extrema hold at all thresholds for that term. The calculations attain the same extrema on binary grade replacements for binary observations. They describe marginal ranges. They need not be attained together under one replacement assignment. Opposite signs are preserved for a setting if both terms keep the required strict signs throughout. Later ties may be unrecorded. A check on fixed calls does not rule out changes in generation from recomputation.

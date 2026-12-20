@@ -1,0 +1,22 @@
+\begingroup
+\small
+\setlength{\tabcolsep}{4.0pt}
+\renewcommand{\arraystretch}{1.06}
+\begin{tabular}{@{}llrrrrrrrrr@{}}
+\toprule
+&&& \multicolumn{2}{c}{Prefix} & \multicolumn{2}{c}{Predicted extras} & \multicolumn{2}{c}{Other extras} & \multicolumn{2}{c}{Either set of extras} \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}
+Model & Set & $n$ & $U$ & $V$ & Direct & Reverse & Direct & Reverse & Direct & Reverse \\
+\midrule
+3B & All & 1488 & 207 (164) & 218 (180) & 332 (255) & 77 (45) & 103 (84) & 195 (155) & 401 (319) & 251 (193) \\
+ & Both & 149 & 13 (8) & 37 (23) & 81 (51) & 8 (3) & 1 (0) & 64 (49) & 82 (51) & 66 (50) \\
+ & $C\to M$ & 55 & 8 (2) & 11 (7) & 35 (21) & 2 (0) & 0 (0) & 13 (8) & 35 (21) & 14 (8) \\
+ & $M\to C$ & 0 & --- & --- & --- & --- & --- & --- & --- & --- \\
+\midrule
+7B & All & 1488 & 282 (216) & 235 (175) & 293 (234) & 50 (22) & 53 (31) & 160 (111) & 331 (256) & 201 (128) \\
+ & Both & 66 & 11 (4) & 25 (11) & 36 (21) & 6 (3) & 2 (1) & 30 (17) & 38 (22) & 32 (17) \\
+ & $C\to M$ & 12 & 2 (2) & 3 (1) & 6 (1) & 2 (0) & 0 (0) & 2 (0) & 6 (1) & 2 (0) \\
+ & $M\to C$ & 0 & --- & --- & --- & --- & --- & --- & --- & --- \\
+\bottomrule
+\end{tabular}
+\endgroup

@@ -1,0 +1,56 @@
+{
+  "files": {
+    "mmlongBase": {
+      "repo": "mayubo2333/MMLongBench-Doc",
+      "ref": "d73f0dc0be7e0a2ff6a403d5fe65fcd96461f384",
+      "file": "data/samples.json",
+      "oid": "5d5fed7a375c219e1de54ca9f5679346862fb82a",
+      "sha256": "4ffadad60b18cd7ede864155f3e8a366fe4deec2189b3d0a25691b7df4b839e8",
+      "size": 421060,
+      "rows": 1082
+    },
+    "mmlongV2": {
+      "repo": "VectifyAI/MMLongBench-Doc-V2",
+      "ref": "3aba3c6831a432ee882f763435f9ebe92ab75ed9",
+      "file": "data/samples.json",
+      "oid": "48edf1a62c3bad7687a06b0a66d7c438a777f9d2",
+      "sha256": "ed771241fa1916659ded272997011e0496cf3ca86ed339bc6a1ace1447b51529",
+      "size": 383692,
+      "rows": 1071
+    },
+    "mmlongBefore": {
+      "repo": "VectifyAI/MMLongBench-Doc-V2",
+      "ref": "3aba3c6831a432ee882f763435f9ebe92ab75ed9",
+      "file": "data/corrections/samples_v1.json",
+      "oid": "64c2d578a87b61315dd85e17b28f9e1d84041c1a",
+      "sha256": "c330a1b5112e7261912d0838fbe62d80047e9ec9e0495a3b4d49ea8bec4aabfb",
+      "size": 386435,
+      "rows": 1082
+    }
+  },
+  "issue_url": "https://github.com/mayubo2333/MMLongBench-Doc/issues/13",
+  "listed": [
+    "2021-Apple-Catalog.pdf",
+    "2023.acl-long.386.pdf",
+    "2023.findings-emnlp.248.pdf",
+    "Campaign_038_Introducing_AC_Whitepaper_v5e.pdf",
+    "Guide-for-international-students-web.pdf",
+    "NUS-Business-School-BBA-Brochure-2024.pdf",
+    "NYU_graduate.pdf",
+    "PIP_Seniors-and-Tech-Use_040314.pdf",
+    "Sinopolis-Chengdu.pdf",
+    "amb-siteaudits-ds15-150204174043-conversion-gate01_95.pdf",
+    "digitalmeasurementframework22feb2011v6novideo-110221233835-phpapp01_95.pdf",
+    "dr-vorapptchapter1emissionsources-121120210508-phpapp02_95.pdf",
+    "efd88e41c5f2606c57929cac6c1c0605.pdf",
+    "fd76bbefe469561966e5387aa709c482.pdf",
+    "honor_watch_gs_pro.pdf",
+    "mi_phone.pdf",
+    "mmdetection-readthedocs-io-en-v2.18.0.pdf",
+    "nova_y70.pdf",
+    "obs-productdesc-en.pdf",
+    "san-francisco-11-contents.pdf",
+    "tacl_a_00660.pdf",
+    "watch_d.pdf"
+  ]
+}

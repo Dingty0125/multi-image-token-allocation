@@ -1,0 +1,404 @@
+{
+  "familiar": {
+    "primary": {
+      "singles": 131,
+      "removals": 131,
+      "marginals": 262,
+      "fixed": 306,
+      "combined": 453,
+      "outside": 191,
+      "outside_by_cell": {
+        "101": 65,
+        "010": 126
+      },
+      "overlap": 115,
+      "all": 2176,
+      "requests": 1088,
+      "unique": 322
+    },
+    "exchange": {
+      "singles": 131,
+      "removals": 131,
+      "marginals": 262,
+      "fixed": 306,
+      "combined": 453,
+      "outside": 191,
+      "outside_by_cell": {
+        "101": 65,
+        "010": 126
+      },
+      "overlap": 115,
+      "all": 2176,
+      "requests": 1088,
+      "unique": 322
+    }
+  },
+  "single": {
+    "primary": {
+      "singles": 87,
+      "removals": 87,
+      "marginals": 174,
+      "fixed": 163,
+      "combined": 269,
+      "outside": 95,
+      "outside_by_cell": {
+        "101": 26,
+        "010": 69
+      },
+      "overlap": 68,
+      "all": 1256,
+      "requests": 628,
+      "unique": 182
+    },
+    "exchange": {
+      "singles": 87,
+      "removals": 87,
+      "marginals": 174,
+      "fixed": 163,
+      "combined": 269,
+      "outside": 95,
+      "outside_by_cell": {
+        "101": 26,
+        "010": 69
+      },
+      "overlap": 68,
+      "all": 1256,
+      "requests": 628,
+      "unique": 182
+    }
+  },
+  "7B-ANLS": {
+    "primary": {
+      "singles": 258,
+      "removals": 258,
+      "marginals": 516,
+      "fixed": 485,
+      "combined": 566,
+      "outside": 50,
+      "outside_by_cell": {
+        "101": 13,
+        "010": 37
+      },
+      "overlap": 435,
+      "all": 1668,
+      "requests": 834,
+      "unique": 308
+    }
+  },
+  "Smol-ANLS": {
+    "primary": {
+      "singles": 260,
+      "removals": 260,
+      "marginals": 520,
+      "fixed": 501,
+      "combined": 613,
+      "outside": 93,
+      "outside_by_cell": {
+        "101": 50,
+        "010": 43
+      },
+      "overlap": 408,
+      "all": 1668,
+      "requests": 834,
+      "unique": 347
+    }
+  },
+  "text": {
+    "primary": {
+      "singles": 226,
+      "removals": 226,
+      "marginals": 452,
+      "fixed": 528,
+      "combined": 796,
+      "outside": 344,
+      "outside_by_cell": {
+        "101": 117,
+        "010": 227
+      },
+      "overlap": 184,
+      "all": 3616,
+      "requests": 1808,
+      "unique": 570,
+      "replay": {
+        "singles": {
+          "task": "singles",
+          "requests": 1808,
+          "grade_requests": 226,
+          "gain": "25/2",
+          "units": "points over all groups",
+          "singles": {
+            "K": "4375/452",
+            "J": "225/452",
+            "S": "3825/452"
+          }
+        },
+        "removals": {
+          "task": "removals",
+          "requests": 1808,
+          "grade_requests": 226,
+          "gain": "25/2",
+          "units": "points over all groups",
+          "removals": {
+            "K": "3375/452",
+            "J": "150/113",
+            "S": "3675/452"
+          }
+        },
+        "marginals": {
+          "task": "marginals",
+          "requests": 1808,
+          "grade_requests": 452,
+          "gain": "25/2",
+          "units": "points over all groups",
+          "singles": {
+            "K": "4375/452",
+            "J": "225/452",
+            "S": "3825/452"
+          },
+          "removals": {
+            "K": "3375/452",
+            "J": "150/113",
+            "S": "3675/452"
+          },
+          "corrections": {
+            "eligible": "25/2",
+            "contrasts": {
+              "S-K": {
+                "alone": "-275/226",
+                "removal": "75/113",
+                "uniform": "-125/452",
+                "low": "-275/226",
+                "high": "75/113",
+                "strict": null
+              },
+              "S-J": {
+                "alone": "900/113",
+                "removal": "3075/452",
+                "uniform": "6675/904",
+                "low": "3075/452",
+                "high": "900/113",
+                "strict": "S"
+              },
+              "K-J": {
+                "alone": "2075/226",
+                "removal": "2775/452",
+                "uniform": "6925/904",
+                "low": "2775/452",
+                "high": "2075/226",
+                "strict": "K"
+              }
+            },
+            "uniform_marginals": {
+              "K": "18475/2712",
+              "J": "-575/678",
+              "S": "17725/2712"
+            }
+          }
+        },
+        "combined": {
+          "task": "combined",
+          "requests": 1808,
+          "grade_requests": 796,
+          "gain": "25/2",
+          "units": "points over all groups",
+          "singles": {
+            "K": "4375/452",
+            "J": "225/452",
+            "S": "3825/452"
+          },
+          "removals": {
+            "K": "3375/452",
+            "J": "150/113",
+            "S": "3675/452"
+          },
+          "corrections": {
+            "eligible": "25/2",
+            "contrasts": {
+              "S-K": {
+                "alone": "-275/226",
+                "removal": "75/113",
+                "uniform": "-125/452",
+                "low": "-275/226",
+                "high": "75/113",
+                "strict": null
+              },
+              "S-J": {
+                "alone": "900/113",
+                "removal": "3075/452",
+                "uniform": "6675/904",
+                "low": "3075/452",
+                "high": "900/113",
+                "strict": "S"
+              },
+              "K-J": {
+                "alone": "2075/226",
+                "removal": "2775/452",
+                "uniform": "6925/904",
+                "low": "2775/452",
+                "high": "2075/226",
+                "strict": "K"
+              }
+            },
+            "uniform_marginals": {
+              "K": "18475/2712",
+              "J": "-575/678",
+              "S": "17725/2712"
+            }
+          },
+          "fixed_points": {
+            "QP": "775/226",
+            "PQ": "4375/452"
+          }
+        }
+      }
+    },
+    "exchange": {
+      "singles": 226,
+      "removals": 226,
+      "marginals": 452,
+      "fixed": 528,
+      "combined": 796,
+      "outside": 344,
+      "outside_by_cell": {
+        "101": 117,
+        "010": 227
+      },
+      "overlap": 184,
+      "all": 3616,
+      "requests": 1808,
+      "unique": 570,
+      "replay": {
+        "singles": {
+          "task": "singles",
+          "requests": 1808,
+          "grade_requests": 226,
+          "gain": "25/2",
+          "units": "points over all groups",
+          "singles": {
+            "K": "4375/452",
+            "J": "225/452",
+            "S": "3825/452"
+          }
+        },
+        "removals": {
+          "task": "removals",
+          "requests": 1808,
+          "grade_requests": 226,
+          "gain": "25/2",
+          "units": "points over all groups",
+          "removals": {
+            "K": "3375/452",
+            "J": "150/113",
+            "S": "3675/452"
+          }
+        },
+        "marginals": {
+          "task": "marginals",
+          "requests": 1808,
+          "grade_requests": 452,
+          "gain": "25/2",
+          "units": "points over all groups",
+          "singles": {
+            "K": "4375/452",
+            "J": "225/452",
+            "S": "3825/452"
+          },
+          "removals": {
+            "K": "3375/452",
+            "J": "150/113",
+            "S": "3675/452"
+          },
+          "corrections": {
+            "eligible": "25/2",
+            "contrasts": {
+              "S-K": {
+                "alone": "-275/226",
+                "removal": "75/113",
+                "uniform": "-125/452",
+                "low": "-275/226",
+                "high": "75/113",
+                "strict": null
+              },
+              "S-J": {
+                "alone": "900/113",
+                "removal": "3075/452",
+                "uniform": "6675/904",
+                "low": "3075/452",
+                "high": "900/113",
+                "strict": "S"
+              },
+              "K-J": {
+                "alone": "2075/226",
+                "removal": "2775/452",
+                "uniform": "6925/904",
+                "low": "2775/452",
+                "high": "2075/226",
+                "strict": "K"
+              }
+            },
+            "uniform_marginals": {
+              "K": "18475/2712",
+              "J": "-575/678",
+              "S": "17725/2712"
+            }
+          }
+        },
+        "combined": {
+          "task": "combined",
+          "requests": 1808,
+          "grade_requests": 796,
+          "gain": "25/2",
+          "units": "points over all groups",
+          "singles": {
+            "K": "4375/452",
+            "J": "225/452",
+            "S": "3825/452"
+          },
+          "removals": {
+            "K": "3375/452",
+            "J": "150/113",
+            "S": "3675/452"
+          },
+          "corrections": {
+            "eligible": "25/2",
+            "contrasts": {
+              "S-K": {
+                "alone": "-275/226",
+                "removal": "75/113",
+                "uniform": "-125/452",
+                "low": "-275/226",
+                "high": "75/113",
+                "strict": null
+              },
+              "S-J": {
+                "alone": "900/113",
+                "removal": "3075/452",
+                "uniform": "6675/904",
+                "low": "3075/452",
+                "high": "900/113",
+                "strict": "S"
+              },
+              "K-J": {
+                "alone": "2075/226",
+                "removal": "2775/452",
+                "uniform": "6925/904",
+                "low": "2775/452",
+                "high": "2075/226",
+                "strict": "K"
+              }
+            },
+            "uniform_marginals": {
+              "K": "18475/2712",
+              "J": "-575/678",
+              "S": "17725/2712"
+            }
+          },
+          "fixed_points": {
+            "QP": "775/226",
+            "PQ": "4375/452"
+          }
+        }
+      }
+    }
+  }
+}

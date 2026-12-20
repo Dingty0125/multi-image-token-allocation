@@ -1,0 +1,14 @@
+work/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+*.part
+**/.pytest_cache/
+*.log
+*.safetensors
+*.parquet
+assets/
+**/predictions/
+*.env

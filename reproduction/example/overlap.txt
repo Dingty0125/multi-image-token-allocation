@@ -1,0 +1,5 @@
+group,request,width,B,M,C,O
+pair,p,96,0,1,0,1
+pair,q,96,0,0,0.75,0.75
+pair,p,384,0,0,0,0.75
+pair,q,384,0,0,0,0.5

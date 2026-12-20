@@ -1,0 +1,54 @@
+{
+  "photos": {
+    "pairs": 1388,
+    "same_question": 1388,
+    "different": 1226,
+    "five": 839,
+    "anchors": 205,
+    "disjoint_refs": 82,
+    "selected": 152,
+    "all_questions": 214354,
+    "all_pairs": 95144,
+    "evaluation": 136,
+    "disjoint_eval": 74
+  },
+  "receipts": {
+    "test": {
+      "rows": 100,
+      "kept": 95,
+      "not_one_total": 5,
+      "with_cue": 73,
+      "pairs": 36,
+      "different": 36
+    },
+    "validation": {
+      "rows": 100,
+      "kept": 98,
+      "not_one_total": 2,
+      "with_cue": 78,
+      "pairs": 39,
+      "different": 39
+    },
+    "train": {
+      "rows": 800,
+      "kept": 771,
+      "not_one_total": 22,
+      "duplicate": 2,
+      "non_numeric": 5,
+      "with_cue": 373,
+      "pairs": 186,
+      "different": 184
+    }
+  },
+  "documents": {
+    "records": 5187,
+    "groups": 927,
+    "earlier": 396,
+    "two": 940,
+    "with_two": 193,
+    "retained": 173,
+    "displays": 184,
+    "questions": 834,
+    "distinct": 831
+  }
+}

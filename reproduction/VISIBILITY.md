@@ -1,0 +1,35 @@
+# A check of the words used to pick a photo
+
+Run `python -B -m analysis.visibility` from this directory. The calculation needs NumPy, the [four photo grids](EIGHT_CHOICES.md) and the attached [visibility judgments](data/visibility/observations.json). All remain local. The resulting JSON contains every panel as well as the pooled counts. Run `python -B -m unittest discover -s tests -p 'test_visibility*.py'` to test the sign rule, grouping and exact sensitivity calculations.
+
+See the [numerical resolution check](VISIBILITY_LIMIT.md) to reproduce the additional simulation and deterministic probability bounds for the 15 comparisons.
+
+[Change the question mix](VISIBILITY_MIXTURE.md) to check the net share of ordinary corrections retained and the price of a correction at different panel and polarity weights. This separate calculation reverses the sign convention to candidate minus 001.
+
+## What the check means
+
+One clause asks for a photo with an object. Its counterpart asks for a photo without that object. A missing category annotation or caption does not prove visual absence. For example, if both photos contain the object, neither clause designates a unique target. The answer label for a designated photo can still match a reader's output. This check uses visibility judgments on the original images to test the dependence of recorded rankings on the cues.
+
+This is a retrospective sensitivity study. Measurements with the original labels, including the concentration of late net recoveries under “without” clauses, were known. No reader saw these judgments and no assignments or labels were changed. This filter can select easier examples. Machine agreement cannot establish what a human would see or which features matter to the reader.
+
+## What was shown
+
+Use the public COCO source files behind the three request manifests. [The partition script](visibility_lists.py) takes the folder with the fill, factor and hint request files. After preparing all three inventories as described in the [execution guide](RERUN.md), use `python -BS visibility_lists.py WORK VAL2017 OUT` with the common work directory, official COCO val2017.zip and a new private directory. Never include that directory with a reproduction archive. It needs no labels or reader scores. Each of the two passes on 1,055 cues assigns both photographs separately, giving 2,110 items per pass. One item consists of an unedited source photograph and one noun phrase copied from the corresponding request. No worker receives two items from the same pair. The list, order and opaque IDs differ across passes. Each of 32 fresh contexts saw one list of 131 or 132 items with no inherited conversation. The two passes used the same model family. Their errors can be correlated.
+
+Each item is its own image in a sequence of up to eleven. A term immediately precedes the image. After inspecting the group a worker gives the ordered response letters, which are locked before the next group. The [visual rubric](visibility_rubric.txt) defines Y for a clearly visible instance, N for none discernible and U for ambiguity. The technical log holds a response per item, with an opaque identifier and transmitted base64 length. File digests check the original bytes. Transport checks cannot establish the model's internal visual representation. The rubric and script specify how to repeat the assignment. New inspections can differ. Anonymous observations suffice for exact replay of the reported calculations.
+
+## How to read the records
+
+The four panel keys are `familiar`, `single`, `two` and `U`. Within each panel the outer array follows pair order in the grids. Within each pair the cue order follows the original clauses. For each cue store the zero-based physical side assigned to presence in the first display, followed by both passes. The first character of each pass refers to the designated positive photo regardless of display order. The second refers to its partner. For example, YN means exactly that the instance is visible on the designated positive and undetected on its partner. NY is a reversal, YY and NN fail to separate the photos, and U in either position gives the uncertain class. Panel U has no relation to judgment U.
+
+Use the same cue for both polarities and displays. For display index d and polarity j, both starting at zero, the annotated slot equals the side XOR d XOR j. The preview still chooses even when wrong. The main retained set requires YN in both passes. A cue always retains or removes four requests together. Both passes alone and the removed set are descriptive checks. Panel `cells` uses the two pass classes concatenated, so `YNYN` is the retained set. Entries for empty cells have zero cues with empty count mappings.
+
+For each row PP and QQ give the signed difference on ordinary gains at the two common weighting starts. Codes 011 and 100 enter PP, 001 and 110 enter QQ. `pp_all` and `qq_all` count all requests. MC, MR and RO mean 001 minus 100, 001 minus 101 and 101 minus 111. The suffix k restricts a difference to gains, where 000 fails and 111 succeeds. All signed values are counts. Over the pooled panels every request has weight one. A pair with more retained requests contributes more responses.
+
+## Uncertainty and sensitivity
+
+Resample whole pairs within each panel, keeping judgments, layouts, both polarities and errors aligned, including zero contributions. Use independent draws across panels and form all pooled sums from those same draws. For one simultaneous family of 15 terms, the ordering of squared standardized maxima is exact over integer counts. The standard deviation uses divisor 99,999, deviations are centered on the observed totals, and the critical rank is 95,001 of 100,000. The direction rule separately requires strict agreement with the regrading bound that allows all marked calls to change, recomputing eligibility. This is a conditional empirical check. It omits uncertainty in the inspection itself and selection of the analysis.
+
+`joint_counts` reports draws with negative PP and positive QQ. The first count uses recorded grades. The second requires both signs under every compatible grade assignment in that draw. The row named joint requires the event on both Familiar and Single, whereas pool considers their sum with Two cues and U. These frequencies differ from the separate simultaneous and fixed-record requirements.
+
+`readmit` gives the minimum and maximum across arbitrary subsets of the removed cues added back. For each signed total, add every negative removed contribution for the minimum and every positive one for the maximum. `free` also allows regrading within each cue. Separately, `recorded` and `adverse` give the fewest whole cues that would have to be removed to erase a strictly signed net in the full set or in the retained set. Orient contributions by the recorded sign, optionally minimize each over its marks, then take the largest positive contributions until their sum reaches the oriented net. Any smaller deletion has smaller total effect. A nonpositive starting net requires zero removals.

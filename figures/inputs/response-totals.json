@@ -1,0 +1,1106 @@
+{
+  "3": {
+    "gains": {
+      "original": {
+        "fixed96": {
+          "all": {
+            "n": 487,
+            "pairs": 128,
+            "M_only": 13,
+            "C_only": 321,
+            "both": 92,
+            "neither": 61,
+            "net": -308
+          },
+          "alternative": {
+            "n": 129,
+            "pairs": 50,
+            "M_only": 6,
+            "C_only": 70,
+            "both": 35,
+            "neither": 18,
+            "net": -64
+          },
+          "unmatched": {
+            "n": 358,
+            "pairs": 99,
+            "M_only": 7,
+            "C_only": 251,
+            "both": 57,
+            "neither": 43,
+            "net": -244
+          }
+        },
+        "native96": {
+          "all": {
+            "n": 431,
+            "pairs": 119,
+            "M_only": 22,
+            "C_only": 256,
+            "both": 78,
+            "neither": 75,
+            "net": -234
+          },
+          "alternative": {
+            "n": 116,
+            "pairs": 46,
+            "M_only": 8,
+            "C_only": 53,
+            "both": 35,
+            "neither": 20,
+            "net": -45
+          },
+          "unmatched": {
+            "n": 315,
+            "pairs": 89,
+            "M_only": 14,
+            "C_only": 203,
+            "both": 43,
+            "neither": 55,
+            "net": -189
+          }
+        },
+        "wide384": {
+          "all": {
+            "n": 380,
+            "pairs": 152,
+            "M_only": 166,
+            "C_only": 26,
+            "both": 130,
+            "neither": 58,
+            "net": 140
+          },
+          "alternative": {
+            "n": 274,
+            "pairs": 124,
+            "M_only": 136,
+            "C_only": 10,
+            "both": 104,
+            "neither": 24,
+            "net": 126
+          },
+          "unmatched": {
+            "n": 106,
+            "pairs": 59,
+            "M_only": 30,
+            "C_only": 16,
+            "both": 26,
+            "neither": 34,
+            "net": 14
+          }
+        }
+      },
+      "repeat_any": {
+        "fixed96": {
+          "all": {
+            "n": 493,
+            "pairs": 128,
+            "M_only": 12,
+            "C_only": 324,
+            "both": 94,
+            "neither": 63,
+            "net": -312
+          },
+          "alternative": {
+            "n": 125,
+            "pairs": 49,
+            "M_only": 7,
+            "C_only": 65,
+            "both": 34,
+            "neither": 19,
+            "net": -58
+          },
+          "unmatched": {
+            "n": 368,
+            "pairs": 102,
+            "M_only": 5,
+            "C_only": 259,
+            "both": 60,
+            "neither": 44,
+            "net": -254
+          }
+        },
+        "native96": {
+          "all": {
+            "n": 435,
+            "pairs": 120,
+            "M_only": 18,
+            "C_only": 261,
+            "both": 81,
+            "neither": 75,
+            "net": -243
+          },
+          "alternative": {
+            "n": 120,
+            "pairs": 47,
+            "M_only": 8,
+            "C_only": 55,
+            "both": 36,
+            "neither": 21,
+            "net": -47
+          },
+          "unmatched": {
+            "n": 315,
+            "pairs": 89,
+            "M_only": 10,
+            "C_only": 206,
+            "both": 45,
+            "neither": 54,
+            "net": -196
+          }
+        },
+        "wide384": {
+          "all": {
+            "n": 379,
+            "pairs": 150,
+            "M_only": 162,
+            "C_only": 26,
+            "both": 131,
+            "neither": 60,
+            "net": 136
+          },
+          "alternative": {
+            "n": 272,
+            "pairs": 124,
+            "M_only": 134,
+            "C_only": 10,
+            "both": 103,
+            "neither": 25,
+            "net": 124
+          },
+          "unmatched": {
+            "n": 107,
+            "pairs": 58,
+            "M_only": 28,
+            "C_only": 16,
+            "both": 28,
+            "neither": 35,
+            "net": 12
+          }
+        }
+      }
+    },
+    "switches": {
+      "fixed": {
+        "double_clear": {
+          "double": {
+            "n": 89,
+            "pairs": 64,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "forward": {
+            "n": 35,
+            "pairs": 27,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "backward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "other": {
+            "n": 54,
+            "pairs": 44,
+            "same_amount": 0,
+            "wrong_route": 0
+          }
+        },
+        "baseline": {
+          "double": {
+            "n": 12,
+            "pairs": 12,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "forward": {
+            "n": 5,
+            "pairs": 5,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "backward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "other": {
+            "n": 7,
+            "pairs": 7,
+            "same_amount": 0,
+            "wrong_route": 0
+          }
+        },
+        "all_answers": {
+          "double": {
+            "n": 7,
+            "pairs": 7,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "forward": {
+            "n": 4,
+            "pairs": 4,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "backward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "other": {
+            "n": 3,
+            "pairs": 3,
+            "same_amount": 0,
+            "wrong_route": 0
+          }
+        },
+        "two": {
+          "double": {
+            "n": 7,
+            "pairs": 7,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "forward": {
+            "n": 4,
+            "pairs": 4,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "backward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "other": {
+            "n": 3,
+            "pairs": 3,
+            "same_amount": 0,
+            "wrong_route": 0
+          }
+        },
+        "two_amounts": {
+          "double": {
+            "n": 7,
+            "pairs": 7,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "forward": {
+            "n": 4,
+            "pairs": 4,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "backward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "other": {
+            "n": 3,
+            "pairs": 3,
+            "same_amount": 0,
+            "wrong_route": 0
+          }
+        },
+        "two_string": {
+          "double": {
+            "n": 5,
+            "pairs": 5,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "forward": {
+            "n": 3,
+            "pairs": 3,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "backward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "other": {
+            "n": 2,
+            "pairs": 2,
+            "same_amount": 0,
+            "wrong_route": 0
+          }
+        },
+        "two_string_amounts": {
+          "double": {
+            "n": 5,
+            "pairs": 5,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "forward": {
+            "n": 3,
+            "pairs": 3,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "backward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "other": {
+            "n": 2,
+            "pairs": 2,
+            "same_amount": 0,
+            "wrong_route": 0
+          }
+        }
+      },
+      "native": {
+        "double_clear": {
+          "double": {
+            "n": 79,
+            "pairs": 53,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "forward": {
+            "n": 22,
+            "pairs": 17,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "backward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "other": {
+            "n": 57,
+            "pairs": 43,
+            "same_amount": 0,
+            "wrong_route": 0
+          }
+        },
+        "baseline": {
+          "double": {
+            "n": 9,
+            "pairs": 9,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "forward": {
+            "n": 1,
+            "pairs": 1,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "backward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "other": {
+            "n": 8,
+            "pairs": 8,
+            "same_amount": 0,
+            "wrong_route": 0
+          }
+        },
+        "all_answers": {
+          "double": {
+            "n": 4,
+            "pairs": 4,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "forward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "backward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "other": {
+            "n": 4,
+            "pairs": 4,
+            "same_amount": 0,
+            "wrong_route": 0
+          }
+        },
+        "two": {
+          "double": {
+            "n": 5,
+            "pairs": 5,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "forward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "backward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "other": {
+            "n": 5,
+            "pairs": 5,
+            "same_amount": 0,
+            "wrong_route": 0
+          }
+        },
+        "two_amounts": {
+          "double": {
+            "n": 4,
+            "pairs": 4,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "forward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "backward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "other": {
+            "n": 4,
+            "pairs": 4,
+            "same_amount": 0,
+            "wrong_route": 0
+          }
+        },
+        "two_string": {
+          "double": {
+            "n": 5,
+            "pairs": 5,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "forward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "backward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "other": {
+            "n": 5,
+            "pairs": 5,
+            "same_amount": 0,
+            "wrong_route": 0
+          }
+        },
+        "two_string_amounts": {
+          "double": {
+            "n": 4,
+            "pairs": 4,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "forward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "backward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "other": {
+            "n": 4,
+            "pairs": 4,
+            "same_amount": 0,
+            "wrong_route": 0
+          }
+        }
+      }
+    }
+  },
+  "7": {
+    "gains": {
+      "original": {
+        "fixed96": {
+          "all": {
+            "n": 456,
+            "pairs": 152,
+            "M_only": 14,
+            "C_only": 328,
+            "both": 72,
+            "neither": 42,
+            "net": -314
+          },
+          "alternative": {
+            "n": 62,
+            "pairs": 44,
+            "M_only": 2,
+            "C_only": 34,
+            "both": 16,
+            "neither": 10,
+            "net": -32
+          },
+          "unmatched": {
+            "n": 394,
+            "pairs": 140,
+            "M_only": 12,
+            "C_only": 294,
+            "both": 56,
+            "neither": 32,
+            "net": -282
+          }
+        },
+        "native96": {
+          "all": {
+            "n": 517,
+            "pairs": 155,
+            "M_only": 12,
+            "C_only": 366,
+            "both": 91,
+            "neither": 48,
+            "net": -354
+          },
+          "alternative": {
+            "n": 52,
+            "pairs": 38,
+            "M_only": 1,
+            "C_only": 32,
+            "both": 15,
+            "neither": 4,
+            "net": -31
+          },
+          "unmatched": {
+            "n": 465,
+            "pairs": 145,
+            "M_only": 11,
+            "C_only": 334,
+            "both": 76,
+            "neither": 44,
+            "net": -323
+          }
+        },
+        "wide384": {
+          "all": {
+            "n": 183,
+            "pairs": 109,
+            "M_only": 47,
+            "C_only": 67,
+            "both": 23,
+            "neither": 46,
+            "net": -20
+          },
+          "alternative": {
+            "n": 67,
+            "pairs": 50,
+            "M_only": 23,
+            "C_only": 14,
+            "both": 13,
+            "neither": 17,
+            "net": 9
+          },
+          "unmatched": {
+            "n": 116,
+            "pairs": 80,
+            "M_only": 24,
+            "C_only": 53,
+            "both": 10,
+            "neither": 29,
+            "net": -29
+          }
+        }
+      },
+      "repeat_any": {
+        "fixed96": {
+          "all": {
+            "n": 460,
+            "pairs": 153,
+            "M_only": 15,
+            "C_only": 330,
+            "both": 73,
+            "neither": 42,
+            "net": -315
+          },
+          "alternative": {
+            "n": 63,
+            "pairs": 45,
+            "M_only": 2,
+            "C_only": 36,
+            "both": 16,
+            "neither": 9,
+            "net": -34
+          },
+          "unmatched": {
+            "n": 397,
+            "pairs": 142,
+            "M_only": 13,
+            "C_only": 294,
+            "both": 57,
+            "neither": 33,
+            "net": -281
+          }
+        },
+        "native96": {
+          "all": {
+            "n": 515,
+            "pairs": 154,
+            "M_only": 12,
+            "C_only": 366,
+            "both": 90,
+            "neither": 47,
+            "net": -354
+          },
+          "alternative": {
+            "n": 54,
+            "pairs": 40,
+            "M_only": 1,
+            "C_only": 35,
+            "both": 15,
+            "neither": 3,
+            "net": -34
+          },
+          "unmatched": {
+            "n": 461,
+            "pairs": 144,
+            "M_only": 11,
+            "C_only": 331,
+            "both": 75,
+            "neither": 44,
+            "net": -320
+          }
+        },
+        "wide384": {
+          "all": {
+            "n": 184,
+            "pairs": 108,
+            "M_only": 48,
+            "C_only": 63,
+            "both": 23,
+            "neither": 50,
+            "net": -15
+          },
+          "alternative": {
+            "n": 70,
+            "pairs": 53,
+            "M_only": 24,
+            "C_only": 14,
+            "both": 14,
+            "neither": 18,
+            "net": 10
+          },
+          "unmatched": {
+            "n": 114,
+            "pairs": 78,
+            "M_only": 24,
+            "C_only": 49,
+            "both": 9,
+            "neither": 32,
+            "net": -25
+          }
+        }
+      }
+    },
+    "switches": {
+      "fixed": {
+        "double_clear": {
+          "double": {
+            "n": 23,
+            "pairs": 20,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "forward": {
+            "n": 5,
+            "pairs": 5,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "backward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "other": {
+            "n": 18,
+            "pairs": 17,
+            "same_amount": 0,
+            "wrong_route": 0
+          }
+        },
+        "baseline": {
+          "double": {
+            "n": 1,
+            "pairs": 1,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "forward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "backward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "other": {
+            "n": 1,
+            "pairs": 1,
+            "same_amount": 0,
+            "wrong_route": 0
+          }
+        },
+        "all_answers": {
+          "double": {
+            "n": 1,
+            "pairs": 1,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "forward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "backward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "other": {
+            "n": 1,
+            "pairs": 1,
+            "same_amount": 0,
+            "wrong_route": 0
+          }
+        },
+        "two": {
+          "double": {
+            "n": 2,
+            "pairs": 2,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "forward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "backward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "other": {
+            "n": 2,
+            "pairs": 2,
+            "same_amount": 0,
+            "wrong_route": 0
+          }
+        },
+        "two_amounts": {
+          "double": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "forward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "backward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "other": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          }
+        },
+        "two_string": {
+          "double": {
+            "n": 7,
+            "pairs": 7,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "forward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "backward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "other": {
+            "n": 7,
+            "pairs": 7,
+            "same_amount": 0,
+            "wrong_route": 0
+          }
+        },
+        "two_string_amounts": {
+          "double": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "forward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "backward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "other": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          }
+        }
+      },
+      "native": {
+        "double_clear": {
+          "double": {
+            "n": 26,
+            "pairs": 24,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "forward": {
+            "n": 5,
+            "pairs": 5,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "backward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "other": {
+            "n": 21,
+            "pairs": 20,
+            "same_amount": 0,
+            "wrong_route": 0
+          }
+        },
+        "baseline": {
+          "double": {
+            "n": 1,
+            "pairs": 1,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "forward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "backward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "other": {
+            "n": 1,
+            "pairs": 1,
+            "same_amount": 0,
+            "wrong_route": 0
+          }
+        },
+        "all_answers": {
+          "double": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "forward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "backward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "other": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          }
+        },
+        "two": {
+          "double": {
+            "n": 2,
+            "pairs": 2,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "forward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "backward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "other": {
+            "n": 2,
+            "pairs": 2,
+            "same_amount": 0,
+            "wrong_route": 0
+          }
+        },
+        "two_amounts": {
+          "double": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "forward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "backward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "other": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          }
+        },
+        "two_string": {
+          "double": {
+            "n": 2,
+            "pairs": 2,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "forward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "backward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "other": {
+            "n": 2,
+            "pairs": 2,
+            "same_amount": 0,
+            "wrong_route": 0
+          }
+        },
+        "two_string_amounts": {
+          "double": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "forward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "backward": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          },
+          "other": {
+            "n": 0,
+            "pairs": 0,
+            "same_amount": 0,
+            "wrong_route": 0
+          }
+        }
+      }
+    }
+  }
+}

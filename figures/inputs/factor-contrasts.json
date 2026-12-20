@@ -1,0 +1,974 @@
+{
+  "familiar": {
+    "primary": {
+      "groups": 136,
+      "requests": 1088,
+      "width": 288,
+      "complete": false,
+      "units": "percentage points over all groups",
+      "overall": {
+        "eligible": "100",
+        "contrasts": {
+          "S-K": {
+            "alone": "25/4",
+            "removal": "2925/272",
+            "uniform": "4625/544",
+            "low": "25/4",
+            "high": "2925/272",
+            "strict": "S"
+          }
+        },
+        "pairings": {
+          "PP": "-325/136",
+          "QQ": "5275/272",
+          "QP": "25/4",
+          "PQ": "2925/272"
+        },
+        "signed_counts": {
+          "eligible": "1088",
+          "contrasts": {
+            "S-K": {
+              "alone": "68",
+              "removal": "117",
+              "uniform": "185/2",
+              "low": "68",
+              "high": "117",
+              "strict": "S"
+            }
+          },
+          "pairings": {
+            "PP": "-26",
+            "QQ": "211",
+            "QP": "68",
+            "PQ": "117"
+          }
+        }
+      },
+      "corrections": {
+        "eligible": "3275/272",
+        "contrasts": {
+          "S-K": {
+            "alone": "-25/34",
+            "removal": "-275/272",
+            "uniform": "-475/544",
+            "low": "-275/272",
+            "high": "-25/34",
+            "strict": "K"
+          }
+        },
+        "pairings": {
+          "PP": "-1475/272",
+          "QQ": "125/34",
+          "QP": "-25/34",
+          "PQ": "-275/272"
+        },
+        "signed_counts": {
+          "eligible": "131",
+          "contrasts": {
+            "S-K": {
+              "alone": "-8",
+              "removal": "-11",
+              "uniform": "-19/2",
+              "low": "-11",
+              "high": "-8",
+              "strict": "K"
+            }
+          },
+          "pairings": {
+            "PP": "-59",
+            "QQ": "40",
+            "QP": "-8",
+            "PQ": "-11"
+          }
+        }
+      }
+    },
+    "exchange": {
+      "groups": 136,
+      "requests": 1088,
+      "width": 288,
+      "complete": false,
+      "units": "percentage points over all groups",
+      "overall": {
+        "eligible": "100",
+        "contrasts": {
+          "S-K": {
+            "alone": "25/4",
+            "removal": "2925/272",
+            "uniform": "4625/544",
+            "low": "25/4",
+            "high": "2925/272",
+            "strict": "S"
+          }
+        },
+        "pairings": {
+          "PP": "-325/136",
+          "QQ": "5275/272",
+          "QP": "25/4",
+          "PQ": "2925/272"
+        },
+        "signed_counts": {
+          "eligible": "1088",
+          "contrasts": {
+            "S-K": {
+              "alone": "68",
+              "removal": "117",
+              "uniform": "185/2",
+              "low": "68",
+              "high": "117",
+              "strict": "S"
+            }
+          },
+          "pairings": {
+            "PP": "-26",
+            "QQ": "211",
+            "QP": "68",
+            "PQ": "117"
+          }
+        }
+      },
+      "corrections": {
+        "eligible": "3275/272",
+        "contrasts": {
+          "S-K": {
+            "alone": "-25/34",
+            "removal": "-275/272",
+            "uniform": "-475/544",
+            "low": "-275/272",
+            "high": "-25/34",
+            "strict": "K"
+          }
+        },
+        "pairings": {
+          "PP": "-1475/272",
+          "QQ": "125/34",
+          "QP": "-25/34",
+          "PQ": "-275/272"
+        },
+        "signed_counts": {
+          "eligible": "131",
+          "contrasts": {
+            "S-K": {
+              "alone": "-8",
+              "removal": "-11",
+              "uniform": "-19/2",
+              "low": "-11",
+              "high": "-8",
+              "strict": "K"
+            }
+          },
+          "pairings": {
+            "PP": "-59",
+            "QQ": "40",
+            "QP": "-8",
+            "PQ": "-11"
+          }
+        }
+      }
+    }
+  },
+  "single": {
+    "primary": {
+      "groups": 157,
+      "requests": 628,
+      "width": 288,
+      "complete": false,
+      "units": "percentage points over all groups",
+      "overall": {
+        "eligible": "100",
+        "contrasts": {
+          "S-K": {
+            "alone": "575/157",
+            "removal": "1675/157",
+            "uniform": "1125/157",
+            "low": "575/157",
+            "high": "1675/157",
+            "strict": "S"
+          }
+        },
+        "pairings": {
+          "PP": "-475/157",
+          "QQ": "2725/157",
+          "QP": "575/157",
+          "PQ": "1675/157"
+        },
+        "signed_counts": {
+          "eligible": "628",
+          "contrasts": {
+            "S-K": {
+              "alone": "23",
+              "removal": "67",
+              "uniform": "45",
+              "low": "23",
+              "high": "67",
+              "strict": "S"
+            }
+          },
+          "pairings": {
+            "PP": "-19",
+            "QQ": "109",
+            "QP": "23",
+            "PQ": "67"
+          }
+        }
+      },
+      "corrections": {
+        "eligible": "2175/157",
+        "contrasts": {
+          "S-K": {
+            "alone": "-350/157",
+            "removal": "-200/157",
+            "uniform": "-275/157",
+            "low": "-350/157",
+            "high": "-200/157",
+            "strict": "K"
+          }
+        },
+        "pairings": {
+          "PP": "-1125/157",
+          "QQ": "575/157",
+          "QP": "-350/157",
+          "PQ": "-200/157"
+        },
+        "signed_counts": {
+          "eligible": "87",
+          "contrasts": {
+            "S-K": {
+              "alone": "-14",
+              "removal": "-8",
+              "uniform": "-11",
+              "low": "-14",
+              "high": "-8",
+              "strict": "K"
+            }
+          },
+          "pairings": {
+            "PP": "-45",
+            "QQ": "23",
+            "QP": "-14",
+            "PQ": "-8"
+          }
+        }
+      }
+    },
+    "exchange": {
+      "groups": 157,
+      "requests": 628,
+      "width": 288,
+      "complete": false,
+      "units": "percentage points over all groups",
+      "overall": {
+        "eligible": "100",
+        "contrasts": {
+          "S-K": {
+            "alone": "575/157",
+            "removal": "1675/157",
+            "uniform": "1125/157",
+            "low": "575/157",
+            "high": "1675/157",
+            "strict": "S"
+          }
+        },
+        "pairings": {
+          "PP": "-475/157",
+          "QQ": "2725/157",
+          "QP": "575/157",
+          "PQ": "1675/157"
+        },
+        "signed_counts": {
+          "eligible": "628",
+          "contrasts": {
+            "S-K": {
+              "alone": "23",
+              "removal": "67",
+              "uniform": "45",
+              "low": "23",
+              "high": "67",
+              "strict": "S"
+            }
+          },
+          "pairings": {
+            "PP": "-19",
+            "QQ": "109",
+            "QP": "23",
+            "PQ": "67"
+          }
+        }
+      },
+      "corrections": {
+        "eligible": "2175/157",
+        "contrasts": {
+          "S-K": {
+            "alone": "-350/157",
+            "removal": "-200/157",
+            "uniform": "-275/157",
+            "low": "-350/157",
+            "high": "-200/157",
+            "strict": "K"
+          }
+        },
+        "pairings": {
+          "PP": "-1125/157",
+          "QQ": "575/157",
+          "QP": "-350/157",
+          "PQ": "-200/157"
+        },
+        "signed_counts": {
+          "eligible": "87",
+          "contrasts": {
+            "S-K": {
+              "alone": "-14",
+              "removal": "-8",
+              "uniform": "-11",
+              "low": "-14",
+              "high": "-8",
+              "strict": "K"
+            }
+          },
+          "pairings": {
+            "PP": "-45",
+            "QQ": "23",
+            "QP": "-14",
+            "PQ": "-8"
+          }
+        }
+      }
+    }
+  },
+  "7B-ANLS": {
+    "primary": {
+      "groups": 173,
+      "requests": 834,
+      "width": 384,
+      "complete": false,
+      "units": "percentage points over all groups",
+      "overall": {
+        "eligible": "100",
+        "contrasts": {
+          "S-K": {
+            "alone": "-1302631488967149504908951/105981876000000000000000",
+            "removal": "-508812484100505034163921/52990938000000000000000",
+            "uniform": "-773418819056053191078931/70654584000000000000000",
+            "low": "-1302631488967149504908951/105981876000000000000000",
+            "high": "-508812484100505034163921/52990938000000000000000",
+            "strict": "K"
+          }
+        },
+        "pairings": {
+          "PP": "-26439098573341280049999/2355152800000000000000",
+          "QQ": "-26916595746852427880639/2523378000000000000000",
+          "QP": "-1302631488967149504908951/105981876000000000000000",
+          "PQ": "-508812484100505034163921/52990938000000000000000"
+        }
+      },
+      "corrections": {
+        "eligible": "386236645938456624116639/21196375200000000000000",
+        "contrasts": {
+          "S-K": {
+            "alone": "-59394040978925132388967/4415911500000000000000",
+            "removal": "-81576530633734519622381/6623867250000000000000",
+            "uniform": "-341335184204244436411663/26495469000000000000000",
+            "low": "-59394040978925132388967/4415911500000000000000",
+            "high": "-81576530633734519622381/6623867250000000000000",
+            "strict": "K"
+          }
+        },
+        "pairings": {
+          "PP": "-229354277094706220008199/17663646000000000000000",
+          "QQ": "-19350797300938831017773/1514026800000000000000",
+          "QP": "-59394040978925132388967/4415911500000000000000",
+          "PQ": "-81576530633734519622381/6623867250000000000000"
+        }
+      }
+    }
+  },
+  "Smol-ANLS": {
+    "primary": {
+      "groups": 173,
+      "requests": 834,
+      "width": 384,
+      "complete": false,
+      "units": "percentage points over all groups",
+      "overall": {
+        "eligible": "100",
+        "contrasts": {
+          "S-K": {
+            "alone": "-12576663649723417993727/802893000000000000000",
+            "removal": "-129297114179225922820393/10598187600000000000000",
+            "uniform": "-1476545371777875201687947/105981876000000000000000",
+            "low": "-12576663649723417993727/802893000000000000000",
+            "high": "-129297114179225922820393/10598187600000000000000",
+            "strict": "K"
+          }
+        },
+        "pairings": {
+          "PP": "-62264536980589396450363/4415911500000000000000",
+          "QQ": "-729370928010802444283591/52990938000000000000000",
+          "QP": "-12576663649723417993727/802893000000000000000",
+          "PQ": "-129297114179225922820393/10598187600000000000000"
+        }
+      },
+      "corrections": {
+        "eligible": "2048341089772486217460643/105981876000000000000000",
+        "contrasts": {
+          "S-K": {
+            "alone": "-1406132458925172410044307/105981876000000000000000",
+            "removal": "-1128779759340895425721567/105981876000000000000000",
+            "uniform": "-140828456570337101986993/11775764000000000000000",
+            "low": "-1406132458925172410044307/105981876000000000000000",
+            "high": "-1128779759340895425721567/105981876000000000000000",
+            "strict": "K"
+          }
+        },
+        "pairings": {
+          "PP": "-1314871235430058647961471/105981876000000000000000",
+          "QQ": "-7052260016393116692511/612612000000000000000",
+          "QP": "-1406132458925172410044307/105981876000000000000000",
+          "PQ": "-1128779759340895425721567/105981876000000000000000"
+        }
+      }
+    }
+  },
+  "7B-exact": {
+    "primary": {
+      "groups": 173,
+      "requests": 834,
+      "width": 384,
+      "complete": false,
+      "units": "percentage points over all groups",
+      "overall": {
+        "eligible": "100",
+        "contrasts": {
+          "S-K": {
+            "alone": "-138067775/8831823",
+            "removal": "-350795110/26495469",
+            "uniform": "-764998435/52990938",
+            "low": "-138067775/8831823",
+            "high": "-350795110/26495469",
+            "strict": "K"
+          }
+        },
+        "pairings": {
+          "PP": "-35507315/2408679",
+          "QQ": "-124805990/8831823",
+          "QP": "-138067775/8831823",
+          "PQ": "-350795110/26495469"
+        }
+      },
+      "corrections": {
+        "eligible": "8838295/420563",
+        "contrasts": {
+          "S-K": {
+            "alone": "-888393785/52990938",
+            "removal": "-38581255/2408679",
+            "uniform": "-193020155/11775764",
+            "low": "-888393785/52990938",
+            "high": "-38581255/2408679",
+            "strict": "K"
+          }
+        },
+        "pairings": {
+          "PP": "-97172015/5887882",
+          "QQ": "-47924070/2943941",
+          "QP": "-888393785/52990938",
+          "PQ": "-38581255/2408679"
+        }
+      }
+    }
+  },
+  "Smol-exact": {
+    "primary": {
+      "groups": 173,
+      "requests": 834,
+      "width": 384,
+      "complete": false,
+      "units": "percentage points over all groups",
+      "overall": {
+        "eligible": "100",
+        "contrasts": {
+          "S-K": {
+            "alone": "-20637845/4076226",
+            "removal": "-22350085/4076226",
+            "uniform": "-7164655/1358742",
+            "low": "-22350085/4076226",
+            "high": "-20637845/4076226",
+            "strict": "K"
+          }
+        },
+        "pairings": {
+          "PP": "-2224735/452914",
+          "QQ": "-7655105/1358742",
+          "QP": "-20637845/4076226",
+          "PQ": "-22350085/4076226"
+        }
+      },
+      "corrections": {
+        "eligible": "12725/17127",
+        "contrasts": {
+          "S-K": {
+            "alone": "-1075/1557",
+            "removal": "-1075/1557",
+            "uniform": "-1075/1557",
+            "low": "-1075/1557",
+            "high": "-1075/1557",
+            "strict": "K"
+          }
+        },
+        "pairings": {
+          "PP": "-1075/1557",
+          "QQ": "-1075/1557",
+          "QP": "-1075/1557",
+          "PQ": "-1075/1557"
+        }
+      }
+    }
+  },
+  "text": {
+    "primary": {
+      "groups": 226,
+      "requests": 1808,
+      "width": 288,
+      "complete": true,
+      "units": "percentage points over all groups",
+      "overall": {
+        "eligible": "100",
+        "contrasts": {
+          "S-K": {
+            "alone": "2075/452",
+            "removal": "1525/113",
+            "uniform": "8175/904",
+            "low": "2075/452",
+            "high": "1525/113",
+            "strict": "S"
+          },
+          "S-J": {
+            "alone": "13725/452",
+            "removal": "11475/452",
+            "uniform": "3150/113",
+            "low": "11475/452",
+            "high": "13725/452",
+            "strict": "S"
+          },
+          "K-J": {
+            "alone": "5825/226",
+            "removal": "5375/452",
+            "uniform": "17025/904",
+            "low": "5375/452",
+            "high": "5825/226",
+            "strict": "K"
+          }
+        },
+        "uniform_marginals": {
+          "K": "1425/226",
+          "J": "-11325/904",
+          "S": "13875/904"
+        },
+        "pairings": {
+          "PP": "-775/226",
+          "QQ": "9725/452",
+          "QP": "2075/452",
+          "PQ": "1525/113"
+        },
+        "signed_counts": {
+          "eligible": "1808",
+          "contrasts": {
+            "S-K": {
+              "alone": "83",
+              "removal": "244",
+              "uniform": "327/2",
+              "low": "83",
+              "high": "244",
+              "strict": "S"
+            },
+            "S-J": {
+              "alone": "549",
+              "removal": "459",
+              "uniform": "504",
+              "low": "459",
+              "high": "549",
+              "strict": "S"
+            },
+            "K-J": {
+              "alone": "466",
+              "removal": "215",
+              "uniform": "681/2",
+              "low": "215",
+              "high": "466",
+              "strict": "K"
+            }
+          },
+          "uniform_marginals": {
+            "K": "114",
+            "J": "-453/2",
+            "S": "555/2"
+          },
+          "pairings": {
+            "PP": "-62",
+            "QQ": "389",
+            "QP": "83",
+            "PQ": "244"
+          }
+        }
+      },
+      "corrections": {
+        "eligible": "25/2",
+        "contrasts": {
+          "S-K": {
+            "alone": "-275/226",
+            "removal": "75/113",
+            "uniform": "-125/452",
+            "low": "-275/226",
+            "high": "75/113",
+            "strict": null
+          },
+          "S-J": {
+            "alone": "900/113",
+            "removal": "3075/452",
+            "uniform": "6675/904",
+            "low": "3075/452",
+            "high": "900/113",
+            "strict": "S"
+          },
+          "K-J": {
+            "alone": "2075/226",
+            "removal": "2775/452",
+            "uniform": "6925/904",
+            "low": "2775/452",
+            "high": "2075/226",
+            "strict": "K"
+          }
+        },
+        "uniform_marginals": {
+          "K": "18475/2712",
+          "J": "-575/678",
+          "S": "17725/2712"
+        },
+        "pairings": {
+          "PP": "-525/113",
+          "QQ": "925/226",
+          "QP": "-275/226",
+          "PQ": "75/113"
+        },
+        "signed_counts": {
+          "eligible": "226",
+          "contrasts": {
+            "S-K": {
+              "alone": "-22",
+              "removal": "12",
+              "uniform": "-5",
+              "low": "-22",
+              "high": "12",
+              "strict": null
+            },
+            "S-J": {
+              "alone": "144",
+              "removal": "123",
+              "uniform": "267/2",
+              "low": "123",
+              "high": "144",
+              "strict": "S"
+            },
+            "K-J": {
+              "alone": "166",
+              "removal": "111",
+              "uniform": "277/2",
+              "low": "111",
+              "high": "166",
+              "strict": "K"
+            }
+          },
+          "uniform_marginals": {
+            "K": "739/6",
+            "J": "-46/3",
+            "S": "709/6"
+          },
+          "pairings": {
+            "PP": "-84",
+            "QQ": "74",
+            "QP": "-22",
+            "PQ": "12"
+          }
+        }
+      },
+      "screen": {
+        "fixed": {
+          "mode": "fixed",
+          "rows": 1808,
+          "queried": 528,
+          "points": {
+            "QP": "775/226",
+            "PQ": "4375/452"
+          }
+        },
+        "fixed-101": {
+          "mode": "fixed-101",
+          "rows": 1808,
+          "queried": 193,
+          "points": {
+            "QP": "775/226"
+          }
+        },
+        "fixed-010": {
+          "mode": "fixed-010",
+          "rows": 1808,
+          "queried": 335,
+          "points": {
+            "PQ": "4375/452"
+          }
+        },
+        "reverse": {
+          "mode": "reverse",
+          "rows": 1808,
+          "queried": 183,
+          "points": {
+            "PP": "-975/226",
+            "QQ": "1675/452",
+            "QP": "-525/452",
+            "PQ": "125/226"
+          }
+        },
+        "reverse-same": {
+          "mode": "reverse-same",
+          "rows": 1808,
+          "queried": 182,
+          "points": {
+            "PP": "-975/226",
+            "QQ": "1675/452"
+          }
+        },
+        "reverse-crossed": {
+          "mode": "reverse-crossed",
+          "rows": 1808,
+          "queried": 141,
+          "points": {
+            "QP": "-525/452",
+            "PQ": "125/226"
+          }
+        }
+      }
+    },
+    "exchange": {
+      "groups": 226,
+      "requests": 1808,
+      "width": 288,
+      "complete": true,
+      "units": "percentage points over all groups",
+      "overall": {
+        "eligible": "100",
+        "contrasts": {
+          "S-K": {
+            "alone": "2075/452",
+            "removal": "1525/113",
+            "uniform": "8175/904",
+            "low": "2075/452",
+            "high": "1525/113",
+            "strict": "S"
+          },
+          "S-J": {
+            "alone": "13725/452",
+            "removal": "11475/452",
+            "uniform": "3150/113",
+            "low": "11475/452",
+            "high": "13725/452",
+            "strict": "S"
+          },
+          "K-J": {
+            "alone": "5825/226",
+            "removal": "5375/452",
+            "uniform": "17025/904",
+            "low": "5375/452",
+            "high": "5825/226",
+            "strict": "K"
+          }
+        },
+        "uniform_marginals": {
+          "K": "1425/226",
+          "J": "-11325/904",
+          "S": "13875/904"
+        },
+        "pairings": {
+          "PP": "-775/226",
+          "QQ": "9725/452",
+          "QP": "2075/452",
+          "PQ": "1525/113"
+        },
+        "signed_counts": {
+          "eligible": "1808",
+          "contrasts": {
+            "S-K": {
+              "alone": "83",
+              "removal": "244",
+              "uniform": "327/2",
+              "low": "83",
+              "high": "244",
+              "strict": "S"
+            },
+            "S-J": {
+              "alone": "549",
+              "removal": "459",
+              "uniform": "504",
+              "low": "459",
+              "high": "549",
+              "strict": "S"
+            },
+            "K-J": {
+              "alone": "466",
+              "removal": "215",
+              "uniform": "681/2",
+              "low": "215",
+              "high": "466",
+              "strict": "K"
+            }
+          },
+          "uniform_marginals": {
+            "K": "114",
+            "J": "-453/2",
+            "S": "555/2"
+          },
+          "pairings": {
+            "PP": "-62",
+            "QQ": "389",
+            "QP": "83",
+            "PQ": "244"
+          }
+        }
+      },
+      "corrections": {
+        "eligible": "25/2",
+        "contrasts": {
+          "S-K": {
+            "alone": "-275/226",
+            "removal": "75/113",
+            "uniform": "-125/452",
+            "low": "-275/226",
+            "high": "75/113",
+            "strict": null
+          },
+          "S-J": {
+            "alone": "900/113",
+            "removal": "3075/452",
+            "uniform": "6675/904",
+            "low": "3075/452",
+            "high": "900/113",
+            "strict": "S"
+          },
+          "K-J": {
+            "alone": "2075/226",
+            "removal": "2775/452",
+            "uniform": "6925/904",
+            "low": "2775/452",
+            "high": "2075/226",
+            "strict": "K"
+          }
+        },
+        "uniform_marginals": {
+          "K": "18475/2712",
+          "J": "-575/678",
+          "S": "17725/2712"
+        },
+        "pairings": {
+          "PP": "-525/113",
+          "QQ": "925/226",
+          "QP": "-275/226",
+          "PQ": "75/113"
+        },
+        "signed_counts": {
+          "eligible": "226",
+          "contrasts": {
+            "S-K": {
+              "alone": "-22",
+              "removal": "12",
+              "uniform": "-5",
+              "low": "-22",
+              "high": "12",
+              "strict": null
+            },
+            "S-J": {
+              "alone": "144",
+              "removal": "123",
+              "uniform": "267/2",
+              "low": "123",
+              "high": "144",
+              "strict": "S"
+            },
+            "K-J": {
+              "alone": "166",
+              "removal": "111",
+              "uniform": "277/2",
+              "low": "111",
+              "high": "166",
+              "strict": "K"
+            }
+          },
+          "uniform_marginals": {
+            "K": "739/6",
+            "J": "-46/3",
+            "S": "709/6"
+          },
+          "pairings": {
+            "PP": "-84",
+            "QQ": "74",
+            "QP": "-22",
+            "PQ": "12"
+          }
+        }
+      },
+      "screen": {
+        "fixed": {
+          "mode": "fixed",
+          "rows": 1808,
+          "queried": 528,
+          "points": {
+            "QP": "775/226",
+            "PQ": "4375/452"
+          }
+        },
+        "fixed-101": {
+          "mode": "fixed-101",
+          "rows": 1808,
+          "queried": 193,
+          "points": {
+            "QP": "775/226"
+          }
+        },
+        "fixed-010": {
+          "mode": "fixed-010",
+          "rows": 1808,
+          "queried": 335,
+          "points": {
+            "PQ": "4375/452"
+          }
+        },
+        "reverse": {
+          "mode": "reverse",
+          "rows": 1808,
+          "queried": 183,
+          "points": {
+            "PP": "-975/226",
+            "QQ": "1675/452",
+            "QP": "-525/452",
+            "PQ": "125/226"
+          }
+        },
+        "reverse-same": {
+          "mode": "reverse-same",
+          "rows": 1808,
+          "queried": 182,
+          "points": {
+            "PP": "-975/226",
+            "QQ": "1675/452"
+          }
+        },
+        "reverse-crossed": {
+          "mode": "reverse-crossed",
+          "rows": 1808,
+          "queried": 141,
+          "points": {
+            "QP": "-525/452",
+            "PQ": "125/226"
+          }
+        }
+      }
+    }
+  }
+}

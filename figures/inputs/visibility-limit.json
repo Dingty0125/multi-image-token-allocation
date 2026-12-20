@@ -1,0 +1,327 @@
+{
+ "batches": 64,
+ "by_term": {
+  "U_PP": {
+   "inc_limits": [
+    979615249,
+    980078637
+   ],
+   "inclusive": 6271026,
+   "limit_excludes": 1,
+   "limit_sign": -1,
+   "limits": [
+    978926742,
+    979397771
+   ],
+   "passes": 64,
+   "strict": 6266644,
+   "strict_decision": 1,
+   "strict_lower": 976696605,
+   "strict_upper": 998044017,
+   "threshold": "10527/1027",
+   "var": "4108/87",
+   "x": -22
+  },
+  "U_QQ": {
+   "inc_limits": [
+    689404077,
+    690928984
+   ],
+   "inclusive": 4417068,
+   "limit_excludes": -1,
+   "limit_sign": 0,
+   "limits": [
+    680969148,
+    682505193
+   ],
+   "passes": 0,
+   "strict": 4363120,
+   "strict_decision": 0,
+   "strict_lower": 531294343,
+   "strict_upper": 962603065,
+   "threshold": "29406/6269",
+   "var": "6269/174",
+   "x": 13
+  },
+  "familiar_PP": {
+   "inc_limits": [
+    999883440,
+    999916311
+   ],
+   "inclusive": 6399365,
+   "limit_excludes": 1,
+   "limit_sign": -1,
+   "limits": [
+    999877862,
+    999911576
+   ],
+   "passes": 64,
+   "strict": 6399332,
+   "strict_decision": 1,
+   "strict_lower": 999890292,
+   "strict_upper": 999975225,
+   "threshold": "71944/3279",
+   "var": "3279/34",
+   "x": -46
+  },
+  "familiar_QQ": {
+   "inc_limits": [
+    954137375,
+    954824728
+   ],
+   "inclusive": 6108684,
+   "limit_excludes": 1,
+   "limit_sign": 1,
+   "limits": [
+    952870688,
+    953567044
+   ],
+   "passes": 51,
+   "strict": 6100606,
+   "strict_decision": 0,
+   "strict_lower": 945099521,
+   "strict_upper": 995420196,
+   "threshold": "17/2",
+   "var": "1152/17",
+   "x": 24
+  },
+  "pool_MC": {
+   "inc_limits": [
+    999965462,
+    999982103
+   ],
+   "inclusive": 6399838,
+   "limit_excludes": 1,
+   "limit_sign": 1,
+   "limits": [
+    999965280,
+    999981972
+   ],
+   "passes": 64,
+   "strict": 6399837,
+   "strict_decision": 1,
+   "strict_lower": 999976769,
+   "strict_upper": 999993758,
+   "threshold": "1146396737536/44726567851",
+   "var": "44726567851/69970504",
+   "x": 128
+  },
+  "pool_MCk": {
+   "inc_limits": [
+    990078276,
+    990402447
+   ],
+   "inclusive": 6337544,
+   "limit_excludes": 1,
+   "limit_sign": -1,
+   "limits": [
+    989947526,
+    990273823
+   ],
+   "passes": 64,
+   "strict": 6336714,
+   "strict_decision": 1,
+   "strict_lower": 989076190,
+   "strict_upper": 998971710,
+   "threshold": "120909030912/10408863965",
+   "var": "10408863965/52477878",
+   "x": -48
+  },
+  "pool_MR": {
+   "inc_limits": [
+    999965280,
+    999981972
+   ],
+   "inclusive": 6399837,
+   "limit_excludes": 1,
+   "limit_sign": -1,
+   "limits": [
+    999965098,
+    999981841
+   ],
+   "passes": 64,
+   "strict": 6399836,
+   "strict_decision": 1,
+   "strict_lower": 999976613,
+   "strict_upper": 999993758,
+   "threshold": "22670443296/888456593",
+   "var": "7996109337/17492626",
+   "x": -108
+  },
+  "pool_MRk": {
+   "inc_limits": [
+    999998640,
+    1000000000
+   ],
+   "inclusive": 6400000,
+   "limit_excludes": 1,
+   "limit_sign": -1,
+   "limits": [
+    999998640,
+    1000000000
+   ],
+   "passes": 64,
+   "strict": 6400000,
+   "strict_decision": 1,
+   "strict_lower": 999999998,
+   "strict_upper": 1000000000,
+   "threshold": "1975057416408/36963138389",
+   "var": "36963138389/209911512",
+   "x": -97
+  },
+  "pool_PP": {
+   "inc_limits": [
+    999998640,
+    1000000000
+   ],
+   "inclusive": 6400000,
+   "limit_excludes": 1,
+   "limit_sign": -1,
+   "limits": [
+    999998640,
+    1000000000
+   ],
+   "passes": 64,
+   "strict": 6400000,
+   "strict_decision": 1,
+   "strict_lower": 999999999,
+   "strict_upper": 1000000000,
+   "threshold": "749410336779/8622686668",
+   "var": "8622686668/26238939",
+   "x": -169
+  },
+  "pool_QQ": {
+   "inc_limits": [
+    999998640,
+    1000000000
+   ],
+   "inclusive": 6400000,
+   "limit_excludes": 1,
+   "limit_sign": 1,
+   "limits": [
+    999998640,
+    1000000000
+   ],
+   "passes": 64,
+   "strict": 6400000,
+   "strict_decision": 1,
+   "strict_lower": 999999982,
+   "strict_upper": 999999992,
+   "threshold": "646579934838/14313133265",
+   "var": "14313133265/52477878",
+   "x": 111
+  },
+  "pool_RO": {
+   "inc_limits": [
+    999998640,
+    1000000000
+   ],
+   "inclusive": 6400000,
+   "limit_excludes": 1,
+   "limit_sign": 1,
+   "limits": [
+    999998640,
+    1000000000
+   ],
+   "passes": 64,
+   "strict": 6400000,
+   "strict_decision": 1,
+   "strict_lower": 999999999,
+   "strict_upper": 1000000000,
+   "threshold": "541851582976/5888877567",
+   "var": "5888877567/17492626",
+   "x": 176
+  },
+  "single_PP": {
+   "inc_limits": [
+    999933761,
+    999957866
+   ],
+   "inclusive": 6399659,
+   "limit_excludes": 1,
+   "limit_sign": -1,
+   "limits": [
+    999929595,
+    999954531
+   ],
+   "passes": 64,
+   "strict": 6399635,
+   "strict_decision": 1,
+   "strict_lower": 999943775,
+   "strict_upper": 999987455,
+   "threshold": "35325/1502",
+   "var": "6008/157",
+   "x": -30
+  },
+  "single_QQ": {
+   "inc_limits": [
+    996554617,
+    996745145
+   ],
+   "inclusive": 6378565,
+   "limit_excludes": 1,
+   "limit_sign": 1,
+   "limits": [
+    996399505,
+    996594320
+   ],
+   "passes": 64,
+   "strict": 6377586,
+   "strict_decision": 1,
+   "strict_lower": 996232069,
+   "strict_upper": 999573566,
+   "threshold": "37994/2741",
+   "var": "5482/157",
+   "x": 22
+  },
+  "two_PP": {
+   "inc_limits": [
+    999996456,
+    999999912
+   ],
+   "inclusive": 6399994,
+   "limit_excludes": 1,
+   "limit_sign": -1,
+   "limits": [
+    999996456,
+    999999912
+   ],
+   "passes": 64,
+   "strict": 6399994,
+   "strict_decision": 1,
+   "strict_lower": 999999194,
+   "strict_upper": 999999677,
+   "threshold": "1139266/33153",
+   "var": "33153/226",
+   "x": -71
+  },
+  "two_QQ": {
+   "inc_limits": [
+    999762717,
+    999810784
+   ],
+   "inclusive": 6398641,
+   "limit_excludes": 1,
+   "limit_sign": 1,
+   "limits": [
+    999757601,
+    999806212
+   ],
+   "passes": 64,
+   "strict": 6398610,
+   "strict_decision": 1,
+   "strict_lower": 999770257,
+   "strict_upper": 999965414,
+   "threshold": "152776/7573",
+   "var": "15146/113",
+   "x": 52
+  }
+ },
+ "joint_pass": 51,
+ "order": 95001,
+ "seed": 261497,
+ "size": 100000,
+ "summary_sha256": "5d08c7698cba11416b9b2a6a13c060b3ae50388033aa6152c2ff657669f22178",
+ "total": 6400000,
+ "units": 1000000000
+}

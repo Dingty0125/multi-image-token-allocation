@@ -1,0 +1,66 @@
+{
+  "kdeval3.fixed": {
+    "score": {
+      "improved": 28,
+      "intersection": 19,
+      "no_overlap": 9,
+      "touching": 5,
+      "separate": 4
+    },
+    "exact": {
+      "improved": 10,
+      "intersection": 10,
+      "no_overlap": 0,
+      "touching": 0,
+      "separate": 0
+    }
+  },
+  "kdeval3.native": {
+    "score": {
+      "improved": 28,
+      "intersection": 21,
+      "no_overlap": 7,
+      "touching": 5,
+      "separate": 2
+    },
+    "exact": {
+      "improved": 13,
+      "intersection": 13,
+      "no_overlap": 0,
+      "touching": 0,
+      "separate": 0
+    }
+  },
+  "kdeval7.fixed": {
+    "score": {
+      "improved": 32,
+      "intersection": 19,
+      "no_overlap": 13,
+      "touching": 6,
+      "separate": 7
+    },
+    "exact": {
+      "improved": 7,
+      "intersection": 7,
+      "no_overlap": 0,
+      "touching": 0,
+      "separate": 0
+    }
+  },
+  "kdeval7.native": {
+    "score": {
+      "improved": 26,
+      "intersection": 13,
+      "no_overlap": 13,
+      "touching": 7,
+      "separate": 6
+    },
+    "exact": {
+      "improved": 7,
+      "intersection": 7,
+      "no_overlap": 0,
+      "touching": 0,
+      "separate": 0
+    }
+  }
+}
