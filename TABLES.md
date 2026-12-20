@@ -71,6 +71,8 @@ The final column gives the corresponding tables in the full appendix. Where a di
 
 ## Full appendix
 
+Page numbers in this section refer to the [Extended Technical Report](docs/extended-technical-report.pdf). The appendix starts on page 11.
+
 The main text and full appendix contain 272 numbered tables. Tables S52 and S53 each contain two panels. Each panel has its own link here. The 274 linked entries contain 3,499 data rows.
 
 [S1–S50](#s1-to-s50) · [S51–S100](#s51-to-s100) · [S101–S150](#s101-to-s150) · [S151–S200](#s151-to-s200) · [S201–S250](#s201-to-s250) · [S251–S262](#s251-to-s262)

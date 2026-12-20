@@ -4,6 +4,8 @@
 
 When a vision-language model corrects an error after moving more visual tokens to one image, could it have made the same correction by changing how it reads the tokens it already had?
 
+**[Extended Technical Report (PDF, 184 pages)](docs/extended-technical-report.pdf)** · The appendix guide on page 11 leads to the measurement protocol, reproduction steps and all 262 supplementary tables.
+
 [Tables and figures by paper number](TABLES.md) · [All results by topic](reproduction/RESULTS.md) · [Reproduction guide](reproduction/README.md) · [Model runs](reproduction/RERUN.md)
 
 ## Compare corrections on the same requests
@@ -43,7 +45,7 @@ The first command verifies the records and program inventory. The next two recal
 | What changes when the budget grows? | [Budgets](reproduction/results/widths.md) · [Linked corrections](reproduction/results/switches.md) | [Movement](reproduction/MOVEMENT.md) |
 | When do additional visual features help? | [Copies](reproduction/results/features.md) · [Retrieval](reproduction/results/retrieval.md) | [Feature controls](reproduction/HISTORIES.md) |
 
-The [experiment index](reproduction/RESULTS.md) covers all 272 numbered tables in the full paper, including two additional panels. The [table guide](TABLES.md) also maps every table in the concise appendix to the relevant rows. The [evidence ledger](checks/main-claims.md) links reported values to records and calculations.
+The [experiment index](reproduction/RESULTS.md) covers all 272 numbered tables in the technical report, including two additional panels. The [table guide](TABLES.md) also maps every table in the concise appendix to the relevant rows. The [evidence ledger](checks/main-claims.md) links reported values to records and calculations.
 
 ## Run the broader checks
 
@@ -60,4 +62,4 @@ Use a new directory for `--output`. This writes the rebuilt figures and table fr
 
 ## Data and scope
 
-The repository contains numerical readings, aggregate statistics, analysis code, plot inputs and inference programs. For a fresh model run, follow [the environment and data guide](reproduction/RERUN.md). It identifies the original sources and evaluation protocol. Obtain the model checkpoints and source datasets separately under their respective terms. The source images, original question and answer text, raw model responses and manuscript files are excluded.
+The repository contains numerical readings, aggregate statistics, analysis code, plot inputs and inference programs. For a fresh model run, follow [the environment and data guide](reproduction/RERUN.md). It identifies the original sources and evaluation protocol. Obtain the model checkpoints and source datasets separately under their respective terms. The source images, original question and answer text, raw model responses and LaTeX manuscript sources are excluded.
